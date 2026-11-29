@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-11-29",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-11-29T21:24:00+09:00",
-  "updated_at_kst": "2026-11-29T21:26:03+09:00",
+  "updated_at_kst": "2026-11-29T21:27:04+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 245,
@@ -23,5 +23,8 @@
   "collection_request_id": "20261129T212427p0900-daily29",
   "source_workflow_run_id": 46262103996,
   "collection_source_status": "partial",
-  "collection_workflow_conclusion": "success"
+  "collection_workflow_conclusion": "success",
+  "report_entries": 98,
+  "media_review_count": 86,
+  "artifact_sha256": "a846e0b0201d36d6a88031f501d123823c68998ca32c2542300acee7f212d64b"
 }
