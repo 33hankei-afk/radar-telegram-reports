@@ -1,28 +1,24 @@
 {
   "schema": "telegram_collection_status_v1",
-  "request_id": "20261128T212513p0900-daily28",
-  "date_kst": "2026-11-28",
-  "execution_date_kst": "2026-11-28",
-  "status": "partial",
-  "stage": "finished",
-  "started_at_kst": "2026-11-28T21:25:23.023052+09:00",
-  "updated_at_kst": "2026-11-28T21:26:18.221374+09:00",
-  "ended_at_kst": "2026-11-28T21:26:18.221400+09:00",
-  "checked_channels": 59,
-  "verified_full_channels": 57,
-  "verified_posts": 240,
+  "request_id": "20261129T212427p0900-daily29",
+  "date_kst": "2026-11-29",
+  "execution_date_kst": "2026-11-29",
+  "status": "running",
+  "stage": "collecting",
+  "started_at_kst": "2026-11-29T21:24:36.124413+09:00",
+  "updated_at_kst": "2026-11-29T21:24:40.064516+09:00",
+  "ended_at_kst": null,
+  "checked_channels": 4,
+  "verified_full_channels": 4,
+  "verified_posts": 62,
   "searfin_status": "failed",
   "failed_channels": [
-    "searfin",
-    "aetherjapanresearch",
-    "report_figure_by_offset"
+    "searfin"
   ],
   "errors": [
-    "searfin: public read failed: ValueError: not an approved public channel preview",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview"
+    "searfin: public read failed: ValueError: not an approved public channel preview"
   ],
-  "evidence_path": "collection/snapshots/20261128T212513p0900-daily28.json",
+  "evidence_path": "collection/snapshots/20261129T212427p0900-daily29.json",
   "report_published": false,
-  "status_path": "collection/status/20261128T212513p0900-daily28.json"
+  "status_path": "collection/status/20261129T212427p0900-daily29.json"
 }
