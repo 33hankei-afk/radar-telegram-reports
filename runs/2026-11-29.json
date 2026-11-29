@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-11-29",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-11-29T21:24:00+09:00",
-  "updated_at_kst": "2026-11-29T21:28:05+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-11-29T21:28:37+09:00",
+  "ended_at_kst": "2026-11-29T21:28:37+09:00",
   "attempt": 1,
   "verified_posts": 245,
   "checked_channels": 59,
@@ -32,5 +32,17 @@
   "report_entries": 98,
   "media_review_count": 86,
   "artifact_sha256": "a846e0b0201d36d6a88031f501d123823c68998ca32c2542300acee7f212d64b",
-  "report_latest_commit_sha": "43938c79e56b28da61b49f54aec1d6815a967b17"
+  "report_latest_commit_sha": "43938c79e56b28da61b49f54aec1d6815a967b17",
+  "top20_count": 20,
+  "verification": {
+    "artifact_digest_match": true,
+    "body_hashes_match": true,
+    "published_files_reread": true,
+    "dated_latest_json_match": true,
+    "dated_latest_md_match": true,
+    "schema_validation": true,
+    "ci_validation": true
+  },
+  "validation_workflow_run_id": 46262404710,
+  "final_note": "검증된 부분 보고서 게시 완료. 고정 59채널 중 57개 전수 확인; 2개 접근 실패. 별도 SEARFin 접근 실패로 컨센서스 표 미확인. source partial은 report complete로 취급하지 않음."
 }
