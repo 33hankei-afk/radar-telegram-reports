@@ -56,13 +56,13 @@
       "label": "지수·ETF 중심 매수 복구, 개별주 확신은 제한",
       "limitations": [
         "Goldman 수치는 PB 고객 표본이며 전체 헤지펀드 실재 포지션이 아닙니다.",
-        "현물·선물 순매수도 신규 롱, 쇼트커버, 헤지, 차익거래를 완전히 분해하지 못합니다."
+        "현물 순매수도 신규 롱, 쇼트커버, 헤지 해소, 차익거래를 완전히 분해하지 못합니다."
       ],
-      "summary": "Goldman PB 표본은 순매수가 1년 평균보다 0.7표준편차 높고 지수·ETF 매수가 5주 연속 이어졌음을 보여줍니다. 한국 외국인 현물도 대규모 순매수였지만 글로벌 헤지펀드는 4주 연속 순매도였고 한국 외국인 선물은 반대 방향이어서 전면적 재레버리징보다 헤지된 포지션 복구에 가깝습니다."
+      "summary": "Goldman PB 표본은 순매수가 1년 평균보다 0.7표준편차 높고 지수·ETF 매수가 5주 연속 이어졌음을 보여줍니다. 한국 외국인 현물도 대규모 순매수였지만 글로벌 헤지펀드는 4주 연속 순매도였고 미국 지수는 11월 전체로 하락해, 전면적 재레버리징보다 선택적 포지션 복구에 가깝습니다."
     }
   },
   "complete": true,
-  "content_sha256": "d610cadd392ea85843fdf929f88c2fd6609163ec26e2d342f9dafe9457ccb7a9",
+  "content_sha256": "4bb33df64dbaa86ca20e8b0a4858b38f2e34f1331c32120de1b03ac5fafe5f5a",
   "context_entries": [
     {
       "access": "full_text",
@@ -461,9 +461,9 @@
       "url": "https://en.sedaily.com/market/2026/11/30/foreign-investors-buy-28-trillion-won-kospi-jumps-6-percent"
     }
   ],
-  "generated_at_kst": "2026-12-01T08:19:52+09:00",
+  "generated_at_kst": "2026-12-01T08:21:06+09:00",
   "producer": "gpt_verified",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-01T08:19:52+09:00",
-  "window_start_kst": "2026-11-30T08:19:52+09:00"
+  "window_end_kst": "2026-12-01T08:21:06+09:00",
+  "window_start_kst": "2026-11-30T08:21:06+09:00"
 }
