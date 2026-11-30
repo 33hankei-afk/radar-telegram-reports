@@ -1,0 +1,222 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-11-30",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:0dcdad73a43df0bd0373cfe5",
+      "id": "D9d11527a1669e964",
+      "mechanisms": [],
+      "published_at_kst": "2026-11-30T03:55:58+09:00",
+      "published_date": "2026-11-30",
+      "publisher": "TradingView",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Price to earnings forward of Pimco Corporate & Income Opportunity Fund – BOATS:PTY - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmI0cVB1WUhzbnFQLXppQWtrdEhzZlVrUWhTNVJsRk9lQ2lLcXlHZDF2RmRaN1otcm9BcHptVXg3Qi01LW9vaTZ2c0dTdkZ1VmlYQUxfYUw2REFZenhpdHdSaHJXcGt4T1JOdl93MXRjTEs5ekJMaXRNdzBrWWJMSlQ0MXhCR3ZxdVk5ZVlaMDMtREtnOHVuRHR2RERSNzg?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:e2253e4d29289b2e4f21ba0c",
+      "id": "D20ef463e4842dcf9",
+      "mechanisms": [],
+      "published_at_kst": "2026-11-30T00:08:00+09:00",
+      "published_date": "2026-11-30",
+      "publisher": "BigGo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Jordi Visser: Hedge Fund Leverage Is Washed Out and Asia Is Turning — the Case for a Seven-Month V-Bottom - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QdjdNUmY1Y1gtVExCdjRJbTFIOTZONkhud05mTFd2YW9STWFFT1E0OF80NDdhb3FhUHE5ZGxLdGJQSUxxcUNibXBEOWlXNFhYajNDN2s5dE5rM1k?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:ad01ff1f6aec41d599080884",
+      "id": "D10fef3effaa181bd",
+      "mechanisms": [],
+      "published_at_kst": "2026-11-29T20:03:00+09:00",
+      "published_date": "2026-11-29",
+      "publisher": "TheStreet",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3Y2QnFMOHJDbGpkWVA1endnMUU0WGczS0xPcjV3SDlJQ2JURE5zcDBRdmhqOEF4cTk3NWMzSnJkSGR6UXdOR3hfWm1hRGtDUjR2VHVtMlFaLVpldHJGdGRnY3d5eklTYVpubWRBQy1tNTJaTmRRYzVjR3ZtbnRmRA?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:96ad1083a03ddb43d150545a",
+      "id": "Df693309cb0146a2c",
+      "mechanisms": [],
+      "published_at_kst": "2026-11-30T11:29:27+09:00",
+      "published_date": "2026-11-30",
+      "publisher": "Wisevoter",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Ackman Says U.S. Stocks May Rise as Hedge Funds Return - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3AwYzF5dHhGZ3BlbS1VSm9vRnZ2MTRuMnM0MWlVQXpUU01vbGF4N2VYZmJyRE9uODdOX1JPcmxyeTRJSkZGN1piX2podXljejZnUmh4ZFJFUzYyMmpPX015b3ZuUEk3NkxkbVJnM3prYzhlV0JNQ1N3Q0Y1SWZmNC1yM3RxeUo0eTFtZHJ6cw?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-11-30T13:07:32.641609+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-11-30T13:07:32.641609+09:00",
+  "window_start_kst": "2026-11-29T13:07:32.641609+09:00",
+  "content_sha256": "8a46c66bb63fdc5ac0fd6c3d7af981e83a2bb1be889ceac61c44aec34b29a826"
+}
