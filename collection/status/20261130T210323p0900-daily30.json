@@ -4,16 +4,20 @@
   "date_kst": "2026-11-30",
   "execution_date_kst": "2026-11-30",
   "status": "running",
-  "stage": "started",
+  "stage": "collecting",
   "started_at_kst": "2026-11-30T21:03:33.191636+09:00",
-  "updated_at_kst": "2026-11-30T21:03:33.191636+09:00",
+  "updated_at_kst": "2026-11-30T21:03:41.425940+09:00",
   "ended_at_kst": null,
-  "checked_channels": 0,
-  "verified_full_channels": 0,
-  "verified_posts": 0,
-  "searfin_status": "pending",
-  "failed_channels": [],
-  "errors": [],
+  "checked_channels": 4,
+  "verified_full_channels": 4,
+  "verified_posts": 211,
+  "searfin_status": "failed",
+  "failed_channels": [
+    "searfin"
+  ],
+  "errors": [
+    "searfin: public read failed: ValueError: not an approved public channel preview"
+  ],
   "evidence_path": "collection/snapshots/20261130T210323p0900-daily30.json",
   "report_published": false
 }
