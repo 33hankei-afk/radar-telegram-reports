@@ -1,0 +1,341 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 6,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-01",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:8b88148f6db534278c53c2c2",
+      "id": "D3cfa2eedd36e325c",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T08:30:00+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "TradingView",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "PIMCO Dynamic Income Strategy Fund 10% Owner Sold Shares Worth Over $554K - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ1NXRnBIZDhhWXR5VmVWLTNhdzdEWGVVNkt5REhGdFNmcVplbVlzLXRjRXYtYW9oQUR4NzdjbFhyRHVsX1MwSkRrZElMVGpfdHlxQkE5VVZUU1cyVnhNdWxqbE5GSjBFdFlPWXdUUkxtOEtULUpMUWRDQjVUZXJHNlY5VGRsZzUtYmszbmU1eS1SdUhLamEwcEZuVkxYeF95d0lvV2ZyU1NOMGhEVjVTenF5ZjVGMVJvanhtRU5XMUd2aHNUaHVmUW93cklGdw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:4e896d8367724e05c4791400",
+      "id": "Dad081385c80a644d",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T02:22:46+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "Yahoo Finance Singapore",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge fund data shows positioning repair, not conviction - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUWhQY0psZldzcGxrcDlOVmpHVXVoRGExbHhvUXBQVEVZR01pNi1ZSURHSTRhMVVJcjBwUngyYUpoS2Ntc3ZEUE96clo3SHRUcFgxbDJGQkpBOWY4MFNqd3ZBN05uQzViVnM2VzhpdDBMZnRWLWk5SUxZNFpNLWF5MTBMWWUxX3ZVNXc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:486ca92e23f4de6695a448ba",
+      "id": "D1cc55b5949b95403",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T02:41:00+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "Foreign Policy Journal",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Azure Surges 48% As Microsoft (NASDAQ: MSFT) Locks In Third Place In Hedge Fund Rankings - Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYTAwMno2dnhORC1nbUg1dS1GRmRET2lkQWRSX0d4c2dQb0hxd1VYUHJYZ2J1dTExLTFPNmdkVklvT1hvY2o5YlBRazA2TWZWR0xTSlJPaE41VEVycC0xZV96SXJjQkJzNXNYQ3VxRjR6MlZ5T2ZkcFJMZGY2eHBsbHg2ZXJZQWZyT1RmVTZOWlVLVXY0U2NCM2pwUlpDUFRRdEFZdU1wS1MwSkZvUzJnRjVpOEZYX0UtUzB4MlBTZ0VTcEFGdkZjME9aUy16Zw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:bfd6123068668403bebfdbfb",
+      "id": "D8f81165b604e3f3c",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T00:51:45+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "The Armchair Trader",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bank of England moves to curb hedge fund bond leverage - The Armchair Trader",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0lUS0xnRDdUN0lTQVNsdzN6TnAybUl5ZU9taTVaVDZxNWxsdkNzTXNFeHNfbzJ3VUJUenc5VUU5UXpXU0hodVBDSUdfZWRUYjhYOEF5elUyeHNXRDFoSjRmR3VCa3NXVThSWXltdzdvSEhPcVNSSWRhZTNldy11OTdUYmpJRHdPWlY4ei12RllBYnV4YjFBNk1NMXdPSkZ6VnlJ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:7ae501c7fe4ba04a34e36bec",
+      "id": "D6c1f7f3d4e8569fa",
+      "mechanisms": [],
+      "published_at_kst": "2026-11-30T22:05:00+09:00",
+      "published_date": "2026-11-30",
+      "publisher": "BigGo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "JPMorgan Says Hedge Fund Cash Is Returning, but Four Gauges Still Fail to Confirm a Durable Stock Rally - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Lc05Kc0R0cFh5aFI1UG1QU295ck1zaTlrVmwzVjB3bDhtd0hIVjE5QmtLVXVxWjFLQjhGU2syR1FwYkN6TFlndTdPT3ZRNHk4Szh4QXNZd1h4Q243d1h5QlBNMjdvNmFwbGdfTGhwWWVLaFV2Snc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:3beb2d33eff7ac6d184532ee",
+      "id": "D11c10c78f92376a7",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T17:29:34+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "Pluang",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "U.S. hedge funds cut Bitcoin shorts and raised longs by Nov. 24, nearing an overall net-long position, an analyst said. - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMFNRY184c0NPYWtSc0hOSzBHZEhvamMtak9tRUJjaVhick43dm9FQ05hTk5SaGhPR1dSUHZlNzdBbTY5M19qamFSRFBjaDliY2NFLWJwX1ludms5ajFmSzZQbXZyUEw0X01zNmttbWJLcG9iOWgtODZwQ0NuajdoZ3d5QXRabE81Q2wzVUNCeEhWd2wx?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:fd1b30824abf01df222a3112",
+      "id": "D27eb17fda9e28c84",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T02:08:36+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "Dosya Haber",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "AI hedge fund rebounds from summer slump to back Anthropic - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTZ4aksybV9FSkJoVC1FMmtsZXBVRXY5RnNxTmc2bDNTel9udlZyZlRpTkRJVjI5VnZCOXV6MVFIOXJxTEVMdFYzVlVEN1Z5QmJrUGNhNzlOcWtrRlprUDFpcC1TbnVPQThUVjlJM185UmoyXzhfTnd0cXpoZmJkWlVPWlhybjZuOEVVX1ZvaS1KcGhNeXNJMlByN0ZiS29xTFlR?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:efa58e5093b86625d982d4a5",
+      "id": "D7641f408a6bd435b",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T19:39:33+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "Investing.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "CTA selling in global stocks near exhaustion, Goldman says - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXU4dW1SdDZvVmRCWlVSZnNzX3l2LVl2blFvU3JVaHN0MGNsaC12cF9Qc0dlU3ZpS29qS21OVHRmSXNRdlJvSFlYRzQwV2tNM0FaQmVvbEdLOG02Qm8yUk8wNVVsak9XeFlLamlHMVRQVFlQWk9VM2l5QVR3ZUJyQjBGT3B2Q2dtS1ZPN3NMVm1jTVB0ZmRxTmh5ZERwR29Mb3J3bHZuazB1MU5wUno1OW9MeHA1NGRqSnNF?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:dedb812f548658fdfc9707ac",
+      "id": "D82c8797899a8ab6c",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T06:41:00+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "FinancialContent",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "CTA Construction Managers Celebrates Substantial Completion at Amethyst Brook Elementary School - FinancialContent",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbHVMaUNUM3NJWlhhRFBKTUR2Y2MtNTFYSUdxQVB3N05KcHo2NmwxRXJTZ3UtVm9Ud25fQlFYc0czbEgyVmdGUzUzQlQtNjhvODF1QlFfd0VpMUIyNmcyTmNNd29uakYzM3pYWjFmTGJsSi1zZFdQV0Fwckh4Q0s2c1ZrRElOZ3VSOTBzU3dIZVRWTVFKTFVVUUpjeHlidUZtUWFrazN3Q1ZGaGdkYVVJc0JFUGpNenhQczR3c0ZVVlYwZnRJRE43S1kzS1Yxb0RDb0JNRnNmYTJIbWhEZDZaSXEyUjNVRERtN21VV3g4UjA3TjZveXVEeUhUY1hWa1V2NHc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:745119116a6e7b0cceb7ad78",
+      "id": "Daff56ff553e4ec2d",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T19:51:31+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "Investing.com India",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "CTA selling in global stocks near exhaustion, Goldman says By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRUtJWE9BWmJUM1c5NzdWRWh0UnBXNXdnZXdqcmUwMGRteThYMFlNNjVhNXpYd3ZTSC1sdlI1elNsTzRVZlBwTjlPN3BQYUJPdHhqQUtpUGlrcW5DdEtvcU9mOURfUjVMS0FEWU81X05UdzlSNlBuOWc1dWIwcjhIN3NENFlCbWY4aWc4aTdFbUY1alpWSG0tZ2gxYVJBNFFSbTVpOHhRWEdYLW1tS0FJVWtrZFBTU2lUdGc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:70b98af907644168367151ee",
+      "id": "D74b3b312dc34de3d",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-01T02:34:51+09:00",
+      "published_date": "2026-12-01",
+      "publisher": "OneBullEx",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bitunix Warns BOJ Hike And Bank Stress Could Unwind Yen Carry Trades Into Crypto Selling - OneBullEx",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT3UydkJETm5CTE92bE9lOWVSU2hLMlduc3dETXFSQWgtYlZhU2g0OGFKU3hmNzJZczU0RmZSWEpFbjQtd2RwekQyYlhmV1VrZGx2ZUpOV2dBRTFtQ2tLT3ljMGRxVDBRMS1meWh1R3o4Q1Z5a2VUcl9VRGhLNnMtcDZMVGprWjNVY2Y2ZXNtbXZ1c2NjSUh0aXFHVTljOW5abEVTYlQ1eHJqdkdPR0Z1a2RyS3BUbTJ1eVFjbmp6ZHNqMm5PeXRv?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-01T20:42:49.935717+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-01T20:42:49.935717+09:00",
+  "window_start_kst": "2026-11-30T20:42:49.935717+09:00",
+  "content_sha256": "72de05d1a433acaa8ece4bafc6eca0fa817cb48b06a591572e1da45a0c9d2515"
+}
