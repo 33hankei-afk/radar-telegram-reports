@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-02",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-02T21:06:29+09:00",
-  "updated_at_kst": "2026-12-02T21:07:21+09:00",
+  "updated_at_kst": "2026-12-02T21:09:35+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 238,
@@ -15,8 +15,13 @@
   "published_paths": [],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
-    "collector/checkpoint failed: ValueError"
+    "collector/checkpoint failed: ValueError",
+    "failed workflow retry attempt 2 did not extend collection beyond 4 channels"
   ],
   "collection_request_id": "20261202T210643p0900-daily02",
-  "source_workflow_run_id": 46877836545
+  "source_workflow_run_id": 46877836545,
+  "report_entries": 94,
+  "media_review_count": 63,
+  "artifact_sha256": "e1e75cf9d4cc9b545289df1e65194007d35bbc3bcbf91b16f1cbf2b8f1372fbd",
+  "collection_source_status": "failed-partial"
 }
