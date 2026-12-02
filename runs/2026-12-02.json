@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2026-12-02T21:06:29+09:00",
-  "updated_at_kst": "2026-12-02T21:10:08+09:00",
+  "updated_at_kst": "2026-12-02T21:10:24+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 238,
@@ -14,7 +14,8 @@
   ],
   "published_paths": [
     "reports/2026-12-02.json",
-    "reports/2026-12-02.md"
+    "reports/2026-12-02.md",
+    "latest.md"
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
