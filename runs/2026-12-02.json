@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-02",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-02T21:06:29+09:00",
-  "updated_at_kst": "2026-12-02T21:10:24+09:00",
+  "updated_at_kst": "2026-12-02T21:10:37+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 238,
@@ -15,7 +15,8 @@
   "published_paths": [
     "reports/2026-12-02.json",
     "reports/2026-12-02.md",
-    "latest.md"
+    "latest.md",
+    "latest.json"
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
@@ -27,5 +28,6 @@
   "report_entries": 94,
   "media_review_count": 63,
   "artifact_sha256": "e1e75cf9d4cc9b545289df1e65194007d35bbc3bcbf91b16f1cbf2b8f1372fbd",
-  "collection_source_status": "failed-partial"
+  "collection_source_status": "failed-partial",
+  "report_latest_commit_sha": "5c328679f0462411ef04675e7a71048d3bb51094"
 }
