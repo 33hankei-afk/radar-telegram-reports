@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-03",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-03T21:27:52+09:00",
-  "updated_at_kst": "2026-12-03T21:34:56+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-03T21:35:31+09:00",
+  "ended_at_kst": "2026-12-03T21:35:31+09:00",
   "attempt": 1,
   "verified_posts": 1053,
   "checked_channels": 59,
@@ -49,5 +49,37 @@
       "commit_sha": "22af67321b5dbf4854954dfeea3a6d3c32468e39",
       "content_sha": "c3c02c7311a7d8fc3fc29cb63a3bda91de5f71e4"
     }
-  }
+  },
+  "partial_channels": [
+    "pharmbiohana"
+  ],
+  "verification": {
+    "artifact_digest_match": true,
+    "body_hash_mismatches": 0,
+    "date_url_views_validation": true,
+    "dated_json_matches_local": true,
+    "dated_markdown_matches_local": true,
+    "latest_json_matches_dated_json": true,
+    "latest_markdown_matches_dated_markdown": true,
+    "report_date_kst": "2026-12-03",
+    "report_entries": 361,
+    "validation_workflow_run_id": 47106987449,
+    "validation_workflow_conclusion": "success"
+  },
+  "coverage_summary": {
+    "target_channels": 59,
+    "checked_channels": 59,
+    "verified_full_channels": 57,
+    "partial_channels": [
+      "pharmbiohana"
+    ],
+    "failed_channels": [
+      "aetherjapanresearch"
+    ],
+    "searfin_status": "failed",
+    "source_verified_posts": 1053,
+    "report_entries": 361,
+    "media_review_count": 389
+  },
+  "final_note": "부분 보고서: 고정 59채널은 모두 처리했으나 aetherjapanresearch 공개 접근 실패, pharmbiohana 조회수 누락 1건, SEARFin 공개 접근 실패가 존재함."
 }
