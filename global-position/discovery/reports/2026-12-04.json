@@ -1,0 +1,309 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-04",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:bda7f287a16b05b0529cffe2",
+      "id": "D69d8ce069cd72a1b",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-03T22:15:00+09:00",
+      "published_date": "2026-12-03",
+      "publisher": "Forbes",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "A 13.4% Dividend Hiding Among PIMCO’s Bond Funds - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZkhuYjBQU0hFWDJQdWtjSFl3Y1RieFBwaTNvSEFSc2VSaGpiNHp1d1dObmN1RkhONlNVOFIwaW5NTVc0V0dwWVgwcnVsTUxjOXNESGZ3MXo1dkNrWkE5bVJtT2dUM05jN3ZpZGY0bGNjTFNDMURRcllvMU9iOEhtc1VNWDdUdmFNc1VjN29QS1hzZUR6dXFfYXhDRWpoQQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:d20135003dd00477e13733d7",
+      "id": "D78418ac7c8317229",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-04T03:51:02+09:00",
+      "published_date": "2026-12-04",
+      "publisher": "The Globe and Mail",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "PIMCO Names Dennis Cornell as Managing Director and Head of Global Capital Markets - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTk1zUDdkdTd3VVdyWnlKZTI5aDdBRGZPSVdVQy00b2s1VjU2dEg3OEhtQlQtSHducFF1RXltNUpscUdsenFncVRXdDlkZ2lVdm1lRTFsc19iR2ZObkRQSGFEYmFZLW9mRTYycUxZTXhUb3huVEo3SWprdVhHNm9ySi1FeEVSTkxxVlpFUGpLZXVtODFlM3ZjUWtSOEtkT0NpRUlnSDlPOWhHOTZXWHlvZWl0YkkwQkNZNHNuZGRGVmZKUGxianhjQWNuSmpEalVFTmI3V0ZlLTRQSngzOERYTkVkVEhxRTdUb05MSnBMTnJfeFpac3dMZnBNXzNuWTQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:98be9edf24638c34740c7187",
+      "id": "D1b3e7a7b35021d99",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-04T03:19:26+09:00",
+      "published_date": "2026-12-04",
+      "publisher": "Hedge Fund Alpha",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge Funds’ Favorite Stocks Fall 3% in 2026 As AI Trade Unwinds, Goldman Sachs Says - Hedge Fund Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmeldmQ19wdW96cDU0Y0J0enpoLTFrSWhiSFl2UEt6XzgtSG9ZME5wTGpDYTZZOTBWRFNKLXdDaWt5alBNc3ZPd0RGYUxOWDY4VTJRY2tfR2pQN3dXZHR4VFFBSmpzbkE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:7c23117a23947f47fb679c70",
+      "id": "Dbc3aa798175ced40",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-03T16:05:20+09:00",
+      "published_date": "2026-12-03",
+      "publisher": "Mena FN",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge Funds' Favorite Stocks Fall 3% In 2026 As AI Trade Unwinds, Goldman Sachs Says - Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdU9IZUxzbHBVaG5nbDhTc1Fhd0dqM2xhR2xJWDBJMmJqU3ZmLXNMUWt4TVI1SUkwVXpTRE55UDZMUEZwVFlrUDY0dWhKa0UzbzlZSVBFUzJWSHpRS1lFYW5VR3dGX0Zrbk1LeFZ0ZGJGWE1Ca1dPSW1rNFo2cUlMbmpiTjVOSUV5bEl4Y0dVblBQM3FtSG5Sc0ZCU1RiSG81Z2ZGQW1fX0xMRnBiYzltaA?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:c4c47a1362404b6aedfbab18",
+      "id": "D022bffa58e4200ec",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-03T20:00:57+09:00",
+      "published_date": "2026-12-03",
+      "publisher": "Wisevoter",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge Funds Post Gains as Tech Exposure Falls - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV255X0t3b0NVc1RlcWhqVUV0NXhsS1dvNGpWQnZUTl95NUw5X1kxUXJqcWViRk45eXZSdXg0TW9veUtnNExwVmpHV2RZRWd1TjdWQTNRNk1BZUU3MzM3QVp1VkhUcGx0RVVGRW1NcDFOYVFiNUtEdm1Bd3dYQnp2YWdJVG5PUWRBeWRwa3R0Z0NPM3d0?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:07db9b57dba794987dcb7b92",
+      "id": "D780e1d10e4ddb588",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-04T06:44:10+09:00",
+      "published_date": "2026-12-04",
+      "publisher": "Pluang",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "JPMorgan says short covering and steadier ETF f... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1E3ZHpDTE9kUlllZllyeUt6SWVyc1dqc211UEV5UjZOdTRVeGRZbG9pcEM3eXRKTFU4NWl6RDQ4WENURDVfUFhWTGd0dTVuSlVIdHNteXdnNkZxMXpldjdzNEtZd2syUXJGRGVNdC0zUExIcjhrRU8tazQ3a0lWMXg2YkdiY1dSN19QZ2NoSy1XdjNJd0E?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:70d60dddafaf6931a104e193",
+      "id": "D44559f9217bd54c4",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-03T18:06:56+09:00",
+      "published_date": "2026-12-03",
+      "publisher": "Moomoo",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "The Truth Behind the $6.2 Billion Outflow from Bitcoin ETFs: 40% Attributed to Basis Trade Unwinding - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYkh6YnUwU2VTVVB6U0RyS1M2YUdzdGlGMThFQkZQVUY4QWlKTnEzT2pSbWxSR01BVmphS3IxUWtnWk9aNjVIckRTS3NYS1hJSkZFOUV0aTh2clptZWNhR0NQTXpTQWZ1UEdiRThpWEJNSWVMQmU3Q1hSMDVpUEViQVYyUUo5empoODBjeWJDelBYa0xaMDZSelMwcnl4dw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:85bf473a65159ca7ad98dc23",
+      "id": "D21e6ef3fe4dba8fa",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-03T07:46:05+09:00",
+      "published_date": "2026-12-03",
+      "publisher": "Coinbase",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Crypto Market Positioning (December 2026) - Coinbase",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1I3ZlRaOE9WandvNzhiN2Z5TUZYUTRSaGllVkRUU01tMG5UcXZSSW1wc1ZDNkJRS2xFRks2RmIyUll1SlVBOHU4S2VCM0FZVmFMeFFva01uYm5mRmJVdHNYRDFNalFEV1l1VjROcE9vUjJiYkNuTU5EWjRWNFVtRVNTSTZNVWkwZ2c3dkh3ZnJuNFlZcElUMlpZTjRydlc3OWlvNnBjVUNnQmVZaXRrSDA3MjRURUVIcEZybjJnbw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:00ce72d5e1e6fe4b8ca0aa7c",
+      "id": "D6596a1c8f448b012",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-03T16:35:08+09:00",
+      "published_date": "2026-12-03",
+      "publisher": "Demokratis.co.id",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Analysts Attribute 40 Percent of Bitcoin ETF Outflows to Hedge Funds - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVnc0STlyeVNaX2gwSkQyUU8wYWo2WHZPNWdXOTVxaGZlOVc0bHh2aG4teHZLU0V4MzU0b19hV0xEWmIzdWFHbWN2U05JUVhaX0I2WlZhb2ZZenZuVlo4ejRLUkF5cnhBVGJjMA?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-04T07:03:58.919161+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-04T07:03:58.919161+09:00",
+  "window_start_kst": "2026-12-03T07:03:58.919161+09:00",
+  "content_sha256": "74e80376b43a751116a5b5a8c13e6345e5acf68864a847fede44eeaba4f4108f"
+}
