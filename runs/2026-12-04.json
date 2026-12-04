@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-04",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-04T21:50:21+09:00",
-  "updated_at_kst": "2026-12-04T21:53:13+09:00",
+  "updated_at_kst": "2026-12-04T21:54:16+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 995,
@@ -23,5 +23,6 @@
   "collection_request_id": "20261204T215038p0900-daily04",
   "collection_workflow_run_id": 47338025100,
   "collection_source_status": "partial",
-  "collection_workflow_conclusion": "success"
+  "collection_workflow_conclusion": "success",
+  "publish_results": {}
 }
