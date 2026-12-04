@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-04",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-04T21:50:21+09:00",
-  "updated_at_kst": "2026-12-04T21:55:14+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-04T21:55:46+09:00",
+  "ended_at_kst": "2026-12-04T21:55:46+09:00",
   "attempt": 1,
   "verified_posts": 995,
   "checked_channels": 59,
@@ -21,9 +21,9 @@
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
-    "checkpoint write conflict: GitHub 409; retried with current blob",
     "hanachina: #73354: view counter missing/invalid",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "checkpoint write conflict: GitHub 409; retried successfully with current blob"
   ],
   "collection_request_id": "20261204T215038p0900-daily04",
   "collection_workflow_run_id": 47338025100,
@@ -48,5 +48,37 @@
       "commit_sha": "8aef53a248327a3443086350e2bb44fa1d6e83d0",
       "content_sha": "7dfb8e9a0d5bfde36296eb25d3ebfb4d11568e32"
     }
-  }
+  },
+  "partial_channels": [
+    "hanachina"
+  ],
+  "verification": {
+    "artifact_digest_match": true,
+    "body_hash_mismatches": 0,
+    "date_url_views_validation": true,
+    "dated_json_matches_local": true,
+    "dated_markdown_matches_local": true,
+    "latest_json_matches_dated_json": true,
+    "latest_markdown_matches_dated_markdown": true,
+    "report_date_kst": "2026-12-04",
+    "report_entries": 404,
+    "validation_workflow_run_id": 47338713480,
+    "validation_workflow_conclusion": "success"
+  },
+  "coverage_summary": {
+    "target_channels": 59,
+    "checked_channels": 59,
+    "verified_full_channels": 57,
+    "partial_channels": [
+      "hanachina"
+    ],
+    "failed_channels": [
+      "aetherjapanresearch"
+    ],
+    "searfin_status": "failed",
+    "source_verified_posts": 995,
+    "report_entries": 404,
+    "media_review_count": 372
+  },
+  "final_note": "부분 보고서: 고정 59채널은 모두 처리했으나 aetherjapanresearch 공개 접근 실패, hanachina 조회수 누락 1건, SEARFin 공개 접근 실패가 존재함."
 }
