@@ -3,19 +3,22 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-04T21:50:21+09:00",
-  "updated_at_kst": "2026-12-04T21:51:31+09:00",
+  "updated_at_kst": "2026-12-04T21:52:25+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 185,
-  "checked_channels": 4,
-  "verified_full_channels": 4,
+  "verified_posts": 725,
+  "checked_channels": 44,
+  "verified_full_channels": 42,
   "failed_channels": [
-    "searfin"
+    "searfin",
+    "aetherjapanresearch"
   ],
   "published_paths": [],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
-    "checkpoint write conflict: GitHub 409; retried with current blob"
+    "checkpoint write conflict: GitHub 409; retried with current blob",
+    "hanachina: #73354: view counter missing/invalid",
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
   ],
   "collection_request_id": "20261204T215038p0900-daily04",
   "collection_workflow_run_id": 47338025100
