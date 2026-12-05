@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-05",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-05T21:50:11+09:00",
-  "updated_at_kst": "2026-12-05T21:53:46+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-05T21:54:15+09:00",
+  "ended_at_kst": "2026-12-05T21:54:15+09:00",
   "attempt": 1,
   "verified_posts": 320,
   "checked_channels": 59,
@@ -46,5 +46,33 @@
       "commit_sha": "cfe41c4899c1aaea95659bacf75dff8bfe2515c4",
       "content_sha": "7aa6a0425ef5b32b5130c47f0d0d171f905d4082"
     }
-  }
+  },
+  "partial_channels": [],
+  "verification": {
+    "artifact_digest_match": true,
+    "body_hash_mismatches": 0,
+    "date_url_views_validation": true,
+    "dated_json_matches_local": true,
+    "dated_markdown_matches_local": true,
+    "latest_json_matches_dated_json": true,
+    "latest_markdown_matches_dated_markdown": true,
+    "report_date_kst": "2026-12-05",
+    "report_entries": 162,
+    "validation_workflow_run_id": 47522053288,
+    "validation_workflow_conclusion": "success"
+  },
+  "coverage_summary": {
+    "target_channels": 59,
+    "checked_channels": 59,
+    "verified_full_channels": 58,
+    "partial_channels": [],
+    "failed_channels": [
+      "aetherjapanresearch"
+    ],
+    "searfin_status": "failed",
+    "source_verified_posts": 320,
+    "report_entries": 162,
+    "media_review_count": 121
+  },
+  "final_note": "부분 보고서: 고정 59채널은 모두 처리했으나 aetherjapanresearch와 별도 SEARFin 공개 접근 실패가 존재함."
 }
