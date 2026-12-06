@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-06",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-06T21:51:20+09:00",
-  "updated_at_kst": "2026-12-06T21:54:12+09:00",
+  "updated_at_kst": "2026-12-06T21:54:45+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 129,
@@ -59,7 +59,12 @@
     "maddingStock",
     "globaletfi"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-06.json",
+    "reports/2026-12-06.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "collector/checkpoint failed: ValueError",
@@ -72,5 +77,11 @@
   "collection_source_status": "running",
   "artifact_id": 15988023996,
   "artifact_sha256": "8fdc5d244963316b5fdd814d595eb7d4a3827b3fa5a882190111a401e658b4d2",
-  "report_entries": 60
+  "report_entries": 60,
+  "publication_results": {
+    "reports/2026-12-06.json": "success",
+    "reports/2026-12-06.md": "success",
+    "latest.md": "success",
+    "latest.json": "success"
+  }
 }
