@@ -1,0 +1,443 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 14,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-06",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:6ed806da4563588f72efba83",
+      "id": "D51dd7096fc85fe43",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T12:30:46+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "The Dark Side Of The Boom",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bonds Pop Bubbles: Michael Hartnett's Roadmap Through the Next Market Cycle - The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUI3SV90cS1MY1F6bl9IRU9ESmJ5eFM3UzRCaGhuRk5YV0NjTTBtUTFaaEtURFNDbFVvZUROdjY1SnlaM2R4ZjJkek5CR1gxN2gwclh5dDhCSFBZV0J4VHFoRGtQQTBhSHNqdElUcWtqT0NhYmp3NFNaMk5Fc05uMVo5ekJOQQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:b68acb6b029a29a667cce287",
+      "id": "D216430357b311a42",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T01:00:03+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "LinkedIn",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "The Week in Hedge Funds: Bitcoin's Security Scare, a Year-End Squeeze and Trafigura's 242% Payday - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckc4Qm41QlhuT01OeDRsaEF6Yk13Szh1X01TTUdSZWFXTHBiMjJLNjdoUVZNOUZEeHBPLUNnZTNHQVd4aGQzS3M5MnNGUkpUSWlMNk5xd09Fd0RnVmV2WHhWNXpuZy16TTJPQy1ZcTRreEVOMGNJT3VUOTc0b19ZLW9NTmo2Vml4TFZzVjFROA?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:eaa79fd804d5019d4af6722b",
+      "id": "D5b5638c6f9838753",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-05T13:45:08+09:00",
+      "published_date": "2026-12-05",
+      "publisher": "Yahoo Finance UK",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "CTA Dec 2026 34.000 put (CTA261218P00034000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsYmRGYVJsN2p3d1o4U1NzM0RlMkJpZVVpb1ZfTC1pc3d0eGZDQVZibVR1d01EOUhwalBFRnh1ZVlFWFM3ZDFycWYxMTUtMnRuT0FxZmZIb2JEZnZaNzAta3RxVEFRUnhNZkhDMi11QlluVzZm?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:202c33405d78efe15632fce3",
+      "id": "D8a10eb21613953f8",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T09:22:19+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "FOREX.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "USD/JPY Outlook: Yen Strength Builds as Carry Trades Come Under Threat - FOREX.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWVCZVRSdVFkVlJpV1dSMTZ4MUJNU3k3X0l3SkNfZFBzQ2VjdFBEVmVzRkQxMUpEenZfUUx5aXdsNHg5S2lTMDFvUHZuTUJYd2FBLXFOdjZHNzhac0c5LU1KMkZpdGRTYXZJaG9ld2R1TzVVU0d3YXByZjZlNG9ub1dpRGxNQVd6VXJrNFBSLXFnc3pSM3E4RzdsRUV2WlJiQUk2LXBnS0t0Y3czcGcxN1Rnaw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:cc7447764e2fecbba90f58fe",
+      "id": "D21740b839f6555c3",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T05:30:05+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "Benzinga",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media Faces Bitcoin Loan Margin Call, and More Risks Remain - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSjBxd1RBaTRaODE1QngtV1J4TUhZVzlHbTdfbDFzcXpvWkVHQXVyWkIxVDl3dXlub0JNT1J6UW5qbnpXSWRRVTZPVWJUWWMxRjlDRHhYMjdIbTNDWjliTzZPZGU0MWtrU3lLN0p2OGxCMHAydTMwY1ZvNmFDZkltQ0ZiS0VMNUpLWUtxU0hLR0xhNjV3cnVORW9YNFRKV3dfeW5keEZwbDE2NTJtUTNfWlBpUE40djhUQWhIb3Bn?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:8085c2fc08a6f571c0b5fca5",
+      "id": "Dd5ad6ff1e406c438",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-05T20:18:00+09:00",
+      "published_date": "2026-12-05",
+      "publisher": "IndraStra Global",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bitcoin's Haven Claim Ran Into a Margin Call - IndraStra Global",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmJmWFVWa2V4bjNvVWhMTVl0dFNyTjdxSFZuVWJISUFDNFBtQWJIdHIzY3NSWi1rbUpPVnNNZFo4YzhtNUJTVjhkWkF2LTRvLXo0V283S1dQT2NCeDhLNFdOTzVGR1BPbDYzNEZPdmVRckdWNHJpejNTc2NkQmxzaQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:da4fa3e3e0eb254185b4d452",
+      "id": "Dfa9763fb6c30bd2d",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T02:44:04+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "CryptoRank",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media sends $25M to cover Blockchain.com Bitcoin margin call - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZN29qRzlzOXNzTGNndVFzRFFNVnFYYVdWaGlkOHk1bDVGOWV0N1VRS2w2Z1hydWl0M25Yd0hoUUhrcGhaV1hTbW1ySTJfb3pUeTRIQzhSODc4UkxPOS1vUmdLazV5QmVKNnpad2pqR2E2YU1kR0RBXw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:402bf7c403631f23664c2228",
+      "id": "De3fceaa800ad6a2f",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-05T18:30:12+09:00",
+      "published_date": "2026-12-05",
+      "publisher": "Mena FN",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media Moves $25M To Settle Margin Call On Bitcoin Loan: Report - Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamJmd2J0MVpUcFd5cXVGLTRsdl9ITkVYQnhvV0RGb2N2ckxUUUl3dV9FRWtjNV9Cb1V3NEdSMlhJLXBXZ2E0UVBjaXgzNlhvNUJmYlNoc1Q2UVBnUm1UMmVJUlZ4d2NHSmdTOVFhM19WaU9jd1YzS2ZhaVNKQ0lxVWFLZWIzdXNJNUdsNFRwclZ5dVM5ZUtoazRDQkU?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:7c94aeb7cb116851347817a0",
+      "id": "D21940b13d31963e9",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-05T20:15:08+09:00",
+      "published_date": "2026-12-05",
+      "publisher": "CryptoRank",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media Sends $25M After Bitcoin Loan Margin Call as BTC Dips to $42K - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjFvcUdMLUJHel9vOW5UN01vR19odTZyR2dyVW9RaTdEVXRVaHU1TWFUVHlfOWVVMVhkYkNnODVNdE9BdFZLMlBNU2IyQjRiUmVkRnpvdURxMzZXVWlNYjVmenB2TDE0NFIzVzVxRmJkcjczQTV6bnlZWE1WdkZSQS1kTDVJaVdsdWNGbUNTcldiaWItUW4tcGF4SjhYOWV3RmE2Y2F6dnY3REpCMXc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:fd69bd7979c4eb17da207e27",
+      "id": "D8feb153230b921b2",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T05:07:00+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "Howl.Link",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "10-Year Treasury COT Report: Hedge Funds Cut Their Net Short From A Record 2,566,916 Contracts - TalkMarkets - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pNHE0ZXh1MjNIdkNuczc5X01NMFo3T1hXX0hSSHY2UmQtbzFRMXB3TFBRSGFrckY0WkdV?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:578ea349a95408aa8670d251",
+      "id": "D04b62ac0f6be5e42",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-05T23:44:24+09:00",
+      "published_date": "2026-12-05",
+      "publisher": "Pluang",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media reportedly transferred $25 million after a margin call on its $200 million Bitcoin-backed loan. - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHZQWmNzaEZXeXhkTjFhbFdkLXdMcnZpeWpjLXdGS3F0WXdGZFpRVzhoVGhwckt6eXMyVHhOTVlLTi1NOEhZbENNd280UFpKR3RWNUtqOFVKNlRKZW1NZVdlRk1ZeDdiMDRPSmVGcXVBaVNTRFYzUVU5YWo3Xy1yVzA3MjJJbURyVHZ6RzZ2Z3NheXBGRWN0X3k0RE0yWjZ4MXc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:ca804518441be4b6aeefe32f",
+      "id": "Dcd4aebdcc84f9d9e",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-05T16:22:09+09:00",
+      "published_date": "2026-12-05",
+      "publisher": "CryptoRank",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report) - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRUNzeTFNaHhxTEw4RV9JMGlVel95TXkyc1lFQnIxNmN4QXhLV2ZZcEFhLXRPX3lfdW02bmFwUmk0LVdGbzMyQnBTc0RvekE4WUJsN293QUxNcDc5MDhUZnd1VndRdmJlR05KVzJaMlhMT09JQlBMczZtRnlYbENQRlIxZjV0ZE9McFZDU25pdTRuY3k4cm9sYUV4alRyNUxxU2NWdE81WklLYVh5QXNxUEI3VGE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:0e5542c06a57636bc468e631",
+      "id": "D8cc5eedebf513076",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T04:44:24+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "TradingView",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdm5TcmV3MHdXQVpsMDJ4eDRtd1Y2WGdQYWowbnFBSHNsZUR2MUtPVGk5TjNVWE9pM2hYekhhQS0yOGp1dEZTUjlBYkREUkFab2NOcm9aSTVCckp6RFNJUjFLQTMwZ08wRUhpNURIZm1fLWhyRkxWejc4V211My0xbmwxaVVydXpqaHFwdmMyRDZJZDNaMXpXaENycGxPbVZFaU05Y0FidTBZLU95NEstWnFuQVBkcDBILW1wdGVhdm5PYWVSRlE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:2d192c52c8cdec0d4aebc53a",
+      "id": "Dea910f205ab3e7bc",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T00:05:00+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "BigGo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bitcoin Slips Under $42,000 as $8.3 Billion in Futures Selling and a Trump Media Margin Call Compound the Pain - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84YUF5TDlZMXhRTXVCRGxlSDJDOUVJaVI1ODZ2N1pDcEoxYTZZTlo2NU1NUTJJakoyeDBOSGxVTWZXWUFnR1Rqd1BvYnhIS2FwNzc2NXZ2dnB2dXBKbEQ0X0lIQnI4U1pkQTVvT1g5SkhhWmNzN2c?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:e6bdc90288132b3593ab5ba2",
+      "id": "D1ec5982563e7ab61",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T10:15:53+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "CryptoTicker.io",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Crypto loan margin call: top up, repay or sell? - CryptoTicker.io",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pNDlCTmZyX0tVelZTYnpBSTR6MUoyYUxrVDVaRTFDd21oQW94RGxtQWZUeFRPVlUzckljMFBsY0cwNkl3NFFYMi1UX2hkZEdjLXdKQkszYmwxQlZJS3JLc282VFlxTEt0NXgxMlBvLXBsbUNLaGdFTmktOA?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:d9daf02161f69e1cc7c72619",
+      "id": "De11e08d17c2a0115",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-06T03:10:37+09:00",
+      "published_date": "2026-12-06",
+      "publisher": "Dosya Haber",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media Sends $25M to Meet Bitcoin Loan Margin Call - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVlM2QUZwX1kzalpVc3ZKRm5iZXV6OHFoRHBPZjl0dTBlcjhkZFdPNlpSbmsyUTItQnY0MUhReklIYTlra3pLWFpRWnJvU3dGRG5sZDZYQU5XN1JsUmdHaTBSNkFwMUFqa0JmUVJUSVBpY3NfR19Gb0ZlQkhMR1dYcjE5Tk9vN1k4WFA4M0YtYmtveU45NHhvX1o2OVMxUQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:93d725bb2ffe0e58df60293f",
+      "id": "D793612ea27346df1",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-05T16:40:04+09:00",
+      "published_date": "2026-12-05",
+      "publisher": "Coin Edition",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media Hit by $25M Bitcoin Margin Call - Coin Edition",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WOFBHRFBNSGF5THFhZXlZNHBkWkxMOVFLWmlWRHZIZ1ZabThWZWNJNkVQTWVoUDdwSWpRUWR5VjVfN1p3X0UxeVlOR2NabFFoSElndzkwRVhUVGFMX0wzNUxyWU9yczVfbHc?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-06T12:52:14.688401+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-06T12:52:14.688401+09:00",
+  "window_start_kst": "2026-12-05T12:52:14.688401+09:00",
+  "content_sha256": "8cb7dbc23fa22aedc8829fd305784b52a0751d589befc660aca3fc2326ba66fc"
+}
