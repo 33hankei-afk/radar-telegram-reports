@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-06",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-06T21:51:20+09:00",
-  "updated_at_kst": "2026-12-06T21:54:45+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-06T21:55:10+09:00",
+  "ended_at_kst": "2026-12-06T21:55:10+09:00",
   "attempt": 1,
   "verified_posts": 129,
   "checked_channels": 14,
@@ -74,7 +74,7 @@
   "history": [],
   "collection_request_id": "20261206T215137p0900-daily06",
   "collection_workflow_run_id": 47651629291,
-  "collection_source_status": "running",
+  "collection_source_status": "failed_after_14_channels",
   "artifact_id": 15988023996,
   "artifact_sha256": "8fdc5d244963316b5fdd814d595eb7d4a3827b3fa5a882190111a401e658b4d2",
   "report_entries": 60,
@@ -83,5 +83,18 @@
     "reports/2026-12-06.md": "success",
     "latest.md": "success",
     "latest.json": "success"
-  }
+  },
+  "validation_workflow_run_id": 47651886335,
+  "verification": {
+    "dated_json_date_kst": "2026-12-06",
+    "latest_json_date_kst": "2026-12-06",
+    "dated_json_entries": 60,
+    "latest_json_entries": 60,
+    "json_blob_match": true,
+    "markdown_blob_match": true,
+    "local_remote_json_blob_match": true,
+    "local_remote_markdown_blob_match": true,
+    "ci_conclusion": "success"
+  },
+  "report_status": "partial_published_verified"
 }
