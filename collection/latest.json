@@ -1,16 +1,16 @@
 {
   "schema": "telegram_collection_status_v1",
-  "request_id": "20261206T215137p0900-daily06",
-  "date_kst": "2026-12-06",
-  "execution_date_kst": "2026-12-06",
+  "request_id": "20261207T215201p0900-daily07",
+  "date_kst": "2026-12-07",
+  "execution_date_kst": "2026-12-07",
   "status": "running",
   "stage": "collecting",
-  "started_at_kst": "2026-12-06T21:51:48.759567+09:00",
-  "updated_at_kst": "2026-12-06T21:52:06.596631+09:00",
+  "started_at_kst": "2026-12-07T21:52:13.200293+09:00",
+  "updated_at_kst": "2026-12-07T21:52:23.963379+09:00",
   "ended_at_kst": null,
-  "checked_channels": 14,
-  "verified_full_channels": 14,
-  "verified_posts": 129,
+  "checked_channels": 4,
+  "verified_full_channels": 4,
+  "verified_posts": 198,
   "searfin_status": "failed",
   "failed_channels": [
     "searfin"
@@ -18,7 +18,7 @@
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview"
   ],
-  "evidence_path": "collection/snapshots/20261206T215137p0900-daily06.json",
+  "evidence_path": "collection/snapshots/20261207T215201p0900-daily07.json",
   "report_published": false,
-  "status_path": "collection/status/20261206T215137p0900-daily06.json"
+  "status_path": "collection/status/20261207T215201p0900-daily07.json"
 }
