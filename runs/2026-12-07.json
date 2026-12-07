@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-07",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-07T21:51:45+09:00",
-  "updated_at_kst": "2026-12-07T21:55:34+09:00",
+  "updated_at_kst": "2026-12-07T21:56:13+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 934,
@@ -19,7 +19,12 @@
     "maddingStock",
     "globaletfi"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-07.json",
+    "reports/2026-12-07.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
@@ -35,5 +40,11 @@
   "collection_source_status": "failed_after_54_channels",
   "artifact_id": 16061182440,
   "artifact_sha256": "165e24a80f3b0c90746988117d3d9125610c117ae52488fe7361f91365a4b095",
-  "report_entries": 348
+  "report_entries": 348,
+  "publication_results": {
+    "reports/2026-12-07.json": "success",
+    "reports/2026-12-07.md": "success",
+    "latest.md": "success",
+    "latest.json": "success"
+  }
 }
