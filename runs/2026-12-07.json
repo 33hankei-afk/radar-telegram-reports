@@ -3,18 +3,21 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-07T21:51:45+09:00",
-  "updated_at_kst": "2026-12-07T21:52:44+09:00",
+  "updated_at_kst": "2026-12-07T21:53:39+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 198,
-  "checked_channels": 4,
-  "verified_full_channels": 4,
+  "verified_posts": 709,
+  "checked_channels": 34,
+  "verified_full_channels": 33,
   "failed_channels": [
-    "searfin"
+    "searfin",
+    "aetherjapanresearch"
   ],
   "published_paths": [],
   "errors": [
-    "searfin: public read failed: ValueError: not an approved public channel preview"
+    "searfin: public read failed: ValueError: not an approved public channel preview",
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "progress checkpoint write conflict (409); refreshed and retried once"
   ],
   "history": [],
   "collection_request_id": "20261207T215201p0900-daily07",
