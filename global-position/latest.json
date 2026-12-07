@@ -3,61 +3,61 @@
     "ai_positioning": {
       "confidence": "보통",
       "counter_ids": [
-        "C04",
-        "C08"
+        "C05"
       ],
       "evidence_ids": [
-        "E01"
+        "E01",
+        "E04"
       ],
-      "label": "AI 장기 변동성 헤지 수요 증가, 현물 방향은 혼합",
+      "label": "하이퍼스케일러·반도체 위험축소, AI 내부 차별화 확대",
       "limitations": [
-        "장기 옵션 매수는 방향성 현물 매도와 동일하지 않습니다.",
-        "Tuteja의 최근 24시간 개별 발언과 새 프라임브로커 AI 장부는 확인되지 않았습니다."
+        "원 프라임브로커 수치표가 없어 gross/net 변화폭과 롱 매도·신규 쇼트 비중을 확인하지 못했습니다.",
+        "Tuteja의 최근 24시간 새 개별 발언은 없습니다."
       ],
-      "summary": "AI 종목의 큰 개별 변동과 눌린 장기 변동성 때문에 일부 펀드가 선도 변동성을 샀습니다. 이는 AI 과밀·분산거래 위험을 보여주지만, 동시에 단기 지수 헤지 해소와 교차시장 상대가치 거래가 있어 AI 현물의 일방적 롱 청산 또는 신규 쇼트로 단정할 수 없습니다."
+      "summary": "헤지펀드의 하이퍼스케일러 매도 지속 보도와 Nvidia·반도체 약세가 같은 방향을 가리켰습니다. 그러나 Meta·Alphabet은 상승했고, 장기 변동성 헤지 수요도 현물 방향성과 동일하지 않아 AI 전체의 일괄 청산으로 해석하지 않습니다."
     },
     "korea_path": {
-      "confidence": "낮음",
-      "counter_ids": [
-        "C07"
+      "confidence": "보통",
+      "counter_ids": [],
+      "evidence_ids": [
+        "E03"
       ],
-      "evidence_ids": [],
-      "label": "판단 자료 부족",
+      "label": "AI 대형주 경로의 외국인 매도, 지수는 장중 낙폭 회복",
       "limitations": [
-        "한국 관련 최신 데이터가 없어 전달 경로는 조건부입니다.",
-        "미국 AI 옵션 수요에서 한국 현물 매매 금액이나 방향을 산출하지 않았습니다."
+        "외국인 현물 순매도에서 해외 헤지펀드·롱 청산·파생헤지·신규 쇼트를 분리할 수 없습니다.",
+        "한국 수급은 하루 관측이며 인과관계나 이후 승률을 산출하지 않았습니다."
       ],
-      "summary": "한국장 개장 전이며 최근 24시간 새 외국인·기관·개인 수급이나 파생 포지션 원자료가 없습니다. 조건부로 AI 장기 변동성 가격 상승은 한국 반도체 옵션·현물의 위험예산을 제약할 수 있지만 실제 전달 여부는 확인되지 않았습니다."
+      "summary": "KOSPI에서 외국인 5,863억원과 기관 3,036억원 순매도, 삼성전자·SK하이닉스 약세가 확인돼 미국 AI 불안의 한국 전달 경로가 나타났습니다. 다만 지수는 장중 -2.16%에서 -0.34%로 회복했고 상승 종목이 더 많아 시장 전반의 일방적 디레버리징으로 보기는 어렵습니다."
     },
     "liquidity": {
       "confidence": "낮음",
       "counter_ids": [
-        "C03",
-        "C10"
+        "C07",
+        "C08"
       ],
       "evidence_ids": [],
       "label": "판단 자료 부족",
       "limitations": [
-        "주말 구간이라 미국 국채·repo의 새 시장 관측이 제한됩니다.",
-        "FOREX.com RSS 후보는 실제 원문이 11월 20일 자료여서 현재 창 신규 엔 캐리 근거에서 제외했습니다."
+        "이전 Fed·CEPR·BoE 연구는 현재 조달상태의 실시간 관측이 아닙니다.",
+        "국채 매수·금리 하락을 주식 매도로 자동 해석하지 않았습니다."
       ],
-      "summary": "최근 24시간 새 repo·basis·haircut·마진·엔 캐리 원자료를 확보하지 못했습니다. 장기 옵션 수요는 확인했지만 이를 조달 스트레스나 담보 부족의 증거로 승격하지 않았습니다."
+      "summary": "최근 24시간 새 repo·basis·haircut·마진·엔 캐리 원자료를 확보하지 못했습니다. 미국의 첫 23시간 거래는 정상 출범했지만 장외시간 거래량이 얇아 변동성이 커질 수 있다는 보도만 있어 조달 스트레스 판단으로 연결하지 않았습니다."
     },
     "pressure": {
       "confidence": "보통",
       "counter_ids": [
-        "C04",
-        "C05"
+        "C04"
       ],
       "evidence_ids": [
-        "E01"
+        "E01",
+        "E04"
       ],
-      "label": "장기 변동성 헤지 확대, 즉시 주식 방향 압력은 혼합",
+      "label": "재량 매도 압력 우세, 시스템 재매수는 조건부",
       "limitations": [
-        "E01은 일부 변동성 차익거래 펀드와 옵션시장 관측이며 전체 헤지펀드 장부 표본이 아닙니다.",
-        "Bloomberg Law 본문은 로그인 벽으로 일부만 공개됐고, 재전송 검색문으로 확인 범위를 보완했습니다."
+        "E01은 Morgan Stanley 원 고객노트가 아닌 유료 Substack의 공개 요약입니다.",
+        "E04는 가격·거래량 관측이며 헤지펀드 실장부가 아닙니다."
       ],
-      "summary": "일부 변동성 차익거래 펀드가 2027년 이후 AI·기술주 선도 변동성을 매수했지만, 단기 VIX 헤지는 빠르게 해소됐고 S&P 변동성 매도와 해외 변동성 매수가 함께 관측됐습니다. 따라서 헤지 수요 증가는 확인하되 이를 전체 펀드의 신규 주식 쇼트나 순노출 축소로 해석하지 않습니다."
+      "summary": "Morgan Stanley 프라임브로커를 인용한 보도는 헤지펀드가 반등 중에도 단일종목과 하이퍼스케일러를 줄였다고 전했고, 미국 증시도 AI·반도체 중심으로 하락했습니다. 반면 CTA·변동성목표의 매수 전망은 게시시각 미확인 자체 모델이므로 현재 체결 반대근거로 승격하지 않았습니다. 관측 구간의 압력은 매도 우위지만, 순노출 감소가 롱 청산인지 신규 쇼트인지 수치로 분해할 수 없습니다."
     }
   },
   "complete": true,
@@ -121,30 +121,29 @@
     {
       "access": "full_text",
       "actors": [
-        "CEPR",
-        "ECB 연구자",
-        "역외 헤지펀드",
-        "독일 국채 repo 딜러"
+        "pimco",
+        "PIMCO",
+        "Daniel Ivascyn",
+        "Bloomberg News"
       ],
-      "claim_type": "observed_metric",
-      "direction": "mixed",
-      "event_date": "2026-12-04",
-      "event_key": "cepr-euro-sovereign-repo-hf-20261204",
+      "claim_type": "opinion",
+      "direction": "hedge",
+      "event_date": "2026-11-24",
+      "event_key": "pimco-ivascyn-ai-disruption-bonds-20261124",
       "id": "C03",
       "mechanisms": [
-        "treasury_basis",
-        "repo_margin",
-        "gross_deleveraging",
-        "rates_credit"
+        "rates_credit",
+        "fund_flows",
+        "other"
       ],
-      "published_at_kst": "2026-12-04T09:23:03+09:00",
-      "published_date": "2026-12-04",
-      "publisher": "CEPR · VoxEU",
-      "source_kind": "primary",
-      "summary_ko": "2021~2024 규제자료 연구는 역외 헤지펀드가 독일 국채 repo 수요의 약 80%를 직·간접적으로 차지하며, 현물-선물 상대가치 포지션 때문에 repo 차입비용 변화에 거의 반응하지 않는다고 추정했습니다. 특별성(specialness)이 1% 높아질 때 공공부문은 담보대여를 늘렸고, 2022년에는 현물-선물 베이시스 확대와 헤지펀드 차입이 repo 금리를 ECB 정책금리에서 최대 60bp 벌렸습니다. 이는 12월 4일 공개된 구조 연구이지 2026년 12월의 실시간 레버리지 관측은 아닙니다.",
-      "title_ko": "CEPR: 유럽 국채 현물에는 탄력적, repo 차입에는 비탄력적인 역외 헤지펀드",
-      "title_original": "Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets",
-      "url": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets"
+      "published_at_kst": "2026-11-24T23:42:53+09:00",
+      "published_date": "2026-11-24",
+      "publisher": "Bloomberg News · Advisor Perspectives 재전문",
+      "source_kind": "news",
+      "summary_ko": "이전 취합 구간의 뒤늦게 검증된 자료입니다. Dan Ivascyn은 AI 자본지출·수익성·산업 교란이 금융경제와 실물경제의 연결을 강화해 성장 충격과 금융사고 위험을 높인다고 말했습니다. PIMCO는 약한 저품질 채권 보유를 2008년 이후 최저로 낮췄고 주요 펀드는 미 국채 5~10년 구간을 소폭 비중확대했습니다. 고품질 채권과 MBS를 유동성 원천으로 삼아 기업·ABS·CMBS 기회를 선별한다는 설명입니다. Bloomberg 인터뷰 재전문이며 게시시각은 후보 RSS에서 11월 24일 23:42:53 KST로 확인됐습니다.",
+      "title_ko": "Ivascyn: AI 금융충격 위험이 국채·고품질 채권의 분산가치를 강화",
+      "title_original": "Pimco’s Ivascyn Says AI Disruption Risk Boosts Bonds’ Appeal",
+      "url": "https://www.advisorperspectives.com/articles/2026/11/24/pimcos-ivascyn-ai-risk-boosts-bonds?topic=income"
     },
     {
       "access": "full_text",
@@ -175,6 +174,33 @@
       "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/"
     },
     {
+      "access": "partial_text",
+      "actors": [
+        "변동성 차익거래 헤지펀드",
+        "Herve Guyon",
+        "Societe Generale",
+        "AI 옵션 투자자"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "hedge",
+      "event_date": "2026-12-06",
+      "event_key": "bloomberg-ai-long-dated-vol-options-20261206",
+      "id": "C05",
+      "mechanisms": [
+        "crowding",
+        "dealer_gamma",
+        "other"
+      ],
+      "published_at_kst": "2026-12-07T00:00:00+09:00",
+      "published_date": "2026-12-07",
+      "publisher": "Bloomberg",
+      "source_kind": "news",
+      "summary_ko": "12월 6일 Bloomberg Law 공개 본문과 Bloomberg 기사 재전송의 확인 가능한 부분을 대조했습니다. 11월 충격 뒤 단기 주가지수 변동성은 낮아졌지만 일부 변동성 차익거래 펀드는 2027년 이후 AI 관련 변동성 확대에 대비해 장기·선도 변동성을 매수했다고 보도됐습니다. Societe Generale의 Herve Guyon은 일부 기술주·나스닥의 기간구조 역전과 오토콜 리헤징이 장기 변동성을 눌러 선도 변동성 매수 수요가 생겼다고 설명했습니다. 동시에 단기 VIX 급등 뒤 헤지가 빠르게 해소됐고, 일부는 S&P 500 변동성을 팔아 유럽 등 상대적으로 싼 변동성을 사는 교차시장 거래를 했습니다. 이는 장기 헤지 수요 관측이지 전체 헤지펀드의 주식 순매도나 신규 쇼트를 뜻하지 않습니다. Bloomberg Law 본문은 로그인 벽 뒤에서 일부만 공개돼 재전송 검색문으로 보완했습니다.",
+      "title_ko": "헤지펀드, AI 혼란 장기화에 대비해 장기 옵션 변동성 포지션 확대",
+      "title_original": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+      "url": "https://news.bloomberglaw.com/banking-law/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"
+    },
+    {
       "access": "full_text",
       "actors": [
         "LSEG Lipper",
@@ -184,7 +210,7 @@
       "direction": "mixed",
       "event_date": "2026-12-02",
       "event_key": "lseg-lipper-global-fund-flows-20261202",
-      "id": "C05",
+      "id": "C06",
       "mechanisms": [
         "fund_flows",
         "rates_credit"
@@ -201,108 +227,30 @@
     {
       "access": "full_text",
       "actors": [
-        "미국 주식 투자자",
-        "AI 대형주 투자자",
-        "미 국채 투자자"
+        "CEPR",
+        "ECB 연구자",
+        "역외 헤지펀드",
+        "독일 국채 repo 딜러"
       ],
       "claim_type": "observed_metric",
-      "direction": "risk_reduce",
+      "direction": "mixed",
       "event_date": "2026-12-04",
-      "event_key": "us-jobs-ai-selloff-20261204",
-      "id": "C06",
-      "mechanisms": [
-        "long_liquidation",
-        "crowding",
-        "rates_credit"
-      ],
-      "published_at_kst": "2026-12-05T06:18:00+09:00",
-      "published_date": "2026-12-05",
-      "publisher": "Associated Press",
-      "source_kind": "news",
-      "summary_ko": "12월 4일 S&P 500은 1.5%, Nasdaq은 2.4%, Dow는 0.8% 하락했습니다. AP는 AI 투자비용 대비 수익성 의문으로 Nvidia가 최대 하락 기여를 했고, 예상보다 약한 미국 고용보고서 뒤 국채금리가 낮아졌다고 보도했습니다. 지수 내부에서는 상승 종목이 하락 종목보다 많아 대형 AI주 집중 청산의 성격이 컸지만, 이 가격 움직임만으로 헤지펀드의 신규 쇼트와 롱 청산을 분해할 수는 없습니다.",
-      "title_ko": "AI주 급락으로 Nasdaq 2.4% 하락, 약한 고용 뒤 국채금리는 하락",
-      "title_original": "How major US stock indexes fared Friday 12/4/2026",
-      "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06"
-    },
-    {
-      "access": "full_text",
-      "actors": [
-        "한국 주식 투자자",
-        "삼성전자",
-        "SK하이닉스"
-      ],
-      "claim_type": "observed_metric",
-      "direction": "risk_reduce",
-      "event_date": "2026-12-04",
-      "event_key": "korea-ai-selloff-20261204",
+      "event_key": "cepr-euro-sovereign-repo-hf-20261204",
       "id": "C07",
       "mechanisms": [
-        "long_liquidation",
-        "crowding",
-        "fund_flows"
+        "treasury_basis",
+        "repo_margin",
+        "gross_deleveraging",
+        "rates_credit"
       ],
-      "published_at_kst": "2026-12-04T17:37:00+09:00",
+      "published_at_kst": "2026-12-04T09:23:03+09:00",
       "published_date": "2026-12-04",
-      "publisher": "ATS View",
-      "source_kind": "news",
-      "summary_ko": "12월 4일 KOSPI는 5,241.55로 5.01%, KOSDAQ은 711.39로 5.92% 하락했습니다. 삼성전자 -6.07%, SK하이닉스 -6.28%였고 거래량은 각각 20일 평균의 1.50배와 1.43배였습니다. 원/달러는 1,322.38원으로 0.24% 하락해 원화가 강해졌으므로 당일 급락을 환율 스트레스 하나로 설명하기 어렵습니다. 12월 3일 반도체 집중매수 뒤 하루 만의 급락은 과밀·차익실현 민감도를 보여주지만 실제 매매주체별 신규 쇼트 여부는 이 자료로 확인되지 않습니다.",
-      "title_ko": "KOSPI 5.01%·KOSDAQ 5.92% 급락, 삼성전자·SK하이닉스 6%대 하락",
-      "title_original": "KOSPI Sinks 5.01%, KOSDAQ 5.92%; Samsung Electronics Falls 6.07%",
-      "url": "https://atsview.com/en/closing/2026-12-04"
-    },
-    {
-      "access": "full_text",
-      "actors": [
-        "Goldman Sachs",
-        "Anshul Sehgal",
-        "AI·네오클라우드 투자자"
-      ],
-      "claim_type": "opinion",
-      "direction": "hedge",
-      "event_date": "2026-12-02",
-      "event_key": "goldman-sehgal-ai-capex-20261202",
-      "id": "C08",
-      "mechanisms": [
-        "crowding",
-        "net_exposure",
-        "rates_credit",
-        "other"
-      ],
-      "published_at_kst": null,
-      "published_date": "2026-12-04",
-      "publisher": "Goldman Sachs · Anshul Sehgal",
+      "publisher": "CEPR · VoxEU",
       "source_kind": "primary",
-      "summary_ko": "12월 2일 녹화·12월 4일 공개된 공식 대담에서 Anshul Sehgal은 네오클라우드 쇼트비중이 약 28%로 높고 AI 설비투자·신용스프레드·성장이 서로 증폭될 수 있다고 봤습니다. 기술에 대한 강세 관점을 유지하되, AI 설비투자가 꺾이면 Fed가 빠르게 완화할 수 있어 듀레이션 롱을 함께 두는 조합을 제시했습니다. 게시시각을 확보하지 못한 취합 경계일 자료이므로 방향 판단의 신규 근거에서는 제외했습니다.",
-      "title_ko": "Goldman Sehgal: AI 설비투자 롱에 듀레이션 롱 헤지를 결합",
-      "title_original": "Why AI Capex Will Impact Markets Beyond Tech in 2027",
-      "url": "https://www.goldmansachs.com/insights/the-markets/why-ai-capex-will-impact-markets-beyond-tech-in-2027"
-    },
-    {
-      "access": "full_text",
-      "actors": [
-        "pimco",
-        "PIMCO",
-        "Daniel Ivascyn",
-        "Bloomberg News"
-      ],
-      "claim_type": "opinion",
-      "direction": "hedge",
-      "event_date": "2026-11-24",
-      "event_key": "pimco-ivascyn-ai-disruption-bonds-20261124",
-      "id": "C09",
-      "mechanisms": [
-        "rates_credit",
-        "fund_flows",
-        "other"
-      ],
-      "published_at_kst": "2026-11-24T23:42:53+09:00",
-      "published_date": "2026-11-24",
-      "publisher": "Bloomberg News · Advisor Perspectives 재전문",
-      "source_kind": "news",
-      "summary_ko": "이전 취합 구간의 뒤늦게 검증된 자료입니다. Dan Ivascyn은 AI 자본지출·수익성·산업 교란이 금융경제와 실물경제의 연결을 강화해 성장 충격과 금융사고 위험을 높인다고 말했습니다. PIMCO는 약한 저품질 채권 보유를 2008년 이후 최저로 낮췄고 주요 펀드는 미 국채 5~10년 구간을 소폭 비중확대했습니다. 고품질 채권과 MBS를 유동성 원천으로 삼아 기업·ABS·CMBS 기회를 선별한다는 설명입니다. Bloomberg 인터뷰 재전문이며 게시시각은 후보 RSS에서 11월 24일 23:42:53 KST로 확인됐습니다.",
-      "title_ko": "Ivascyn: AI 금융충격 위험이 국채·고품질 채권의 분산가치를 강화",
-      "title_original": "Pimco’s Ivascyn Says AI Disruption Risk Boosts Bonds’ Appeal",
-      "url": "https://www.advisorperspectives.com/articles/2026/11/24/pimcos-ivascyn-ai-risk-boosts-bonds?topic=income"
+      "summary_ko": "2021~2024 규제자료 연구는 역외 헤지펀드가 독일 국채 repo 수요의 약 80%를 직·간접적으로 차지하며, 현물-선물 상대가치 포지션 때문에 repo 차입비용 변화에 거의 반응하지 않는다고 추정했습니다. 특별성(specialness)이 1% 높아질 때 공공부문은 담보대여를 늘렸고, 2022년에는 현물-선물 베이시스 확대와 헤지펀드 차입이 repo 금리를 ECB 정책금리에서 최대 60bp 벌렸습니다. 이는 12월 4일 공개된 구조 연구이지 2026년 12월의 실시간 레버리지 관측은 아닙니다.",
+      "title_ko": "CEPR: 유럽 국채 현물에는 탄력적, repo 차입에는 비탄력적인 역외 헤지펀드",
+      "title_original": "Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets",
+      "url": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets"
     },
     {
       "access": "full_text",
@@ -316,7 +264,7 @@
       "direction": "mixed",
       "event_date": "2026-11-12",
       "event_key": "boe-fsr-gilt-repo-leverage-20261127",
-      "id": "C10",
+      "id": "C08",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -333,6 +281,32 @@
       "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
     },
     {
+      "access": "full_text",
+      "actors": [
+        "한국 주식 투자자",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-04",
+      "event_key": "korea-ai-selloff-20261204",
+      "id": "C09",
+      "mechanisms": [
+        "long_liquidation",
+        "crowding",
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-04T17:37:00+09:00",
+      "published_date": "2026-12-04",
+      "publisher": "ATS View",
+      "source_kind": "news",
+      "summary_ko": "12월 4일 KOSPI는 5,241.55로 5.01%, KOSDAQ은 711.39로 5.92% 하락했습니다. 삼성전자 -6.07%, SK하이닉스 -6.28%였고 거래량은 각각 20일 평균의 1.50배와 1.43배였습니다. 원/달러는 1,322.38원으로 0.24% 하락해 원화가 강해졌으므로 당일 급락을 환율 스트레스 하나로 설명하기 어렵습니다. 12월 3일 반도체 집중매수 뒤 하루 만의 급락은 과밀·차익실현 민감도를 보여주지만 실제 매매주체별 신규 쇼트 여부는 이 자료로 확인되지 않습니다.",
+      "title_ko": "KOSPI 5.01%·KOSDAQ 5.92% 급락, 삼성전자·SK하이닉스 6%대 하락",
+      "title_original": "KOSPI Sinks 5.01%, KOSDAQ 5.92%; Samsung Electronics Falls 6.07%",
+      "url": "https://atsview.com/en/closing/2026-12-04"
+    },
+    {
       "access": "partial_text",
       "actors": [
         "Financial Times",
@@ -343,7 +317,7 @@
       "direction": "mixed",
       "event_date": "2026-12-05",
       "event_key": "ft-investing-after-buffett-20261205",
-      "id": "C11",
+      "id": "C10",
       "mechanisms": [
         "gross_deleveraging",
         "crowding",
@@ -371,7 +345,7 @@
       "institution": "Goldman Sachs",
       "name": "Shawn Tuteja",
       "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
-      "summary_ko": "12월 7일 실제 재검색: 최근 24시간 새 독립 발언 0건. 마지막 확인 자료는 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼 패널이나 공개 설명에는 Tuteja의 개별 발언 전문이 없어 이전 자료·관점 미확인으로 유지합니다."
+      "summary_ko": "12월 8일 실제 재검색: 최근 24시간 새 독립 발언 0건. 마지막 확인 자료는 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼 패널이며 개별 발언 전문이 없어 과거 관점·변화 미확인으로 유지합니다."
     },
     {
       "change": "미확인",
@@ -383,19 +357,19 @@
       "institution": "BofA Global Research",
       "name": "Michael Hartnett",
       "role": "최고 투자전략가 · Flow Show",
-      "summary_ko": "12월 7일 실제 재검색: RSS 제목 후보 1건은 확인했지만 원문을 확보하지 못했습니다. 공개된 다른 페이지는 날짜 표기와 6월 수치가 충돌해 12월 신규 발언으로 승격하지 않았습니다. 마지막 검증 가능 관점은 12월 4일 Flow Show의 경착륙 위험 과소평가·투매 전 위험축소이며 변화는 미확인입니다."
+      "summary_ko": "12월 8일 실제 재검색: 최근 24시간 새 독립 Flow Show 발언 0건. 날짜 표기와 본문 관측주간이 충돌하는 재게시물은 제외했습니다. 마지막 검증 가능 자료는 12월 4일 Flow Show의 경착륙 위험 과소평가·투매 전 위험축소이며 변화는 미확인입니다."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C09"
+        "C03"
       ],
       "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
       "id": "pimco",
       "institution": "PIMCO",
       "name": "PIMCO",
       "role": "기관 · Ivascyn / Balls / Wilding 등",
-      "summary_ko": "12월 7일 실제 재검색: Ivascyn/Balls/Wilding의 최근 24시간 새 금리·채권·조달 전망 0건. 마지막 30일 문맥은 11월 24일 Ivascyn의 고품질 채권 선호이며 변화는 미확인입니다."
+      "summary_ko": "12월 8일 실제 재검색: Ivascyn/Balls/Wilding의 최근 24시간 새 금리·채권·조달 전망 0건. Fund Selector Asia의 PIMCO 인사 영입 후보는 기관 시장전망이 아니어서 제외했습니다. 마지막 30일 문맥은 11월 24일 Ivascyn의 고품질 채권 선호입니다."
     }
   ],
   "coverage": [
@@ -403,133 +377,193 @@
       "name": "Shawn Tuteja",
       "note": "Goldman·Bloomberg·언론·공개 웹 재검색. 최근 24시간 새 독립 발언 0건.",
       "status": "checked",
-      "url": "https://podcasts.apple.com/us/podcast/all-options-considered-bloomberg-volatility-forum-2026/id1589459799?i=1000805690005"
+      "url": "https://www.goldmansachs.com/insights/the-markets/shawn-tuteja-on-bubble-concerns-and-the-ai-trade"
     },
     {
       "name": "Michael Hartnett · BofA Flow Show/FMS",
-      "note": "RSS 제목 후보 1건 확인, 본문 미확보. 날짜가 모호한 Investing.com 페이지는 6월 수치와 충돌해 신규 원문에서 제외.",
-      "status": "partial",
-      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+      "note": "공개 웹·언론 재검색. 최근 24시간 새 독립 발언 0건; 날짜·관측주간 충돌 재게시물은 제외.",
+      "status": "checked",
+      "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68"
     },
     {
       "name": "PIMCO · Ivascyn/Balls/Wilding",
-      "note": "PIMCO 공식 Insights와 공개 웹 재검색. 최근 24시간 새 전망 0건.",
+      "note": "PIMCO 공식 Insights와 공개 웹 재검색. 새 전망 0건; 인사 영입 후보는 시장전망이 아니어서 제외.",
       "status": "checked",
       "url": "https://www.pimco.com/us/en/insights"
     },
     {
       "name": "글로벌 헤지펀드·프라임브로커 gross/net·롱/숏",
-      "note": "Bloomberg의 일부 변동성 차익거래 펀드 장기 옵션 수요 확인. 현재 창 새 PB gross/net·롱/숏 실장부는 없음.",
+      "note": "Morgan Stanley PB 인용 2차 보도에서 단일종목·하이퍼스케일러 매도 지속 확인. 원 고객노트·수치표는 미확보.",
       "status": "partial",
-      "url": "https://news.bloomberglaw.com/banking-law/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"
+      "url": "https://thedarksideoftheboom.substack.com/p/still-no-chase-morgan-stanley-finds"
     },
     {
       "name": "CTA·변동성 목표·딜러 감마",
-      "note": "최근 24시간 새 모델·체결자료 0건. 12월 2일 Citadel 공식 자료를 이전 문맥으로 유지.",
-      "status": "checked",
-      "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/"
+      "note": "Sophos Alpha 조건부 모델 확인. 게시시각 미확인 경계일 자료라 현재 판단 근거에서 제외; 실제 체결액이 아님.",
+      "status": "partial",
+      "url": "https://sophosalpha.substack.com/p/how-systematic-buying-could-squeeze"
     },
     {
       "name": "펀드·ETF 자금흐름",
-      "note": "최근 24시간 새 공식 주간 흐름 0건. 이전 Lipper·EPFR 표본만 문맥 유지.",
+      "note": "최근 24시간 새 공식 주간 흐름 0건. 12월 2일 종료 Lipper 표본은 이전 자료로 유지.",
       "status": "checked",
-      "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+      "url": "https://www.reuters.com/markets/"
     },
     {
       "name": "국채 베이시스·레포·마진·엔 캐리",
-      "note": "공식·언론 공개검색 완료. 현재 창 새 원자료 0건. FOREX.com RSS 재전송은 원문이 11월 20일이라 신규에서 제외.",
-      "status": "partial",
-      "url": "https://www.forex.com/en-us/news-and-analysis/usd-jpy-outlook-yen-strength-builds-as-carry-trades-come-under-threat/"
-    },
-    {
-      "name": "13F·CFTC 공시",
-      "note": "공개 CFTC 재가공 페이지가 동적 캐시에서 상충해 현재 수치를 승격하지 않음. COT는 화요일 관측·금요일 공시 지연, 13F는 쇼트·현금·대부분 파생 미포함.",
+      "note": "Fed·SEC·CFTC·언론 공개검색 완료. 현재 창 새 조달·헤어컷·basis 원자료 0건.",
       "status": "checked",
       "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
     },
     {
-      "name": "한국 직접 전달 경로",
-      "note": "월요일 개장 전으로 새 수급 0건. 12월 4일 가격·거래량은 이전 자료로만 유지.",
+      "name": "13F·CFTC 공시",
+      "note": "새 13F 없음. COT 최신 공시는 12월 1일 관측분으로 지연돼 있고 13F는 쇼트·현금·대부분 파생 미포함.",
       "status": "checked",
-      "url": "https://atsview.com/en/closing/2026-12-04"
+      "url": "https://www.sec.gov/edgar/search/"
+    },
+    {
+      "name": "한국 직접 전달 경로",
+      "note": "12월 7일 KOSPI·외국인·기관 수급과 반도체 주가 확인. 투자자별 파생·헤지펀드 식별은 불가.",
+      "status": "checked",
+      "url": "https://en.yna.co.kr/view/AEN20261207006351320?section=k-biz/stocks"
     },
     {
       "name": "언론·공식 원문",
-      "note": "Bloomberg Law 부분본문, Bloomberg 재전송, Citadel·PIMCO·Goldman 공식 경로 확인. Bloomberg 전체본문과 Hartnett 제목 후보 본문은 미확보.",
+      "note": "Reuters·Yonhap 전문, Sophos 공개문, Morgan Stanley 인용 Substack 부분본문 확인. Morgan Stanley 원 고객노트는 미접근.",
       "status": "partial",
-      "url": "https://news.bloomberglaw.com/banking-law/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"
+      "url": "https://www.marketscreener.com/news/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dc8df422"
     },
     {
       "name": "공개 커뮤니티",
-      "note": "Reddit RSS 3개 채널은 HTTP 오류. 제한된 공개 웹 대체검색을 수행했으며 현재 창의 검증 가능한 관련 새 글 0건.",
-      "status": "partial",
+      "note": "Reddit·공개 투자 커뮤니티 검색 완료. 현재 창의 독립 검증 가능한 관련 새 주장 0건.",
+      "status": "checked",
       "url": "https://www.reddit.com/r/investing/new/"
     },
     {
       "name": "기사 후보 수집",
-      "note": "원격 discovery/latest.json 17건 확인. Hartnett 제목 후보만 현재 창에 포함했고, 엔 캐리 재전송·암호화폐 기업 마진콜·창 밖 후보는 판단에서 제외.",
+      "note": "원격 discovery/latest.json 후보 2건 확인. Morgan Stanley 후보는 원문 부분 확인 후 승격; PIMCO 인사 기사는 전망이 아니어서 제외.",
       "status": "checked",
       "url": "https://github.com/33hankei-afk/radar-telegram-reports/blob/main/global-position/discovery/latest.json"
     }
   ],
-  "coverage_note": "최근 24시간 신규 검증 자료는 Bloomberg의 AI 장기 변동성 옵션 기사 1건이며, Hartnett RSS 제목 후보 1건은 본문 미확인으로 분리했습니다. Tuteja·PIMCO의 새 독립 발언은 0건이고 Hartnett도 새 독립 원문은 확인하지 못했습니다. 공개 커뮤니티 RSS 실패 뒤 제한된 웹 대체검색을 했으며 새 검증 글은 없었습니다. 월요일 한국장 개장 전이라 실시간 gross/net·한국 수급·repo 판단은 제한했습니다.",
-  "date_kst": "2026-12-07",
+  "coverage_note": "최근 24시간 신규 자료는 Morgan Stanley 프라임브로커 인용 보도, Sophos Alpha 조건부 시스템 모델, Reuters 미국시장 종가, Yonhap 한국 수급입니다. Tuteja·Hartnett·PIMCO의 새 독립 발언은 0건입니다. 헤지펀드의 AI·하이퍼스케일러 매도 지속 보도와 CTA·변동성목표의 향후 매수 모델은 관측과 전망으로 분리했습니다. 새 repo·basis·마진 원자료와 커뮤니티 독립 검증 주장은 없었습니다.",
+  "date_kst": "2026-12-08",
   "entries": [
     {
       "access": "partial_text",
       "actors": [
-        "변동성 차익거래 헤지펀드",
-        "Herve Guyon",
-        "Societe Generale",
-        "AI 옵션 투자자"
+        "Morgan Stanley Prime Brokerage",
+        "Nick Savone",
+        "주식 롱숏 헤지펀드",
+        "AI 하이퍼스케일러"
       ],
       "claim_type": "reported_flow",
-      "direction": "hedge",
-      "event_date": "2026-12-06",
-      "event_key": "bloomberg-ai-long-dated-vol-options-20261206",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-07",
+      "event_key": "morgan-stanley-global-reflections-no-chase-20261207",
       "id": "E01",
       "mechanisms": [
-        "crowding",
-        "dealer_gamma",
-        "other"
+        "long_liquidation",
+        "net_exposure",
+        "crowding"
       ],
-      "published_at_kst": "2026-12-07T00:00:00+09:00",
+      "published_at_kst": "2026-12-07T12:30:37+09:00",
       "published_date": "2026-12-07",
-      "publisher": "Bloomberg",
+      "publisher": "The Dark Side Of The Boom",
       "source_kind": "news",
-      "summary_ko": "12월 6일 Bloomberg Law 공개 본문과 Bloomberg 기사 재전송의 확인 가능한 부분을 대조했습니다. 11월 충격 뒤 단기 주가지수 변동성은 낮아졌지만 일부 변동성 차익거래 펀드는 2027년 이후 AI 관련 변동성 확대에 대비해 장기·선도 변동성을 매수했다고 보도됐습니다. Societe Generale의 Herve Guyon은 일부 기술주·나스닥의 기간구조 역전과 오토콜 리헤징이 장기 변동성을 눌러 선도 변동성 매수 수요가 생겼다고 설명했습니다. 동시에 단기 VIX 급등 뒤 헤지가 빠르게 해소됐고, 일부는 S&P 500 변동성을 팔아 유럽 등 상대적으로 싼 변동성을 사는 교차시장 거래를 했습니다. 이는 장기 헤지 수요 관측이지 전체 헤지펀드의 주식 순매도나 신규 쇼트를 뜻하지 않습니다. Bloomberg Law 본문은 로그인 벽 뒤에서 일부만 공개돼 재전송 검색문으로 보완했습니다.",
-      "title_ko": "헤지펀드, AI 혼란 장기화에 대비해 장기 옵션 변동성 포지션 확대",
-      "title_original": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-      "url": "https://news.bloomberglaw.com/banking-law/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"
+      "summary_ko": "12월 7일 Stephen Innes의 공개 요약에서 Nick Savone의 Morgan Stanley 'Global Reflections'와 프라임브로커 자료를 인용해, 헤지펀드가 지수 반등에도 단일종목 노출을 계속 줄이고 AI 하이퍼스케일러를 매도했다고 전했습니다. 보고된 레버리지 지표의 개선에도 광범위한 재량 매수는 돌아오지 않았고, AI 사용 증가와 별개로 수익화 경제성에 대한 선택성이 커졌다는 설명입니다. 원 Morgan Stanley 고객 노트와 수치표는 확보하지 못했고 공개 본문도 유료벽 앞부분만 확인했으므로, 전체 프라임북의 확정 수치가 아닌 2차 보도 흐름으로 분류합니다. RSS 게시시각은 12월 7일 12:30:37 KST로 확인했습니다.",
+      "title_ko": "Morgan Stanley 인용 보도: 반등 중에도 헤지펀드는 하이퍼스케일러 매도를 지속",
+      "title_original": "Still No Chase: Morgan Stanley Finds Hedge Funds Selling More Hyperscalers Into the Rebound",
+      "url": "https://thedarksideoftheboom.substack.com/p/still-no-chase-morgan-stanley-finds"
     },
     {
-      "access": "headline_only",
+      "access": "partial_text",
       "actors": [
-        "hartnett"
+        "Sophos Alpha",
+        "CTA",
+        "변동성 목표 전략",
+        "주식 롱숏 헤지펀드"
       ],
-      "claim_type": "unverified",
-      "direction": "unknown",
-      "event_date": null,
-      "event_key": "headline:6ed806da4563588f72efba83",
+      "claim_type": "opinion",
+      "direction": "risk_add",
+      "event_date": "2026-12-07",
+      "event_key": "sophos-systematic-buying-squeeze-20261207",
       "id": "E02",
       "mechanisms": [
-        "fund_flows",
-        "rates_credit"
+        "net_exposure",
+        "cta",
+        "vol_control",
+        "short_covering",
+        "dealer_gamma"
       ],
-      "published_at_kst": "2026-12-06T12:30:46+09:00",
-      "published_date": "2026-12-06",
-      "publisher": "The Dark Side Of The Boom",
-      "source_kind": "candidate",
-      "summary_ko": "제목 기반 요약 · 본문 미확인. 공개 RSS에서 제목과 게시시각만 확인했습니다. 동일 주제를 다룬 Investing.com 페이지는 '12/06/2026' 표기와 달리 본문 수치가 6월 10일 종료 주간을 가리켜 12월 신규 발언 원문으로 확정하지 않았습니다. 따라서 이 후보는 Hartnett의 새 입장이나 방향 판단 근거로 사용하지 않습니다.",
-      "title_ko": "채권이 버블을 터뜨린다: Michael Hartnett의 다음 시장 사이클 로드맵",
-      "title_original": "Bonds Pop Bubbles: Michael Hartnett's Roadmap Through the Next Market Cycle",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUI3SV90cS1MY1F6bl9IRU9ESmJ5eFM3UzRCaGhuRk5YV0NjTTBtUTFaaEtURFNDbFVvZUROdjY1SnlaM2R4ZjJkek5CR1gxN2gwclh5dDhCSFBZV0J4VHFoRGtQQTBhSHNqdElUcWtqT0NhYmp3NFNaMk5Fc05uMVo5ekJOQQ?oc=5"
+      "published_at_kst": null,
+      "published_date": "2026-12-07",
+      "publisher": "Sophos Alpha",
+      "source_kind": "news",
+      "summary_ko": "12월 7일 독립 퀀트 리서치 Sophos Alpha는 CTA가 S&P 순쇼트이고 최근 3개월 2,000억달러 이상을 매도한 뒤, 향후 한 달 약 1,000억달러의 시스템 매수 여지가 있다고 추정했습니다. 미국 주식 롱숏 펀드 순노출은 8월 중순 약 58%에서 11월 20일 39%로 낮아졌고, gross는 여전히 높고 롱/숏 비율은 5년 저점이라고 설명했습니다. 이는 자체 모델과 2차 프라임브로커 자료에 기반한 조건부 전망이며 실제 체결 예정액이나 전체 펀드 장부가 아닙니다. 게시시각은 확보하지 못해 경계일 신규 판단 근거로 사용하지 않았습니다.",
+      "title_ko": "독립 모델: CTA·변동성목표 재매수가 저노출 헤지펀드를 압박할 수 있음",
+      "title_original": "How Systematic Buying Could Squeeze Hedge Funds",
+      "url": "https://sophosalpha.substack.com/p/how-systematic-buying-could-squeeze"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 외국인 투자자",
+        "한국 기관 투자자",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-07",
+      "event_key": "yonhap-kospi-ai-volatility-20261207",
+      "id": "E03",
+      "mechanisms": [
+        "long_liquidation",
+        "fund_flows",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-07T16:09:00+09:00",
+      "published_date": "2026-12-07",
+      "publisher": "Yonhap News Agency",
+      "source_kind": "news",
+      "summary_ko": "12월 7일 KOSPI는 장중 2.16% 하락한 뒤 낙폭을 줄여 5,223.94(-0.34%)로 마감했습니다. 외국인은 5,863억원, 기관은 3,036억원을 순매도했고 삼성전자와 SK하이닉스는 각각 1.75%, 1.52% 하락했습니다. 다만 상승 종목이 하락 종목보다 많았고 원화는 달러 대비 강세를 보였으므로, 지수 결과는 AI 대형주·외국인 매도 압력과 장중 저가매수가 함께 있었음을 뜻합니다. 이 수급만으로 해외 헤지펀드의 신규 쇼트 여부는 확인할 수 없습니다.",
+      "title_ko": "AI 변동성 속 KOSPI 0.34% 하락, 외국인 5,863억원 순매도",
+      "title_original": "Seoul stocks close tad lower amid AI volatility",
+      "url": "https://en.yna.co.kr/view/AEN20261207006351320?section=k-biz/stocks"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "Nvidia",
+        "AI 하이퍼스케일러",
+        "반도체 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-07",
+      "event_key": "reuters-us-ai-selloff-20261207",
+      "id": "E04",
+      "mechanisms": [
+        "crowding",
+        "fund_flows",
+        "other"
+      ],
+      "published_at_kst": "2026-12-08T06:53:00+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 7일 S&P 500은 1.02%, Nasdaq은 1.49%, 반도체지수는 약 4% 하락했고 VIX는 23.96으로 1.59포인트 올랐습니다. Nvidia는 5.7% 하락했지만 Meta는 약 4%, Alphabet은 0.9% 상승해 AI 내부 차별화가 이어졌습니다. 거래량은 178.1억주로 20일 평균 194.4억주보다 적었습니다. 이는 시장가격 관측이며 E01의 프라임브로커 보도를 보완하지만, 가격만으로 롱 청산과 신규 쇼트를 분해하지 않습니다.",
+      "title_ko": "AI 성장 우려로 미국 증시 하락, 반도체지수 약 4% 밀림",
+      "title_original": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+      "url": "https://www.marketscreener.com/news/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dc8df422"
     }
   ],
-  "generated_at_kst": "2026-12-07T09:01:37+09:00",
+  "generated_at_kst": "2026-12-08T08:37:17+09:00",
   "producer": "gpt_verified",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-07T09:01:37+09:00",
-  "window_start_kst": "2026-12-06T09:01:37+09:00",
-  "content_sha256": "646300be3b2026add649ba9a7395cf7ebde856a5dc35d6725b92ac5fd2589395"
+  "window_end_kst": "2026-12-08T08:37:17+09:00",
+  "window_start_kst": "2026-12-07T08:37:17+09:00",
+  "content_sha256": "cd844212642022b1924c9390aa4462ac7375ca2aa8aa9a2f172fc3750158cfa3"
 }
