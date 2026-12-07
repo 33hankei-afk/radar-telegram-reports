@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-07",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-07T21:51:45+09:00",
-  "updated_at_kst": "2026-12-07T21:54:35+09:00",
+  "updated_at_kst": "2026-12-07T21:55:34+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 934,
@@ -12,7 +12,12 @@
   "failed_channels": [
     "searfin",
     "aetherjapanresearch",
-    "report_figure_by_offset"
+    "report_figure_by_offset",
+    "bio_shinhan",
+    "goupstock",
+    "rafikiresearch",
+    "maddingStock",
+    "globaletfi"
   ],
   "published_paths": [],
   "errors": [
@@ -20,10 +25,15 @@
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
     "progress checkpoint write conflict (409); refreshed and retried once",
     "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview",
-    "collector/checkpoint failed: ValueError"
+    "collector/checkpoint failed: ValueError",
+    "수집기 중단으로 고정 59채널 중 5개 미처리; 실제 글 0건과 구분",
+    "원문 934건 중 이미지·첨부 미판독 302건"
   ],
   "history": [],
   "collection_request_id": "20261207T215201p0900-daily07",
   "collection_workflow_run_id": 47824483751,
-  "collection_source_status": "failed_after_54_channels"
+  "collection_source_status": "failed_after_54_channels",
+  "artifact_id": 16061182440,
+  "artifact_sha256": "165e24a80f3b0c90746988117d3d9125610c117ae52488fe7361f91365a4b095",
+  "report_entries": 348
 }
