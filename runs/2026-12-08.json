@@ -3,24 +3,25 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-08T21:13:30+09:00",
-  "updated_at_kst": "2026-12-08T21:15:11+09:00",
+  "updated_at_kst": "2026-12-08T21:16:05+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 676,
-  "checked_channels": 34,
-  "verified_full_channels": 33,
+  "verified_posts": 965,
+  "checked_channels": 59,
+  "verified_full_channels": 57,
   "failed_channels": [
     "searfin",
-    "aetherjapanresearch"
+    "aetherjapanresearch",
+    "report_figure_by_offset"
   ],
   "published_paths": [],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
-    "progress checkpoint write conflict; refreshed and retried once",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview"
   ],
   "history": [],
   "collection_request_id": "20261208T211345p0900-daily08",
   "collection_workflow_run_id": 48057486131,
-  "collection_source_status": "running"
+  "collection_source_status": "partial"
 }
