@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-08",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-08T21:13:30+09:00",
-  "updated_at_kst": "2026-12-08T21:16:05+09:00",
+  "updated_at_kst": "2026-12-08T21:16:51+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 965,
@@ -18,10 +18,14 @@
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview"
+    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview",
+    "원문 965건 중 이미지·첨부 미판독 313건"
   ],
   "history": [],
   "collection_request_id": "20261208T211345p0900-daily08",
   "collection_workflow_run_id": 48057486131,
-  "collection_source_status": "partial"
+  "collection_source_status": "partial",
+  "artifact_id": 16164634336,
+  "artifact_sha256": "3d23a6b793a44dca1ab23457576fee248936191ba26c5fb3598c75c9d611e6fd",
+  "report_entries": 369
 }
