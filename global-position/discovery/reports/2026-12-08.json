@@ -1,0 +1,341 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 4,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 4,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-08",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:8ad1a46656a5a2ea0be458a1",
+      "id": "D9d2658034175ea6d",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T07:50:00+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "TradingView",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Pimco Dynamic Income Strategy Fund 10% Owner Sold Shares Worth Over $835K - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN0NtVENPaXRuMHZZbDZULW4zSmVUX0FzT1d2UUNHNUVVS19YUEFVRkQ0UExVVThyY3pyMHNSMUl4cV9OeHhJSEotUkV0QmpBUGNuQURJSldFNmhZTVh3bEg4U1J0dTNXY0FvS1dha29IZ3JyMXZnNDE5QUZtaDBMRWJBeS1MQ0EwU3E2aWpnTG5UZVNzcWlDR190T0ZKNTFXYWktMjFhVWRjVXdJV19oaXhDUlNSYnBhVzlORENIbGNYbjYzeG1lcGsteTBJdw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:e14c0e021b00fbd8d0882d64",
+      "id": "D2d32346ef9809c3e",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T04:30:34+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "The Dark Side Of The Boom",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge Funds Are Choosing Not to Play - The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlpEX3FxM0V4dmQzNmJEUVZELUl3MERkdnJkSWt1Xy1YMHp4cHZkUkNBLVhYVXJLY0NGUGt4Nk5xS2FWUzh1OVVPMU51UzZtQWRSbDQwTmwtTENGZFFPZWlRSWpSSmZBS3gxd2xvSzN3QVpMcENUcVZDdVBfTk1mNnllRXFNQkk?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:cafcb999fd476c0b2e4f951c",
+      "id": "Dea0b9fba680196a2",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T05:14:55+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Yahoo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "5 Most Popular Undervalued Stocks Among Hedge Funds - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2ozTHRXM0dGTkxwUUZMRmxFMXJEbzR1VDZ0ZXQ4d1BYM09oTXB1Ni0wbWkwa0ZLV2Z6aFFZSDF2YzZhRjlsQno0dE9WWU5qSVBkOTE3QS1raEhkcUFob1pIcXY1WU5TbEhTTTVxUmt3bmhtYWR4elNhdm43OHhmRU1YckhwVXN4bzVDWG81LUVsU3FQcjk4R1R1LWpkeVE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:ad1c0565eab7ab7834606a21",
+      "id": "Dd51fc5a9c7985cd2",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T12:08:51+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Moomoo",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Citi assesses the quality of the global equity rebound: U.S. stocks rely on short covering, Europe sees healthier long inflows, while crowded short positions in Asia emerge as the biggest variable. - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2YxWmRKVWpKME9BTlBFMFl5TGJPbUpOTmd0VFp3Y1I0MFJ6ak9NRWlkVjFQRWgxODAtdUpzcXB6dEhKa3NFWVU5dXIzLUVadkUwZkpCT0RoejVBSGM5akFudGxlOERuQVhXVWpsbUoyeGF2c1NUMmZIT3lGclBWWmQtbHpfWDVpZ0s5dWM4MUVpRmZGTUd4QTBIZXpxYmlXOC1N?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:60e604df419f33344c9090cd",
+      "id": "Ddad855dc16a4b21a",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T02:54:02+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Crypto Briefing",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bitcoin rebound driven by short covering rather than fresh demand, Bitunix says - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XMWdjWHFiWk1OTzhqWmtnVW0yX0JISjM5dVd5Qk9rc2JDQjR1a2FzSUlZRlMycHgyUkpoVk1xTUp1cGZPTFVmQl9TWEZJWXJITk1jWTVBa0Z5VkdweGZvMy1Id2dGcXJQRURuV2VfSWQxWWN3?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:8973ce02d038523593b6b441",
+      "id": "D0bfbe1f2c1287f5b",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-07T19:32:05+09:00",
+      "published_date": "2026-12-07",
+      "publisher": "Investing.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge funds return to buying global stocks after five-week pause - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEZHN2VENm56UEloLUZmTlNKbmxmY1c5UXBSMWNhNl9CcVRHUk4yWlZMbHh5VWNVV0pla0d5alBaOVBacXlNelRxMEpUcm5rZXBWT24yeUhYOGc4djQyVVRWRGZkYXY5TTZfTTNBSXVFVzJGZXliUVVTM0ZpS0tDdmRHTGRvZ1ZUczB0VE1PanJhMnpzOElLTnpqckRyV2RWNVhJNmdCcERWNU1xYTFzVGFHMEhqVFdnMTZqSHNHRWNfd1k?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:7c2081f252a1011e17209184",
+      "id": "De383eee5ad7186b1",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T06:17:56+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Smartkarma",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "S&P/​​​​ASX Index Rebalance (Dec 2026): All Changes Were Forecast; Short Covering on the Horizon - Smartkarma",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR0I2dXRRU3dFXzFRZXcwYVRqdEJfN0tBMGhsZ1FXa01WMmVnRnpFZU9ncmM3eXlXQmhNOXBZV2RCdjVodVYxdFlzRGQxUDJyeEFHS1htQkE0OENnWmtBNkV1NkdnajA1UmdQOFRJaFBEdVBYbWowei1NSjYtZU94OWQ1bS1XTEdBdjhyVHl5ZER4UzUwRXNla0QwelY1R3dZZTFubUlvcDdzbnZ4MjVySHZYZUNjTEw1SDZ1ejVsV2VXdndGXzRCckFnYjExdjlrRktLUVlhNG9Kb1ZhOVBfYkp0WmtIbGZfWnFN?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:791d6e801c0c00480e8226e1",
+      "id": "Dd8f2b977e6d2814b",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T11:56:40+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Blockhead",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bitcoin’s $9 Billion Capitulation Marks a Macro Margin Call - Blockhead",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDNHREpKbFgzM2tlejdyYmdHWm1maW9PSThydHpvbFpWWmRSemRzVmhSU3o4bDlBNW9xZHBwVmFpUkJqQ1luMmJudjhHVWE1VTA5ZzE3akR2TnJtVDNxU2xsOEpLMURlZHZ1R0tqbGVGbkpnU3lLb1Q5SWZLUzV2ZDdJMzNiM2lrSW8tcDdhMkFNZjlNTjd5azRR?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:8257f9800c14ee8dba91d8b4",
+      "id": "D0cb4a4914e4ea787",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T06:14:52+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Yahoo! Finance Canada",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media Shares Close At All-Time Low After Bitcoin Price Slide Reportedly Triggered Margin Call - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2E4Z1YwQVpwUlREa0Z4ZzFxN2hXQ0EtTU56bE1RODE4OGNxLW1mSWd3TGdPWVphcVJVWUZDWUItR254N3daOUZncW1aZkVYcTNqTDFQbzRzN3B5bW80TW9JdDVBYTZDRnJWQ0czdGd3UVhpUF9Rbml0Z2tqZFBRMHhpS1U?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:e5d266dbbf2328c982c874e1",
+      "id": "D1ff33dc68ea8a650",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-07T23:17:07+09:00",
+      "published_date": "2026-12-07",
+      "publisher": "Coinpaper",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "XRP Price Crash: Could Institutional Borrowers Face Millions in Margin Calls? - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFdYcmJrMXJQN1ZHeEhKYjJVTUNEcmpNaXQwSkZlQXJ5bGZmdElfNkpXV3otanZ6VmVCOENnLUFLcnlscnZqaWhycVdGY3NtUWZvd3hEOXhwOE43VGFKT0pLdVRzUUFKMTU2UUd6T0NMbGZFTnp1bExNa3B6amhYWm1DOWFVS05yYjZWYnNwR1BpTllzaXFVU2ZVM2EtbFI3Q2xUOFVn?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:e154659b03a7d29062151f0c",
+      "id": "D811538b70af0c3dc",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T02:23:53+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Pluang",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "TMTG posted $25 million and about 575 BTC after a margin call on its Blockchain.com-backed loan. - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeEpLQ1RsZ2FPZ2dNY1pfbnNqRzVabWdpYkIweFJfRGhydTNsQTVOLXZlRlpQa0EtYTN6UEZVdDl0dUJudEhWSGFhUjRaczU5V3VmemEwYzc3YXNKUzhyQ09RUWxpbkpHYy1ZWjMwS0VGZTdBTDdvU0l3MGFVUlZEakhFYm9EMlJjUlFCTmNORW9WZw?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-08T17:07:30.467316+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-08T17:07:30.467316+09:00",
+  "window_start_kst": "2026-12-07T17:07:30.467316+09:00",
+  "content_sha256": "a17564c784954d446be16ff4595dde5b6680e7f75e7c4d9e0c93fde1c9536b91"
+}
