@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-09",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-09T21:41:40+09:00",
-  "updated_at_kst": "2026-12-09T21:44:21+09:00",
+  "updated_at_kst": "2026-12-09T21:45:14+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 987,
@@ -20,10 +20,14 @@
     "yeouidostory2: #120844: view counter missing/invalid",
     "yeouidostory2: #120845: view counter missing/invalid",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview"
+    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview",
+    "원문 987건 중 이미지·첨부 미판독 327건"
   ],
   "history": [],
   "collection_request_id": "20261209T214156p0900-daily09",
   "collection_workflow_run_id": 48304290230,
-  "collection_source_status": "partial"
+  "collection_source_status": "partial",
+  "artifact_id": 16284548226,
+  "artifact_sha256": "c4eea4d37f666dea34437e9c168a7014e7498469a841f310b098d49851c01695",
+  "report_entries": 348
 }
