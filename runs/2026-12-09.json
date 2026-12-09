@@ -3,20 +3,22 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-09T21:41:40+09:00",
-  "updated_at_kst": "2026-12-09T21:42:36+09:00",
+  "updated_at_kst": "2026-12-09T21:43:27+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 240,
-  "checked_channels": 4,
-  "verified_full_channels": 3,
+  "verified_posts": 699,
+  "checked_channels": 34,
+  "verified_full_channels": 32,
   "failed_channels": [
-    "searfin"
+    "searfin",
+    "aetherjapanresearch"
   ],
   "published_paths": [],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "yeouidostory2: #120844: view counter missing/invalid",
-    "yeouidostory2: #120845: view counter missing/invalid"
+    "yeouidostory2: #120845: view counter missing/invalid",
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
   ],
   "history": [],
   "collection_request_id": "20261209T214156p0900-daily09",
