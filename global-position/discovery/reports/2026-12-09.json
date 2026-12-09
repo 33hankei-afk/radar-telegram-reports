@@ -1,0 +1,341 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 9,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-09",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:3ad2421181ac952ede32983f",
+      "id": "D1bf198ac8aed4737",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-09T07:00:45+09:00",
+      "published_date": "2026-12-09",
+      "publisher": "ETF.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "PIMCO's Schneider on Today's Income Opportunities - ETF.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0ZwVjNlTFU0X2tGLUYtV0RDYmd2eE44cWRoQjZoam1VZjA4bEd3cWhZYmtXZGJMZU96REtDMjFFd2FhcXU0R3ZLc2hHU2U3NGlYNWhKdEJiVmxUamlZRk9Ea2NHdmE3bUVvYmVpZmVXRUh5RTNDRkl0N0NQV1UzcXV1dWFlMWlQVDVGUmZn?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:44c560771d93cf29f65ef5a5",
+      "id": "D767f4a273d4b76ce",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-09T09:08:44+09:00",
+      "published_date": "2026-12-09",
+      "publisher": "Yahoo Finance UK",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "CTA Dec 2026 40.000 call (CTA261218C00040000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fWGN5Rlp2TnhieU1LY0EtLVphbUJUUXhocEE5N0dyNGVWY1pnQ2FTTDQwal9FeDlEeVNzajFQUmpIV3VDZ1BmeXdVSFdrZEFiampXNHJUSEVKeUlXZ08wam43ZmR2T0pncXJEbQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:5719dcf4f0112a84d96335bf",
+      "id": "D207d516ea51148ca",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-09T00:09:39+09:00",
+      "published_date": "2026-12-09",
+      "publisher": "深潮TechFlow",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "S&P CTA Buy Orders Stand at Just $1.2 Billion, Goldman Sachs Trading Desk: \"Christmas Rally\" May Be Delayed Until Next… - 深潮TechFlow",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZUFnUUEteE56bmZBSzNCNFVKLVZuVW14bnA1QVdBMU91RXNmWUdUcXNHSzdWUUtvd2lwTC0xQWVHaEs0UXI0VUNUblRkMWlHek4zR29LeTZLYkZubFNxSEN2UldaWlFkVFpJd2dib2NPaXF4eEdmZWlzTzdCeWt4OWM4RHpHQmJwazJodlc3UDVBQzVkcjhRUXBzNTZXZGh1TTR6X0NpMF9kN3h1?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:a089b07c541ad5d7487c07b1",
+      "id": "D9c815b43aa00e60b",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-09T09:01:36+09:00",
+      "published_date": "2026-12-09",
+      "publisher": "Yahoo Finance UK",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "CTA Dec 2026 40.000 call (CTA261218C00040000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YR3lacEFSUkFzTjRZY2h2Z1BkX19QdGFQOF8yZFdEX3k0N2tIRDg5QzBGTjk5RDdPZUk2eHF1X3QxdmgyU0l3RjVRNTNpZ0dBbGs3TXJWUG5MQjg1S3RlUGVCLVRFWGdlMEs1Vmt6NnlnX0pn?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:54f829cb925e639a1b0a4a92",
+      "id": "Da1f32bc84ee9604c",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-09T13:40:21+09:00",
+      "published_date": "2026-12-09",
+      "publisher": "Investing.com India",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Zinc Recovers on Short Covering as Tech and AI Stock Losses Weigh on Sentiment By Kedia Advisory - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUUNDaFFLbE5EUHJqeXVibk9EUUFvRWNrZ3VDWDdkTDFiaW9hVV9BVlFQSDlVVkE2cFcxTTFBUUQ0TWNDcGVSQWpBaWxjTmFnb3dhUlNadlNkbHozZE1SSzFfVDVUZmI5cm93NTdhUW9ISENzdWtTN1c2d2E0c3BjUFhkcmhjR3VXNWNWRVBJblUwekZNcmd3NE1YUExZZ1M2V20yeXhTalNZTmNNU0lUX0hmRGMxVW54S2ZDVlFPd0lILUQ5MEl3REtOS2pLUQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:a40817652d3dd2d64c997b7a",
+      "id": "D48402c1d21617ae6",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T21:35:00+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "BigGo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Citi: Global Equity Rebound Rests on Short Covering, Not Fresh Buying - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2VjFWOWZsTExWb3BrZWtPWGN5bDlLVEJqQU44czR2RzhZc3U3QkFwWDI1ckllRGdEM3JpbnhFR29Sb0VNdjV0OGoxTEVEb1gyTExLWDdCTU5wUVljdHc1dkFlS0NKVUNFbTJJNW92d19NSXAzQ1E?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:9ff915f5ef1710a11ea00abe",
+      "id": "D91c312074aa97904",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T22:59:55+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "深潮TechFlow",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Wintermute Weekly Report: Bitcoin's rebound is primarily driven by short covering, and the market still needs two key c… - 深潮TechFlow",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84QjhLQUgtblRDUGstVDkzYTV2cXJ2OVV0SXNaZXdiT2VzTDFZc3hMTHU1NEN5d3RhdTMtajVKSDdLR3BpLXlXUnN4ZHE1WGtPRFhwQ1lVM19XdXJyd080ZlJ5SHBoVWhiVDJ2WU1KSFE2QmRPUWNDRC1R?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:6a4e14742c780a817447b510",
+      "id": "Dabe6176c2c18b6eb",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-09T08:27:35+09:00",
+      "published_date": "2026-12-09",
+      "publisher": "Pluang",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bitcoin’s rebound may reflect short covering, a... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUnNUNFUybm1UTDFlZk0zSGRqZ21nR1plVUpTZ2J3MlNmckxEY0RVbGtoMElIQ093QkRyay0wRkRXaURkbHBUWjAxck44U0prcHNhLUNfQm1fUTFGbVlQbjhaSjlyZ2UtQ1FubW5RT2gwR2hfR0VCakFyY2RiTWk3MlpiX2J4dVBjNnYzU0NYS1hEbXBKNjk4S2dCaUUzQQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:3a942b0d9da3686b73d57505",
+      "id": "De0a03152ffee7590",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T20:33:43+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "Investing.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Stock positioning improves on short covering, but conviction stays weak: Citi - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSHhrTy1VNndld0wyVHRrWU9tZzFrd25lQmpmNUlPTkJsWjM0MnlIQXc5NmRleWUwU3h5Y1JTTjBpdHJ3eUJQaXNCc1lPM0FmVlZ0bVMxeDZHbk9Ic0x6LTQ2MkxnV3ZQT1NSSXpOR0JZTUV2MHhfMDE3WXd6eEZvM28tX3U4WVBJdXBBQjdCbXNBMHUxOEZTXzN2VThGbTcxaHZVZXd6eTl6Z200eHZadlpWVzRnVHJVYVJVWFFLa3BvdXhsUExueUg1TGo?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:2935a7de061ba22eca1c2cb4",
+      "id": "Da1bba203169456c5",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-08T21:08:50+09:00",
+      "published_date": "2026-12-08",
+      "publisher": "TOKENPOST",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Wintermute Says Bitcoin Rebound Was Driven Mainly by Short Covering - TOKENPOST",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GTHVERVI2U0dJMEc1M3JkX2M1S0ZrekdIa1FMRjNIMlBCeUs2a3hVT1N1UWo5TzFqVl9rUk5ISVNoNEFyT0RyZTNhZE8wNTE0OVlkdndzcUdRZw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:955f8e1a97408f0c73201776",
+      "id": "Da74e270fbba8b28d",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-09T13:11:22+09:00",
+      "published_date": "2026-12-09",
+      "publisher": "WEEX",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Trump Media Margin Call: Why DJT Paid $25M on Its Bitcoin Loan - WEEX",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTBubmhtZkoxMUJBanRpc1pEWlJQUnFSMWdGZU8wU3VQUVMxTk82UUloWUstTFFiOG1Xd1I4QlpiZS1sUDBCR0RUdFl6U0xoTFBSSHhtYmFPazNNdTBONHo2b2dwcUVMQS1QdjhZT2xCbVlLSll0OFgxaVRUSXBnaW53T25BekRLMzJJU1kza1dQQW9pN0VuelpfeVdrOVNrVmx0TUpXX0hrNVZaVW13bGNkMzRNQmFYSktZWnhB?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-09T16:37:14.486393+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-09T16:37:14.486393+09:00",
+  "window_start_kst": "2026-12-08T16:37:14.486393+09:00",
+  "content_sha256": "2481c8aac7b2130f338f74140837049bbb6b9b5a31600837bea023ddc132d550"
+}
