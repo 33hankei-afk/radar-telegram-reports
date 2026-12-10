@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-10",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-10T21:04:43+09:00",
-  "updated_at_kst": "2026-12-10T21:07:26+09:00",
+  "updated_at_kst": "2026-12-10T21:08:04+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 639,
@@ -13,7 +13,12 @@
     "searfin",
     "aetherjapanresearch"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-10.json",
+    "reports/2026-12-10.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
@@ -26,5 +31,22 @@
   "collection_request_commit": "4efd953596ef515b3d57235488a0bf6539784d06",
   "collection_source_status": "failed",
   "collection_workflow_run_id": 48541905135,
-  "publication_results": {}
+  "publication_results": {
+    "reports/2026-12-10.json": {
+      "success": true,
+      "commit_sha": "a1fc3b3e27fcd2f890a66aac3fc4b2e347c7b4eb"
+    },
+    "reports/2026-12-10.md": {
+      "success": true,
+      "commit_sha": "99cb3182b20ac44d19100a2c3d6b486327bf309e"
+    },
+    "latest.md": {
+      "success": true,
+      "commit_sha": "cae23be04fef631f4a2b92ef72481d020b7bbbc7"
+    },
+    "latest.json": {
+      "success": true,
+      "commit_sha": "b248a93d59e1653a1366638a5b5cb82aabb30f52"
+    }
+  }
 }
