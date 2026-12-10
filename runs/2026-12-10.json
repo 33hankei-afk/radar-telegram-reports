@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-10",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-10T21:04:43+09:00",
-  "updated_at_kst": "2026-12-10T21:06:29+09:00",
+  "updated_at_kst": "2026-12-10T21:07:26+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 639,
@@ -17,11 +17,14 @@
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "collector/checkpoint failed: ValueError"
+    "collector/checkpoint failed: ValueError",
+    "35 fixed channels were not processed because the collector stopped after checkpoint failure",
+    "158 posts require image/attachment review; text-only verification does not claim media contents"
   ],
   "history": [],
   "collection_request_id": "20261210T210504p0900-daily10",
   "collection_request_commit": "4efd953596ef515b3d57235488a0bf6539784d06",
   "collection_source_status": "failed",
-  "collection_workflow_run_id": 48541905135
+  "collection_workflow_run_id": 48541905135,
+  "publication_results": {}
 }
