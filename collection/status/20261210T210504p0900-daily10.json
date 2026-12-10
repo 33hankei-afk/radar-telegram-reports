@@ -1,0 +1,19 @@
+{
+  "schema": "telegram_collection_status_v1",
+  "request_id": "20261210T210504p0900-daily10",
+  "date_kst": "2026-12-10",
+  "execution_date_kst": "2026-12-10",
+  "status": "running",
+  "stage": "started",
+  "started_at_kst": "2026-12-10T21:05:16.144227+09:00",
+  "updated_at_kst": "2026-12-10T21:05:16.144227+09:00",
+  "ended_at_kst": null,
+  "checked_channels": 0,
+  "verified_full_channels": 0,
+  "verified_posts": 0,
+  "searfin_status": "pending",
+  "failed_channels": [],
+  "errors": [],
+  "evidence_path": "collection/snapshots/20261210T210504p0900-daily10.json",
+  "report_published": false
+}
