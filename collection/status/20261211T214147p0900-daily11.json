@@ -6,11 +6,11 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-11T21:41:59.161177+09:00",
-  "updated_at_kst": "2026-12-11T21:42:10.787596+09:00",
+  "updated_at_kst": "2026-12-11T21:42:24.948601+09:00",
   "ended_at_kst": null,
-  "checked_channels": 4,
-  "verified_full_channels": 4,
-  "verified_posts": 232,
+  "checked_channels": 14,
+  "verified_full_channels": 14,
+  "verified_posts": 414,
   "searfin_status": "failed",
   "failed_channels": [
     "searfin"
