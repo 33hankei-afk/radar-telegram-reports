@@ -1,79 +1,79 @@
-# 글로벌 포지션 일보 · 2026-12-11
+# 글로벌 포지션 일보 · 2026-12-12
 
-취합 구간: 2026-12-10T08:52:34+09:00 ~ 2026-12-11T08:52:34+09:00
+취합 구간: 2026-12-11T08:10:38+09:00 ~ 2026-12-12T08:10:38+09:00
 
-발행: 2026-12-11T08:52:34+09:00 · gpt_verified
+발행: 2026-12-12T08:10:38+09:00 · gpt_verified
 
-최근 24시간 신규 자료는 미국 증시의 광범위한 AI·금리 매도, 11월 아시아 외국인 자금유출, 한국 반도체 반등과 외국인 연속 순매도, Morgan Stanley의 2027 헤지펀드 전망입니다. Tuteja·Hartnett는 새 독립 발언 0건입니다. PIMCO Wilding의 12월 9일 공식 관점을 신규 확인했지만 게시시각이 없어 이전 문맥으로 분리했습니다. 새 프라임브로커 gross/net 장부, CTA·딜러 감마 체결 원자료, repo·basis·마진콜·엔캐리 청산 자료는 확인되지 않았습니다.
+최근 24시간 신규 확인은 Hartnett/BofA의 위험축소 유지, 한국 주식·반도체 급락과 대규모 외국인·기관 매도, 이후 미국 반도체의 부분 반등입니다. Tuteja와 PIMCO는 실제 재검색 후 새 독립 발언 0건입니다. 당일 프라임브로커 gross/net, CTA·딜러 감마, repo·basis·마진·엔캐리 청산 원자료는 확보하지 못했습니다. 네덜란드 국채당국 경고는 제목만 확인해 미검증 후보로 분리했습니다.
 
 
 ## 글로벌 주식 매수·매도 압력
 
-주식 매도 압력 확대, 헤지펀드 디레버리징은 미확인 / 신뢰도 높음
+한국 급락 뒤 미국은 기술적 반등, 매도 압력은 혼재 / 신뢰도 높음
 
-미국 3대 지수가 약 3% 하락하고 전 업종·시장 폭이 동시에 약해져 광범위한 매도 압력은 확인됐습니다. 11월 아시아 외국인 자금도 3개월 연속 유출됐습니다. 다만 현재 창의 프라임브로커 gross/net 장부가 없어 이를 헤지펀드 신규 쇼트나 강제 디레버리징으로 확정하지 않습니다. Morgan Stanley의 혼잡 청산 지속 전망은 구조적 의견일 뿐 실제 거래 증거가 아닙니다.
+한국에서는 외국인·기관의 3.2조원 동반 순매도와 5.36% 급락이 확인됐지만 미국에서는 반도체 4.2%, Nasdaq 1.09% 반등했습니다. 미국 거래량과 시장 폭은 강한 위험선호 복귀를 뒷받침하지 않아 전일 매도 압력이 종료됐다고 단정하지 않습니다. 공개 프라임브로커 당일 장부가 없어 이를 신규 쇼트·숏커버·강제 디레버리징으로 분해하지 않습니다.
 
-근거: E01, E02
+근거: E03, E02
 
-반대 근거: E03, E04, C12
+반대 근거: E02, E01
 
-확인 한계: 지수·시장 폭과 국경간 현물 흐름은 전체 헤지펀드 실재 포지션이 아닙니다.
+확인 한계: 현물 지수·주체별 수급은 전체 헤지펀드 포지션이 아닙니다.
 
-확인 한계: 롱 청산·신규 쇼트·숏커버의 당일 기여도를 분해할 공개 프라임브로커 원자료가 없습니다.
+확인 한계: 당일 gross/net와 롱청산·신규쇼트·숏커버를 분해할 공개 원자료가 없습니다.
 
 
 ## AI·반도체 포지션
 
-AI 조달 우려가 매도 촉매, 한국 반등은 외국인 부재 / 신뢰도 높음
+한국 반도체 충격 확인, 미국 반등은 부분 되돌림 / 신뢰도 높음
 
-미국에서는 데이터센터 자금조달·전력·부지 제약이 부각되며 Nvidia와 네오클라우드, 반도체가 급락했습니다. 11월 한국·대만 외국인 유출도 AI 수익성 재평가와 연결됐습니다. 한국 반도체는 12월 10일 반등했지만 외국인 순매도는 지속됐고, 이후 미국 급락이 발생해 다음 한국장에는 되돌림 위험이 큽니다. Broadcom의 AI 매출 전망 상향은 반대 근거입니다.
+AI 조달 우려는 삼성전자·SK하이닉스와 KOSPI 급락으로 직접 전달됐습니다. 이후 미국 반도체지수는 전일 낙폭을 상당 부분 되돌렸지만 Nvidia 주간 낙폭과 네오클라우드 약세는 남았습니다. 따라서 AI 포지션은 일방향 투매보다 과매도 반등과 조달 리스크가 공존하는 상태로 봅니다.
 
-근거: E01, E02, E03
+근거: E03, E02
 
-반대 근거: E01, C01
+반대 근거: E02
 
-확인 한계: PIMCO의 AI 투자 성장 둔화는 거시 전망이며 개별 주식 포지션이 아닙니다.
+확인 한계: 커뮤니티의 반도체 사이클 종료 주장은 원자료 미확인으로 제외했습니다.
 
-확인 한계: Reddit의 AI 노출 20% 주장은 원 데이터 미확인으로 제외했습니다.
+확인 한계: 개별 종목 가격에서 헤지펀드 AI gross/net를 역산하지 않습니다.
 
 
 ## 금리·조달·유동성
 
-AI 민간조달 부담 상승, 시스템 자금경색 증거는 없음 / 신뢰도 보통
+자산배분 경계 강화, 시스템 자금경색 증거는 부족 / 신뢰도 보통
 
-연준의 더 높은 금리경로와 Nscale의 자금조달 중단 사례는 AI 인프라의 자본비용 부담이 가격에 반영되기 시작했음을 보여줍니다. 그러나 이는 민간 프로젝트 신용선별 강화이며, 현재 창에서 SOFR 급등·반복적 상설 레포 사용·haircut 상승·마진콜 같은 시스템 자금경색 원자료는 확인되지 않았습니다. 전일 연준은 충분한 준비금과 상설 레포 백스톱을 유지했습니다.
+Hartnett는 머니마켓 유입과 액티브 주식펀드 대규모 유출을 근거로 위험축소를 유지했지만 채권 전체 유입은 작았고 미국 국채 10년물 금리는 4.89%로 낮아졌습니다. 현재 창에서 SOFR 급등·상설 레포 반복 사용·haircut 상승·마진콜 같은 시스템 조달경색 원자료는 확보하지 못했습니다.
 
-근거: E01
+근거: E01, E02
 
-반대 근거: C06, C10, C11
+반대 근거: E02, C06
 
-확인 한계: 개별 데이터센터 프로젝트의 조달 난항을 전체 금융시스템 유동성으로 일반화할 수 없습니다.
+확인 한계: BofA 흐름은 EPFR 표본이며 전체 자산운용업계나 헤지펀드 실재 포지션이 아닙니다.
 
-확인 한계: 국채 베이시스·repo roll·엔 캐리의 실시간 레버리지 자료는 확보하지 못했습니다.
+확인 한계: 네덜란드 국채당국 경고는 본문 미확인이라 판단 근거에서 제외했습니다.
 
 
 ## 한국장 전달 경로
 
-반도체 반등에도 외국인 이탈 지속, 다음 장 되돌림 위험 / 신뢰도 높음
+AI 조달 우려가 외국인·기관 매도로 증폭, 미국 반등은 완충 가능 / 신뢰도 높음
 
-KOSPI는 기관·기타 법인 매수로 1.71% 반등했지만 외국인은 4,568억원을 순매도해 5거래일 연속 이탈했습니다. 월간 자료에서도 한국 외국인 유출은 7개월 연속입니다. 한국장 마감 뒤 미국 반도체지수가 4.7% 급락했으므로 다음 장에서는 AI 조달 우려와 외국인 매도 경로가 재차 부담이 될 가능성이 있습니다. 다만 이는 조건부 전달 경로이며 실제 한국 선물·옵션 포지션은 포함하지 않습니다.
+KOSPI 5.36% 하락과 외국인·기관 3.2조원 순매도, 삼성전자·SK하이닉스 급락으로 한국 전달 경로가 실제 확인됐습니다. 뒤이은 미국 반도체 반등은 다음 한국장의 낙폭 회복 요인이 될 수 있지만, 미국 지수의 주간 손실과 얇은 시장 폭 때문에 완전한 위험선호 복귀로 보기는 어렵습니다.
 
-근거: E02, E03, E01
+근거: E03, E02
 
-반대 근거: E03
+반대 근거: E02
 
-확인 한계: 외국인 현물 순매도에서 장기자금·헤지펀드·파생헤지를 분리할 수 없습니다.
+확인 한계: 한국 현물 수급에서 장기자금·헤지펀드·파생헤지를 분리할 수 없습니다.
 
-확인 한계: 미국 급락 이후 한국 정규장 실제 반응은 아직 관측되지 않았습니다.
+확인 한계: 다음 한국장 반응은 아직 관측되지 않은 조건부 경로입니다.
 
 
 ## 핵심 3대상
 
-- Shawn Tuteja / 12월 11일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인 자료는 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼으로, 과거 관점이며 변화는 미확인입니다. / 변화: 미확인 / 근거: C02
+- Shawn Tuteja / 12월 12일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인 자료는 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼이며 과거 관점, 변화 미확인입니다. / 변화: 미확인 / 근거: C02
 
-- Michael Hartnett / 12월 11일 실제 재검색: 최근 24시간 Michael Hartnett/BofA Flow Show의 새 독립 발언 0건. 마지막 검증 가능 자료는 12월 4일의 경착륙 위험 과소평가·투매 전 위험축소 관점이며 변화는 미확인입니다. / 변화: 미확인 / 근거: C03
+- Michael Hartnett / 12월 11일 새 Flow Show 보도에서 위험축소를 유지하고, 정책당국의 금리인하 전환·포지션 약세·이익 비관이 확인될 때까지 기다린다는 관점이 확인됐습니다. 12월 4일 관점과 같은 방향이라 독립된 반전으로 보지 않습니다. / 변화: 신규 확인 / 근거: E01, C03
 
-- PIMCO / 12월 11일 검색에서 PIMCO Tiffany Wilding의 12월 9일 공식 글을 신규 확인했습니다. 1월 인상과 3월 추가 위험을 인정하면서도 AI 투자 성장률·인플레이션 정점 접근과 이후 장기금리 하락 가능성을 제시했습니다. 게시시각은 확인되지 않아 현재 24시간 신규 entry가 아닌 이전 문맥이며, 기존 Ivascyn 관점과의 입장 변화는 단정하지 않습니다. / 변화: 신규 확인 / 근거: C01, C04
+- PIMCO / 12월 12일 실제 재검색: PIMCO Ivascyn/Balls/Wilding의 최근 24시간 새 독립 발언 0건. 마지막 확인은 12월 9일 Wilding의 긴축 후 성장·인플레이션 정점 접근 관점이며 과거 자료입니다. / 변화: 미확인 / 근거: C01, C04
 
 
 ## 확인 원문
@@ -82,15 +82,15 @@ KOSPI는 기관·기타 법인 매수로 1.71% 반등했지만 외국인은 4,56
 
 |---|---|---|---|---|---|---|
 
-|E01|2026-12-10T19:54:14+09:00|2026-12-10|미국 주식 투자자, Nvidia, Nscale, CoreWeave, Nebius|news / full_text / observed_metric|미국 증시 약 3% 급락: AI 조달 우려와 추가 인상 전망 동시 압박 · 12월 10일 미국장에서 Dow -3.13%, S&P 500 -2.91%, Nasdaq -3.03%, 반도체지수 -4.7%를 기록했고 VIX는 26.23으로 5.5포인트 상승했습니다. Nvidia 지원 Nscale이 자금조달을 이유로 웨스트버지니아 데이터센터 작업을 중단했고 CoreWeave -6.4%, Nebius -9.9%, Nvidia -5.5%가 동반 하락했습니다. 11개 S&P 업종이 모두 내리고 NYSE 하락 종목이 상승의 4.9배였지만, 이는 가격·시장폭 관측이며 헤지펀드의 롱 청산과 신규 쇼트를 직접 분해한 자료는 아닙니다.|[https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/](https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/)|
+|E01|2026-12-11T18:14:24+09:00|2026-12-11|hartnett, Michael Hartnett, BofA Global Research, 글로벌 펀드 투자자|news / full_text / opinion|Hartnett: 정책당국이 금리인하로 돌아설 때까지 위험축소 · 12월 11일 Michael Hartnett 팀은 주식 하락 추세에도 채권 매수가 약하다며 포지션·이익 전망·정책당국이 모두 약세 신호로 바뀔 때까지 위험축소를 유지한다고 밝혔습니다. 12월 9일까지 표본 흐름은 머니마켓 +193억달러, 글로벌 주식 +99억달러, 채권 +8억달러였지만 액티브 주식펀드는 380억달러가 유출됐습니다. BofA Bull & Bear 지표는 6.5에서 6.1로 하락했고 글로벌 주가지수의 64%가 과매도였으나 역발상 매수 기준 88%에는 못 미쳤습니다. BofA 고객노트 원문이 아닌 전문 보도이며, 실제 헤지펀드 gross/net 장부는 아닙니다.|[https://www.investing.com/news/stock-market-news/these-9-crowded-quality-havens-are-exposed-to-a-bond-rotation-bofas-hartnett-5081365](https://www.investing.com/news/stock-market-news/these-9-crowded-quality-havens-are-exposed-to-a-bond-rotation-bofas-hartnett-5081365)|
 
-|E02|2026-12-10T16:33:54+09:00|2026-11-30|아시아 외국인 투자자, 한국 외국인 투자자, 대만 외국인 투자자, LSEG|news / full_text / observed_metric|아시아 주식 3개월 연속 외국인 순유출, 한국은 7개월 연속 · 12월 10일 Reuters가 집계한 LSEG 자료에서 외국인은 11월 한국·대만·인도 등 7개 아시아 시장 주식을 266.6억달러 순매도했고 12월 들어서도 24.6억달러를 순매도했습니다. 한국에서는 11월 97.8억달러가 빠져 7개월 연속 순유출이었고, 한국·대만 합산 유출은 428.3억달러였습니다. 이는 월간 국경간 현물 흐름으로, 헤지펀드만의 포지션이나 신규 쇼트·파생헤지는 식별하지 못합니다.|[https://www.reuters.com/world/china/asian-equities-see-third-month-foreign-outflows-investors-reassess-ai-bets-2026-12-10/](https://www.reuters.com/world/china/asian-equities-see-third-month-foreign-outflows-investors-reassess-ai-bets-2026-12-10/)|
+|E02|2026-12-11T19:46:37+09:00|2026-12-11|미국 주식 투자자, 반도체 투자자, Nvidia|news / full_text / observed_metric|미국 기술주 매도 일시 정지: 반도체 4.2% 반등, 주간 낙폭은 지속 · 12월 11일 S&P 500은 0.28%, Nasdaq은 1.09%, 필라델피아 반도체지수는 4.2% 상승해 전일 급락을 일부 되돌렸습니다. 그러나 S&P 500은 주간 3.2%, Nasdaq은 2.5% 하락했고 Nvidia는 주간 8% 넘게 내렸습니다. 거래량은 196.6억주로 20일 평균 211.9억주보다 적었고 NYSE 하락 종목이 상승 종목보다 1.05배 많아 광범위한 위험선호 복귀로 보기는 어렵습니다. 이는 가격·시장폭 관측으로 롱 청산과 숏커버를 직접 분해하지 못합니다.|[https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/](https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/)|
 
-|E03|2026-12-10T16:28:00+09:00|2026-12-10|한국 외국인 투자자, 한국 기관 투자자, 기타 법인, 삼성전자, SK하이닉스|news / full_text / observed_metric|KOSPI 1.71% 반등했지만 외국인은 5거래일 연속 순매도 · 12월 10일 KOSPI는 5,351.09(+1.71%), KOSDAQ은 733.78(+1.26%)로 마감했습니다. 삼성전자 +2.47%, SK하이닉스 +3.17%로 반도체가 반등했지만 외국인은 4,568억원, 개인은 6,914억원을 순매도했습니다. 기관은 2,079억원, 기타 법인은 9,439억원을 순매수해 지수를 지지했습니다. 외국인은 5거래일 연속 순매도였으므로 지수 반등을 해외 위험선호 복귀로 해석하지 않습니다.|[https://www.koreatimes.co.kr/economy/20261210/kospi-climbs-nearly-2-as-chip-stocks-rally-fed-concerns-fade](https://www.koreatimes.co.kr/economy/20261210/kospi-climbs-nearly-2-as-chip-stocks-rally-fed-concerns-fade)|
+|E03|2026-12-11T16:34:00+09:00|2026-12-11|한국 외국인 투자자, 한국 기관 투자자, 개인 투자자, 삼성전자, SK하이닉스|news / full_text / observed_metric|KOSPI 5.36% 급락, 외국인·기관 3.2조원 동반 순매도 · 12월 11일 KOSPI는 5,064.32로 5.36% 하락했고 장 초반 프로그램매매가 5분 중단됐습니다. 외국인과 기관은 합계 3.2조원을 순매도하고 개인은 2.4조원을 순매수했습니다. 삼성전자 -5.89%, SK하이닉스 -8.12%로 AI 조달 우려의 한국 반도체 전달이 확인됐습니다. 현물 주체별 합산이며 해외 헤지펀드만의 몫이나 선물·옵션 헤지를 분리하지 못합니다.|[https://en.yna.co.kr/view/AEN20261211005852320?section=k-biz%2Fstocks](https://en.yna.co.kr/view/AEN20261211005852320?section=k-biz%2Fstocks)|
 
-|E04|2026-12-10T19:06:00+09:00|2026-12-09|Morgan Stanley Investment Management, 헤지펀드 배분자, 헤지펀드 매니저|news / full_text / opinion|Morgan Stanley: 2027년 헤지펀드 알파 환경은 개선, 혼잡 청산은 지속 · 12월 10일 Hedgeweek는 12월 9일 Morgan Stanley Investment Management의 2027 헤지펀드 전망을 소개했습니다. Morgan Stanley는 AI·에너지 같은 공통 요인의 영향이 완화되면 종목선택과 시장 타이밍 기회가 늘어날 수 있다고 봤습니다. 그러나 혼잡 포지션 되감기와 짧은 디레버리징 사건은 구조적으로 지속되고, 검증된 매니저의 제한된 수용능력·높은 수수료·빡빡한 유동성 조건이 배분자 위험이라고 지적했습니다. 이는 전망이며 현재 gross/net 장부나 실제 거래 흐름이 아닙니다.|[https://hedgeweek.com/news/morgan-stanley-sees-improving-hedge-fund-alpha-opportunities-heading-into-2027](https://hedgeweek.com/news/morgan-stanley-sees-improving-hedge-fund-alpha-opportunities-heading-into-2027)|
+|E04|2026-12-11T19:45:18+09:00|미확인|Dutch State Treasury Agency, 글로벌 채권 헤지펀드|candidate / headline_only / unverified|네덜란드 국채당국, 헤지펀드 활동이 충격 시 변동성을 키울 수 있다고 경고 · 제목 기반 요약 · 본문 미확인. Bloomberg 인터뷰를 소개한 후보 제목에서 네덜란드 국채당국이 국채시장의 헤지펀드 활동 증가와 충격 증폭 위험을 경고한 것으로 확인했습니다. 원 인터뷰 전문과 보유규모·레버리지·베이시스 포지션 수치는 확보하지 못해 headline_only/unverified로 유지하며 판단 근거에는 사용하지 않습니다.|[https://hedgeweek.com/news/dutch-treasury-warns-rising-hedge-fund-activity-threatens-bond-market-stability](https://hedgeweek.com/news/dutch-treasury-warns-rising-hedge-fund-activity-threatens-bond-market-stability)|
 
-|E05|2026-12-10 (시각 미확인)|미확인|Reddit r/EconomyCharts 게시자, 글로벌 AI 헤지펀드 노출 주장|community / headline_only / unverified|커뮤니티 주장: 헤지펀드의 글로벌 AI 노출 비중이 약 20%로 하락 · 제목 기반 요약 · 본문 미확인. Reddit 게시물은 전체 글로벌 노출 중 AI 주식 비중이 약 20%로 2025년 8월 이후 최저라고 주장했습니다. 원 데이터 제공자, 표본, 기준일, gross/net 및 롱·숏 분해를 확인하지 못했으므로 community/unverified로 유지하고 판단 근거에는 사용하지 않습니다.|[https://www.reddit.com/r/EconomyCharts/comments/1yhkybb/hedge_fund_exposure_to_global_ai_stocks_as_a_of/](https://www.reddit.com/r/EconomyCharts/comments/1yhkybb/hedge_fund_exposure_to_global_ai_stocks_as_a_of/)|
+|E05|2026-12-11 (시각 미확인)|미확인|Reddit r/wallstreetbets 게시자, AI·반도체 개인투자자|community / full_text / unverified|커뮤니티 주장: AI 조달 부담으로 반도체 사이클이 끝났다는 논쟁 · 공개 게시물은 hyperscaler 현금·부채조달 한계와 Nvidia 경쟁 심화를 근거로 반도체 사이클 종료를 주장했습니다. 댓글에는 현금흐름·향후 데이터센터 수요를 들어 반박하는 의견도 다수였습니다. 작성자의 포지션·원자료가 확인되지 않은 community/unverified 주장으로 판단 근거에서 제외합니다.|[https://www.reddit.com/r/wallstreetbets/comments/1yhxrpw/this_semi_cycle_is_over_get_over_it/](https://www.reddit.com/r/wallstreetbets/comments/1yhxrpw/this_semi_cycle_is_over_get_over_it/)|
 
 |C01|2026-12-09 (시각 미확인)|2026-12-09|pimco, PIMCO, Tiffany Wilding|이전 자료 / primary / full_text / opinion|PIMCO Wilding: 연준은 더 올릴 수 있지만 AI 성장·인플레이션은 정점 접근 · 이전 자료·게시시각 미확인. Tiffany Wilding은 12월 9일자 공식 글에서 1월 25bp 인상과 3월 추가 인상 위험 뒤 장기 동결을 예상했습니다. AI 인프라 투자는 계속 늘더라도 증가 속도는 둔화되고, 정치·인프라 제약과 금융시장 규율로 2027년 하반기 실제 지출 전환이 늦어질 수 있다고 봤습니다. 이를 인플레이션 압력 완화와 향후 채권금리 하락 가능성으로 연결했습니다. 원문 날짜만 확인되어 현재 24시간 신규 근거가 아닌 문맥으로 분리했습니다.|[https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy](https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy)|
 
@@ -116,31 +116,29 @@ KOSPI는 기관·기타 법인 매수로 1.71% 반등했지만 외국인은 4,56
 
 |C12|2026-12-08T12:08:51+09:00|2026-12-08|Citi, David Chew, 미국 주가지수 투자자, 아시아 주가지수 투자자|이전 자료 / news / partial_text / reported_flow|씨티 인용: 미국·아시아 반등은 숏커버 중심, 유럽은 신규 롱 유입 · 12월 8일 RSS 재게시와 공개된 두 2차 본문을 교차확인했습니다. 씨티 포지셔닝 모델은 지난주 글로벌 주식 포지션이 개선됐지만 미국과 아시아 대부분의 증가는 신규 롱보다 숏커버에서 나왔다고 평가했습니다. 미국에서는 S&P 500 약 139억달러, Nasdaq 약 100억달러, Russell 2000 약 10억달러 상당의 숏커버가 모델상 포착됐고 의미 있는 롱 축적은 제한적이었다고 전했습니다. 유럽은 신규 롱 유입의 질이 상대적으로 양호했으며, 아시아의 혼잡한 쇼트는 추가 반등 시 커버 압력 변수가 될 수 있다는 설명입니다. 씨티 원 고객노트는 확보하지 못해 2차 보도 흐름이며, 금액은 전체 헤지펀드 실장부나 실제 순매수액이 아닙니다. RSS 게시시각은 12월 8일 12:08:51 KST입니다.|[https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2YxWmRKVWpKME9BTlBFMFl5TGJPbUpOTmd0VFp3Y1I0MFJ6ak9NRWlkVjFQRWgxODAtdUpzcXB6dEhKa3NFWVU5dXIzLUVadkUwZkpCT0RoejVBSGM5akFudGxlOERuQVhXVWpsbUoyeGF2c1NUMmZIT3lGclBWWmQtbHpfWDVpZ0s5dWM4MUVpRmZGTUd4QTBIZXpxYmlXOC1N?oc=5](https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2YxWmRKVWpKME9BTlBFMFl5TGJPbUpOTmd0VFp3Y1I0MFJ6ak9NRWlkVjFQRWgxODAtdUpzcXB6dEhKa3NFWVU5dXIzLUVadkUwZkpCT0RoejVBSGM5akFudGxlOERuQVhXVWpsbUoyeGF2c1NUMmZIT3lGclBWWmQtbHpfWDVpZ0s5dWM4MUVpRmZGTUd4QTBIZXpxYmlXOC1N?oc=5)|
 
-|C13|2026-12-09T16:35:00+09:00|2026-12-09|한국 외국인 투자자, 한국 기관 투자자, 삼성전자, SK하이닉스|이전 자료 / news / full_text / observed_metric|KOSPI 1.27% 하락: 외국인 9,206억원·기관 3,721억원 순매도 · 12월 9일 KOSPI는 5,260.88(-1.27%)로 마감했습니다. 외국인은 9,206.5억원, 기관은 3,720.8억원을 순매도했고 개인은 3,434.9억원을 순매수했습니다. 삼성전자는 2.46%, SK하이닉스는 3.23% 하락했습니다. 다만 상승 종목이 474개로 하락 389개보다 많았고 거래량은 가벼웠으며, 원/달러는 1,319.9원으로 전일보다 소폭 하락했습니다. 외국인 순매도만으로 해외 헤지펀드의 신규 쇼트나 전체 순노출 감소를 구분할 수 없습니다.|[https://en.yna.co.kr/view/AEN20261209007352320](https://en.yna.co.kr/view/AEN20261209007352320)|
-
 
 ## 수집 범위
 
 - Shawn Tuteja / checked / Goldman·Bloomberg·언론·공개 웹 재검색. 최근 24시간 새 독립 발언 0건.
 
-- Michael Hartnett · BofA Flow Show/FMS / checked / BofA·Bloomberg·언론·공개 웹 재검색. 최근 24시간 새 독립 발언 0건; 12월 4일 이전 관점을 유지.
+- Michael Hartnett · BofA Flow Show/FMS / checked / 12월 11일 Flow Show 전문 보도 확인. 동일 사건 재전송은 E01로 통합.
 
-- PIMCO · Ivascyn/Balls/Wilding / checked / Tiffany Wilding의 12월 9일 공식 글을 신규 확인. 게시시각 미확인으로 이전 문맥에 분리; Ivascyn/Balls의 최근 24시간 새 발언은 0건.
+- PIMCO · Ivascyn/Balls/Wilding / checked / PIMCO 공식 사이트·언론 재검색. 최근 24시간 새 독립 발언 0건.
 
-- 글로벌 헤지펀드·프라임브로커 gross/net·롱/숏 / partial / Morgan Stanley 2027 전망과 공개 언론 검색 확인. 현재 창의 실제 gross/net 장부와 롱청산·신규쇼트·숏커버 분해 0건.
+- 글로벌 헤지펀드·프라임브로커 gross/net·롱/숏 / partial / 언론·프라임브로커 공개자료 검색. 현재 창의 당일 gross/net 장부와 거래 분해 0건.
 
-- CTA·변동성 목표·딜러 감마 / partial / 공개 CTA·옵션·딜러 감마 검색 수행. 미국 VIX 상승은 확인했지만 실제 CTA·vol-control 체결액과 딜러 감마 원자료 0건.
+- CTA·변동성 목표·딜러 감마 / partial / 공개 자료 검색. 최신 당일 CTA·vol-control 체결액·딜러 감마 원자료 0건.
 
-- 펀드·ETF 자금흐름 / checked / LSEG의 11월 아시아 외국인 흐름과 12월 초 누계 확인. 헤지펀드 단독 표본은 아님.
+- 펀드·ETF 자금흐름 / checked / Hartnett 보도의 12월 9일까지 EPFR 표본 흐름 확인. 헤지펀드 단독 표본은 아님.
 
-- 국채 베이시스·레포·마진·엔 캐리 / checked / NY Fed·CFTC·Treasury·언론 검색. 최신 COT는 12월 1일 관측으로 지연; 새 basis 청산·haircut·마진콜·엔캐리 실현 원자료 0건.
+- 국채 베이시스·레포·마진·엔 캐리 / partial / NY Fed·CFTC·규제·언론 검색. 새 basis 청산·repo 급등·haircut·마진콜·엔캐리 원자료 0건; 네덜란드 경고는 본문 미확인.
 
-- 13F·CFTC 공시 / checked / 새 13F 없음. 최신 COT는 12월 1일 관측·12월 4일 공시; 13F는 쇼트·현금·대부분 파생 미포함.
+- 13F·CFTC 공시 / checked / 공식 CFTC 재검색. 최신 검색 가능 COT 관측일은 12월 1일로 현재 포지션 판단에 지연; 13F는 쇼트·현금·대부분 파생 미포함.
 
-- 한국 직접 전달 경로 / checked / 12월 10일 KOSPI·외국인·기관·기타 법인 수급과 반도체 종가 확인. 다음 장 미국 급락 전달은 조건부.
+- 한국 직접 전달 경로 / checked / 12월 11일 KOSPI 종가와 외국인·기관·개인 수급, 반도체 종가 확인.
 
-- 언론·공식 원문 / partial / Reuters·PIMCO·Morgan Stanley 공개 본문, Korea Times·Hedgeweek 본문 확인. 은행 고객노트와 유료 원문은 미접근.
+- 언론·공식 원문 / partial / Reuters·Yonhap·Investing.com 본문 확인. BofA 고객노트와 Bloomberg·Hedgeweek 원문 일부는 미접근.
 
-- 공개 커뮤니티 / partial / Reddit의 AI 노출 약 20% 주장을 제목만 확인. 원 데이터·표본·기준일 미확인으로 community/unverified이며 판단에서 제외.
+- 공개 커뮤니티 / checked / Reddit 반도체 사이클 논쟁과 반대 댓글 확인. community/unverified로 판단에서 제외.
 
-- 기사 후보 수집 / checked / 원격 discovery/latest.json 후보 10건 확인. PIMCO 인사·원자재·재전송·비관련 후보는 신규 포지션 근거에서 제외.
+- 기사 후보 수집 / checked / 원격 discovery/latest.json 후보 9건 확인. 수집 완료와 분석 발행을 분리 기록.
