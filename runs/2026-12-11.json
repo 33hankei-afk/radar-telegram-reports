@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-11",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-11T21:41:28+09:00",
-  "updated_at_kst": "2026-12-11T21:44:42+09:00",
+  "updated_at_kst": "2026-12-11T21:45:23+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 877,
@@ -14,7 +14,12 @@
     "aetherjapanresearch",
     "report_figure_by_offset"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-11.json",
+    "reports/2026-12-11.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "hanachina: #73841: view counter missing/invalid",
@@ -32,5 +37,22 @@
     "hanachina",
     "pharmbiohana"
   ],
-  "publication_results": {}
+  "publication_results": {
+    "reports/2026-12-11.json": {
+      "success": true,
+      "commit_sha": "ae37898bfd5cc71eec9d52cca782db34997ebe81"
+    },
+    "reports/2026-12-11.md": {
+      "success": true,
+      "commit_sha": "151704add7992284d57e8445da35457b6ec816f8"
+    },
+    "latest.md": {
+      "success": true,
+      "commit_sha": "63d41e36a03812770400d7147843e500203718ee"
+    },
+    "latest.json": {
+      "success": true,
+      "commit_sha": "3c865c019f1df65914c5713d61590c599430ec73"
+    }
+  }
 }
