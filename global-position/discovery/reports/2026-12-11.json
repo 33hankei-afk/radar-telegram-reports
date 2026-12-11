@@ -1,0 +1,315 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-11",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:23eb4e223828475efba4c979",
+      "id": "Dac6fb431a9266bd4",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T20:15:12+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Bloomberg",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "BofA’s Hartnett Staying Risk-Off Until Policymakers Flip to Cuts - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjhWZzRhS1NKbEpEa25ldXJtdkg0ZVZrcGxOdExGQ1BrTVJ2VnE0akNpSWxmbUkzWVZ0RjFQR3BSYTdLdC1WSGNLRkVoZnRiLWlRUk1sdWs3bGRoU1NZY2haenRFLWlRN2h0em5ycmN5ZFF0OXJVTk4wOUo3U1UyUVRTeXlLNjQ3RW9CSF9rQkx2UTZMNm1GMkUxSHlZTGlfbFA3eFRiSl9EVU5FaEpPeDJ4OFJtUQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:9ea0f727eb1d4e6d1524ecc2",
+      "id": "Dd07eec7fe81e7f22",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T18:32:09+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Yahoo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaW5xdGc5ODQtMjR3TENodGszTU9iOFZhcUlQTFN3bTBEcTB2N1EtM2xUWGNCU1V1a3FVbEd6Q2toTlgyQW5wLXROenRjcHZtTUt3Y2g0VEVZWjQzSUZZYXBiQzU3RHBDMURxdXVlR0hjbG8xdTBEUlYtTGlrWVNuc19hRTVmTkJVWWJTUnhWTmZMTzZqUmxEVVVRakhiQQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:eba60f9f33a184d09e4a1984",
+      "id": "Daa12cd870fc4bf79",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T18:14:24+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Investing.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdkRDY21DdmtmZ3ZlSXJUWUZvSXk0bFNTTGpOYXJTNG5STS1lYmtnQi1SZ2oyVEdQSXF6clYxeks2SlMwT0dKcG5vamhHYmgzcjM2N01HR0RScFRGdXhfcEV6VXVDNm5rWUdlNUpUMzdXZm9zdDQ0cGZsVENOWG9OQnFLXzBiNENTSHV0dWk3a2d2SEgyZnJqclVqaXR6UnBWOW0teUZ4SDNVRGVISDd2dVp3WVlZaHkzeFVGZkM0dUE5MnhhZTZEakxFcVBiZw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:31c2d5307cac9f06c92c67d2",
+      "id": "Db9b830b99ecf4995",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T19:35:03+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "GuruFocus",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "PIMCO Dynamic Income Strategy Fund's Dividend Analysis - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0pDZFRuR2ZvSl8zRkU4cHVHSVZIUUdPU1BZUVVPa0pHNHAtRDFfcnRuaFh3MDdKYWlQaXlFRUtoeWVvZVVncW92bjRmLUhMVncyTWVldjR2bkM4VWdNdDFzWktpVmlMYU1DZXhPTTlmcVZDOGExa3IwSnQtcTVZRGRoMzNPWE1IMkM0NjhiZ0ZPTUkxMWV3?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:837b8d0f8c47dbd59cdd64a6",
+      "id": "D4667341089637424",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T19:35:02+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "GuruFocus",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "PIMCO Municipal Income Fund II's Dividend Analysis - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWhBcGJPU29tc3Nkc0ZkT1A3YnhJTnpKTjllWXlJU3E2em9TZ1ltbkE2UWZjeFFPVkRFUkhxS2ZmcHFtRk5wWWQyeWtSRTNRVTEtZG9QUkt6Rkh0MTU2WkI1X2tBNkJDV3ZfZHcxYmgxZjNBQXZXa2RLZlZjZjdEZFdHQzhnd2s5cVYwalRlMldGZw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:c2e50861f2cd81a854486f12",
+      "id": "D11fce4dd20f1171f",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T19:45:18+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Hedgeweek",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Dutch Treasury warns rising hedge fund activity threatens bond market stability - Hedgeweek",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWWFJcWlqeGZFNTBhMUtwRFEzTjU4andhaXVodHN1dTlOOXVGR3VFa1dDNHBlTjh3NF9VRnlZMzNTdm92R2dEa25jVnM1V016VVpRcTk5UHk3SWcwbHpRRGd0SFVZREhOWDE1UFUxay1iWWoyWWZoN1EtNnRrTXF4YTJhaUNKV0pPU2w1V3pGTl83WkRwWVprclNnV29weEFqNkNvTGpfaVN1Zw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:7b147231d1c774206b89508f",
+      "id": "D44c7510c4722f074",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T10:16:50+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "www.stonex.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "How Hedge Funds Drive the Diesel Selloff Across the Energy Complex - www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcG1OVUl3M1gtc3dKcEVaaEtJcUloTjdTN0NpTFphOGQ2N3NocmF6Vi1WZDlnS3pWV2ttdTNyYUdCc3ZBdDhOU3doVklocWE0VDlRQ2VjeFlxRVRsSS1WTy02bWNNN0hBRWZyOVBrallWM0tuMElfVzhEQjlBekQ5TzRMWVpXYmFacXlHMEFhdWpGSGNVSUdpRGJIbUhWZ2RkOUo3aVdHeHE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:42cffd4c1f76416cded1f6d4",
+      "id": "Da4bb0d27f132dab5",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-10T21:55:00+09:00",
+      "published_date": "2026-12-10",
+      "publisher": "kalkine.ca",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Could Index Demand and Short Covering Explain Beyond Meat's (NASDAQ:BYND) 23% Jump and 140% Two-Week Run? - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRy1QZzBjN0hxWDVDQ3ptYXo4QjZSalVpeXNRSlJFajJQY21jbmJlR3hzenhEOEZ4UFFMclRuN0xOMlkxc1EzcWZEal82UnE3cVR4TE5YazA2NlRMeFRxZXFDOWdWNmswdEtwVktkMGVBQ1hpRzZFUUl3QnRLVHNNM200dFhONENTZmhWSkNaN01rUU95aTRRLUJTU21Md2RDWExRNldYYUk3ekdndzlVNGhWQU1ieVpJcVFfWlRVUzFhcDdWQUlhN0w1Zw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:f6401d76e8ad47c05f217a87",
+      "id": "Df7f8b29464bd6848",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T17:00:00+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "CryptoDaily",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "BlackRock Says the BTC Thesis Is Intact, Blames Hedge Funds for ETF Outflows - CryptoDaily",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUxFejkyeE5LYzB4S1JEM1F4SjBlLV9tblBEZzRITFdnNmQwTjk5alVxdlZPU3RESzlJUEZUendYLXRUNXNvekZkcEhnMWM5THZZbm1hMHhnWnZwdFYxMGZtbTZYc0ZkU2JFa0dzSkhvd2JjcEF1cFd1UnVRNkg2QWh6eHRRZTdHN0U5WjhhdUU1RjcyVTBzTjRoWXplb3pjMnpzYloteHBrMUNVVkE?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-11T20:59:04.773122+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-11T20:59:04.773122+09:00",
+  "window_start_kst": "2026-12-10T20:59:04.773122+09:00",
+  "content_sha256": "5ae698a04c6d5bb6808da70ed284f85f56895f401dcd0c0e940c532a2e83ed95"
+}
