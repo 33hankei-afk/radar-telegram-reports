@@ -3,22 +3,30 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-12T21:57:13+09:00",
-  "updated_at_kst": "2026-12-12T21:58:11+09:00",
+  "updated_at_kst": "2026-12-12T21:59:03+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 136,
-  "checked_channels": 14,
-  "verified_full_channels": 14,
+  "verified_posts": 340,
+  "checked_channels": 59,
+  "verified_full_channels": 56,
   "failed_channels": [
-    "searfin"
+    "searfin",
+    "aetherjapanresearch",
+    "report_figure_by_offset"
   ],
   "published_paths": [],
   "errors": [
-    "searfin: public read failed: ValueError: not an approved public channel preview"
+    "searfin: public read failed: ValueError: not an approved public channel preview",
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "eqmirae: #3364: view counter missing/invalid",
+    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview"
   ],
   "history": [],
   "collection_request_id": "20261212T215732p0900-daily12",
   "collection_request_commit": "ec4fc0e6204fecd1712780e3ccd421bf747d636f",
-  "collection_source_status": "running",
-  "collection_workflow_run_id": 48976957064
+  "collection_source_status": "partial",
+  "collection_workflow_run_id": 48976957064,
+  "partial_channels": [
+    "eqmirae"
+  ]
 }
