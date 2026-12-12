@@ -1,70 +1,69 @@
 {
   "assessments": {
     "ai_positioning": {
-      "confidence": "높음",
-      "counter_ids": [
-        "E02"
-      ],
-      "evidence_ids": [
-        "E03",
-        "E02"
-      ],
-      "label": "한국 반도체 충격 확인, 미국 반등은 부분 되돌림",
-      "limitations": [
-        "커뮤니티의 반도체 사이클 종료 주장은 원자료 미확인으로 제외했습니다.",
-        "개별 종목 가격에서 헤지펀드 AI gross/net를 역산하지 않습니다."
-      ],
-      "summary": "AI 조달 우려는 삼성전자·SK하이닉스와 KOSPI 급락으로 직접 전달됐습니다. 이후 미국 반도체지수는 전일 낙폭을 상당 부분 되돌렸지만 Nvidia 주간 낙폭과 네오클라우드 약세는 남았습니다. 따라서 AI 포지션은 일방향 투매보다 과매도 반등과 조달 리스크가 공존하는 상태로 봅니다."
-    },
-    "korea_path": {
-      "confidence": "높음",
-      "counter_ids": [
-        "E02"
-      ],
-      "evidence_ids": [
-        "E03",
-        "E02"
-      ],
-      "label": "AI 조달 우려가 외국인·기관 매도로 증폭, 미국 반등은 완충 가능",
-      "limitations": [
-        "한국 현물 수급에서 장기자금·헤지펀드·파생헤지를 분리할 수 없습니다.",
-        "다음 한국장 반응은 아직 관측되지 않은 조건부 경로입니다."
-      ],
-      "summary": "KOSPI 5.36% 하락과 외국인·기관 3.2조원 순매도, 삼성전자·SK하이닉스 급락으로 한국 전달 경로가 실제 확인됐습니다. 뒤이은 미국 반도체 반등은 다음 한국장의 낙폭 회복 요인이 될 수 있지만, 미국 지수의 주간 손실과 얇은 시장 폭 때문에 완전한 위험선호 복귀로 보기는 어렵습니다."
-    },
-    "liquidity": {
       "confidence": "보통",
       "counter_ids": [
         "E02",
-        "C06"
+        "C04"
       ],
       "evidence_ids": [
         "E01",
         "E02"
       ],
-      "label": "자산배분 경계 강화, 시스템 자금경색 증거는 부족",
+      "label": "AI·모멘텀 축소 뒤 TMT 선택적 재매수",
       "limitations": [
-        "BofA 흐름은 EPFR 표본이며 전체 자산운용업계나 헤지펀드 실재 포지션이 아닙니다.",
-        "네덜란드 국채당국 경고는 본문 미확인이라 판단 근거에서 제외했습니다."
+        "13F 기반 롱 추정과 prime book 거래자료는 표본·시점·포함 자산이 다릅니다.",
+        "Reddit의 AI 저점 주장은 독립 검증되지 않아 제외했습니다."
       ],
-      "summary": "Hartnett는 머니마켓 유입과 액티브 주식펀드 대규모 유출을 근거로 위험축소를 유지했지만 채권 전체 유입은 작았고 미국 국채 10년물 금리는 4.89%로 낮아졌습니다. 현재 창에서 SOFR 급등·상설 레포 반복 사용·haircut 상승·마진콜 같은 시스템 조달경색 원자료는 확보하지 못했습니다."
+      "summary": "3분기·11월 자료에서는 헤지펀드의 모멘텀 노출이 2023년 AI 붐 이후 최저로 낮아지고 기술주 순노출은 기록적 저비중이었습니다. 반면 12월 3일 종료 주간 미국 TMT에는 롱 추가와 숏커버가 함께 유입됐습니다. 따라서 AI 포지션은 전면 복귀보다 기존 과밀 해소 뒤 선택적 재진입 단계로 해석합니다."
     },
-    "pressure": {
-      "confidence": "높음",
+    "korea_path": {
+      "confidence": "보통",
       "counter_ids": [
         "E02",
-        "E01"
+        "C04"
       ],
       "evidence_ids": [
-        "E03",
+        "E01"
+      ],
+      "label": "아시아 저순노출이 한국 변동성 경로를 키울 조건",
+      "limitations": [
+        "아시아 표본에서 한국 비중과 헤지펀드·장기자금·파생헤지를 분리할 수 없습니다.",
+        "12월 12~13일 한국 정규장 신규 데이터가 없습니다."
+      ],
+      "summary": "11월 말 아시아 전략의 순노출이 약 7%로 급락했고 신흥아시아 순매도가 10여년 중 최대였다는 표본은 한국·반도체 충격이 재발할 때 해외자금의 완충력이 약할 수 있음을 시사합니다. 다만 주말에는 한국장 신규 관측이 없으며, 이는 월요일 방향 예측이 아닌 조건부 전달 경로입니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [
+        "E01",
+        "C10",
+        "C11"
+      ],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "CFTC 최신 검색 가능 관측일은 12월 1일로 지연됐습니다.",
+        "총레버리지 상승만으로 repo·margin 스트레스를 추론하지 않습니다."
+      ],
+      "summary": "최근 24시간 공개자료에서 SOFR 급등, 상설 레포 반복 사용, haircut·마진 상승, 국채 베이시스 강제청산 또는 엔 캐리 청산을 직접 보여주는 새 원자료를 확보하지 못했습니다. 높은 gross leverage는 충격 민감도를 뜻하지만 자금경색 자체의 증거는 아닙니다."
+    },
+    "pressure": {
+      "confidence": "보통",
+      "counter_ids": [
+        "E02",
+        "C04"
+      ],
+      "evidence_ids": [
+        "E01",
         "E02"
       ],
-      "label": "한국 급락 뒤 미국은 기술적 반등, 매도 압력은 혼재",
+      "label": "저순노출·고총노출 병존, 숏커버 중심 반등",
       "limitations": [
-        "현물 지수·주체별 수급은 전체 헤지펀드 포지션이 아닙니다.",
-        "당일 gross/net와 롱청산·신규쇼트·숏커버를 분해할 공개 원자료가 없습니다."
+        "두 자료의 관측일은 각각 11월 말과 12월 3일로 현재보다 지연됐습니다.",
+        "서로 다른 Goldman prime 표본의 gross와 net을 하나의 합성 포트폴리오로 결합할 수 없습니다."
       ],
-      "summary": "한국에서는 외국인·기관의 3.2조원 동반 순매도와 5.36% 급락이 확인됐지만 미국에서는 반도체 4.2%, Nasdaq 1.09% 반등했습니다. 미국 거래량과 시장 폭은 강한 위험선호 복귀를 뒷받침하지 않아 전일 매도 압력이 종료됐다고 단정하지 않습니다. 공개 프라임브로커 당일 장부가 없어 이를 신규 쇼트·숏커버·강제 디레버리징으로 분해하지 않습니다."
+      "summary": "11월 말 표본은 주식 롱숏 순노출이 역사적 저점권으로 낮아졌지만 총레버리지는 매우 높았음을 보여줍니다. 12월 3일 종료 주간의 순매수 전환도 신규 롱보다 숏커버가 주도했습니다. 이는 추가 하락 시 상대가치 포지션의 동시 청산 위험과 상승 시 숏스퀴즈 가능성을 함께 높이므로, 순노출 감소를 신규 쇼트 하나로 해석하지 않습니다."
     }
   },
   "complete": true,
@@ -72,28 +71,30 @@
     {
       "access": "full_text",
       "actors": [
-        "pimco",
-        "PIMCO",
-        "Tiffany Wilding"
+        "hartnett",
+        "Michael Hartnett",
+        "BofA Global Research",
+        "글로벌 펀드 투자자"
       ],
       "claim_type": "opinion",
-      "direction": "hedge",
-      "event_date": "2026-12-09",
-      "event_key": "pimco-wilding-hawkish-fed-peaking-economy-20261209",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-11",
+      "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
       "id": "C01",
       "mechanisms": [
-        "rates_credit",
         "fund_flows",
-        "crowding"
+        "crowding",
+        "rates_credit",
+        "net_exposure"
       ],
-      "published_at_kst": null,
-      "published_date": "2026-12-09",
-      "publisher": "PIMCO",
-      "source_kind": "primary",
-      "summary_ko": "이전 자료·게시시각 미확인. Tiffany Wilding은 12월 9일자 공식 글에서 1월 25bp 인상과 3월 추가 인상 위험 뒤 장기 동결을 예상했습니다. AI 인프라 투자는 계속 늘더라도 증가 속도는 둔화되고, 정치·인프라 제약과 금융시장 규율로 2027년 하반기 실제 지출 전환이 늦어질 수 있다고 봤습니다. 이를 인플레이션 압력 완화와 향후 채권금리 하락 가능성으로 연결했습니다. 원문 날짜만 확인되어 현재 24시간 신규 근거가 아닌 문맥으로 분리했습니다.",
-      "title_ko": "PIMCO Wilding: 연준은 더 올릴 수 있지만 AI 성장·인플레이션은 정점 접근",
-      "title_original": "A Hawkish Fed Meets a Peaking Economy?",
-      "url": "https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy"
+      "published_at_kst": "2026-12-11T18:14:24+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Investing.com · BofA Global Research 소개",
+      "source_kind": "news",
+      "summary_ko": "12월 11일 Michael Hartnett 팀은 주식 하락 추세에도 채권 매수가 약하다며 포지션·이익 전망·정책당국이 모두 약세 신호로 바뀔 때까지 위험축소를 유지한다고 밝혔습니다. 12월 9일까지 표본 흐름은 머니마켓 +193억달러, 글로벌 주식 +99억달러, 채권 +8억달러였지만 액티브 주식펀드는 380억달러가 유출됐습니다. BofA Bull & Bear 지표는 6.5에서 6.1로 하락했고 글로벌 주가지수의 64%가 과매도였으나 역발상 매수 기준 88%에는 못 미쳤습니다. BofA 고객노트 원문이 아닌 전문 보도이며, 실제 헤지펀드 gross/net 장부는 아닙니다.",
+      "title_ko": "Hartnett: 정책당국이 금리인하로 돌아설 때까지 위험축소",
+      "title_original": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "url": "https://www.investing.com/news/stock-market-news/these-9-crowded-quality-havens-are-exposed-to-a-bond-rotation-bofas-hartnett-5081365"
     },
     {
       "access": "partial_text",
@@ -126,30 +127,82 @@
     {
       "access": "full_text",
       "actors": [
-        "hartnett",
-        "Michael Hartnett",
-        "BofA Global Research",
-        "글로벌 펀드 투자자"
+        "pimco",
+        "PIMCO",
+        "Tiffany Wilding"
       ],
       "claim_type": "opinion",
-      "direction": "risk_reduce",
-      "event_date": "2026-12-04",
-      "event_key": "bofa-flow-show-risk-off-20261204",
+      "direction": "hedge",
+      "event_date": "2026-12-09",
+      "event_key": "pimco-wilding-hawkish-fed-peaking-economy-20261209",
       "id": "C03",
       "mechanisms": [
+        "rates_credit",
         "fund_flows",
-        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-09",
+      "publisher": "PIMCO",
+      "source_kind": "primary",
+      "summary_ko": "이전 자료·게시시각 미확인. Tiffany Wilding은 12월 9일자 공식 글에서 1월 25bp 인상과 3월 추가 인상 위험 뒤 장기 동결을 예상했습니다. AI 인프라 투자는 계속 늘더라도 증가 속도는 둔화되고, 정치·인프라 제약과 금융시장 규율로 2027년 하반기 실제 지출 전환이 늦어질 수 있다고 봤습니다. 이를 인플레이션 압력 완화와 향후 채권금리 하락 가능성으로 연결했습니다. 원문 날짜만 확인되어 현재 24시간 신규 근거가 아닌 문맥으로 분리했습니다.",
+      "title_ko": "PIMCO Wilding: 연준은 더 올릴 수 있지만 AI 성장·인플레이션은 정점 접근",
+      "title_original": "A Hawkish Fed Meets a Peaking Economy?",
+      "url": "https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "반도체 투자자",
+        "Nvidia"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-11",
+      "event_key": "reuters-us-stocks-rebound-20261211",
+      "id": "C04",
+      "mechanisms": [
+        "short_covering",
         "crowding",
         "rates_credit"
       ],
-      "published_at_kst": "2026-12-04T20:00:51+09:00",
-      "published_date": "2026-12-04",
-      "publisher": "Bloomberg News · Yahoo Finance 재전문",
+      "published_at_kst": "2026-12-11T19:46:37+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Reuters",
       "source_kind": "news",
-      "summary_ko": "12월 4일 Michael Hartnett는 주식시장이 경착륙 위험을 과소평가한다며, 포지션이 더 약세가 될 때까지 위험축소 기조를 유지한다고 말했습니다. 최근 3주 채권 자금은 유출됐지만 주식은 투매가 없었고, 과거 2018·2020·2022 저점은 주식과 채권 모두 대규모 유출 뒤 형성됐다고 설명했습니다. 12월 2일까지 한 주간 EPFR 표본은 머니마켓펀드 963억달러 유입, 글로벌 주식 220억달러 유입, 채권 120억달러 유출로 보도됐습니다. BofA 유료 원문이 아닌 Bloomberg 재전문이며, 포지션은 '덜 강세지만 아직 역발상 매수 구간의 약세는 아님'으로 요약됩니다.",
-      "title_ko": "Hartnett: 주식은 경착륙 위험을 과소평가, 포지션이 약세로 기울 때까지 위험축소",
-      "title_original": "BofA’s Hartnett Says Equity Markets Underprice Risks to Economy",
-      "url": "https://uk.finance.yahoo.com/news/bofa-hartnett-says-equity-markets-110051484.html"
+      "summary_ko": "12월 11일 S&P 500은 0.28%, Nasdaq은 1.09%, 필라델피아 반도체지수는 4.2% 상승해 전일 급락을 일부 되돌렸습니다. 그러나 S&P 500은 주간 3.2%, Nasdaq은 2.5% 하락했고 Nvidia는 주간 8% 넘게 내렸습니다. 거래량은 196.6억주로 20일 평균 211.9억주보다 적었고 NYSE 하락 종목이 상승 종목보다 1.05배 많아 광범위한 위험선호 복귀로 보기는 어렵습니다. 이는 가격·시장폭 관측으로 롱 청산과 숏커버를 직접 분해하지 못합니다.",
+      "title_ko": "미국 기술주 매도 일시 정지: 반도체 4.2% 반등, 주간 낙폭은 지속",
+      "title_original": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 외국인 투자자",
+        "한국 기관 투자자",
+        "개인 투자자",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-11",
+      "event_key": "yonhap-kospi-ai-funding-crash-20261211",
+      "id": "C05",
+      "mechanisms": [
+        "long_liquidation",
+        "fund_flows",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-11T16:34:00+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Yonhap News Agency",
+      "source_kind": "news",
+      "summary_ko": "12월 11일 KOSPI는 5,064.32로 5.36% 하락했고 장 초반 프로그램매매가 5분 중단됐습니다. 외국인과 기관은 합계 3.2조원을 순매도하고 개인은 2.4조원을 순매수했습니다. 삼성전자 -5.89%, SK하이닉스 -8.12%로 AI 조달 우려의 한국 반도체 전달이 확인됐습니다. 현물 주체별 합산이며 해외 헤지펀드만의 몫이나 선물·옵션 헤지를 분리하지 못합니다.",
+      "title_ko": "KOSPI 5.36% 급락, 외국인·기관 3.2조원 동반 순매도",
+      "title_original": "(2nd LD) Seoul stocks crash over 5 pct on AI funding fears, Fed rates",
+      "url": "https://en.yna.co.kr/view/AEN20261211005852320?section=k-biz%2Fstocks"
     },
     {
       "access": "full_text",
@@ -163,7 +216,7 @@
       "direction": "hedge",
       "event_date": "2026-11-24",
       "event_key": "pimco-ivascyn-ai-disruption-bonds-20261124",
-      "id": "C04",
+      "id": "C06",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -177,56 +230,6 @@
       "title_ko": "Ivascyn: AI 금융충격 위험이 국채·고품질 채권의 분산가치를 강화",
       "title_original": "Pimco’s Ivascyn Says AI Disruption Risk Boosts Bonds’ Appeal",
       "url": "https://www.advisorperspectives.com/articles/2026/11/24/pimcos-ivascyn-ai-risk-boosts-bonds?topic=income"
-    },
-    {
-      "access": "full_text",
-      "actors": [
-        "Federal Open Market Committee",
-        "Federal Reserve",
-        "미국 금리 투자자"
-      ],
-      "claim_type": "observed_metric",
-      "direction": "risk_reduce",
-      "event_date": "2026-12-09",
-      "event_key": "fomc-december-2026-rate-hike",
-      "id": "C05",
-      "mechanisms": [
-        "rates_credit",
-        "fund_flows"
-      ],
-      "published_at_kst": "2026-12-10T04:00:00+09:00",
-      "published_date": "2026-12-10",
-      "publisher": "Board of Governors of the Federal Reserve System",
-      "source_kind": "primary",
-      "summary_ko": "12월 9일 14:00 EST(12월 10일 04:00 KST) 공개된 FOMC 성명과 경제전망을 확인했습니다. 위원회는 만장일치로 정책금리 목표범위를 4.00~4.25%로 25bp 올리고 은행시스템의 충분한 준비금 정책을 유지했습니다. 2027년 말 연방기금금리 중간값은 4.6%로 9월의 4.1%보다 높아졌고, 2027년 PCE·근원 PCE 중간값도 각각 2.4%·2.7%로 상향됐습니다. 이는 위험자산 할인율에는 긴축 신호지만, 연준 전망은 실제 포지션이나 확정 경로가 아닙니다.",
-      "title_ko": "연준, 정책금리를 4.00~4.25%로 25bp 인상",
-      "title_original": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-    },
-    {
-      "access": "full_text",
-      "actors": [
-        "Federal Open Market Committee",
-        "Federal Reserve",
-        "미국 단기자금시장 투자자"
-      ],
-      "claim_type": "observed_metric",
-      "direction": "mixed",
-      "event_date": "2026-12-09",
-      "event_key": "fomc-december-2026-rate-hike",
-      "id": "C06",
-      "mechanisms": [
-        "repo_margin",
-        "rates_credit"
-      ],
-      "published_at_kst": "2026-12-10T04:00:00+09:00",
-      "published_date": "2026-12-10",
-      "publisher": "Board of Governors of the Federal Reserve System",
-      "source_kind": "primary",
-      "summary_ko": "같은 FOMC 결정의 실행지침입니다. 12월 10일부터 준비금 금리는 4.15%, 상설 익일물 레포는 4.25%, 익일물 역레포는 4.00%로 각각 25bp 높아집니다. 동시에 충분한 준비금 수준 유지를 위해 필요하면 단기 국채 및 잔존만기 3년 이하 국채를 매입할 수 있고, 만기도래 국채 원금은 전액 롤오버하도록 했습니다. 금리 수준은 긴축이지만 준비금·레포 백스톱은 유지되므로 이를 곧바로 조달경색으로 해석하지 않습니다.",
-      "title_ko": "연준 실행지침: IORB 4.15%, 상설 레포 4.25%, 준비금 유지 매입 가능",
-      "title_original": "Implementation Note issued December 9, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
     },
     {
       "access": "full_text",
@@ -407,33 +410,32 @@
       "institution": "Goldman Sachs",
       "name": "Shawn Tuteja",
       "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
-      "summary_ko": "12월 12일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인 자료는 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼이며 과거 관점, 변화 미확인입니다."
+      "summary_ko": "12월 13일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인은 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼이며 과거 관점, 변화 미확인입니다."
     },
     {
-      "change": "신규 확인",
+      "change": "미확인",
       "evidence_ids": [
-        "E01",
-        "C03"
+        "C01"
       ],
       "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
       "id": "hartnett",
       "institution": "BofA Global Research",
       "name": "Michael Hartnett",
       "role": "최고 투자전략가 · Flow Show",
-      "summary_ko": "12월 11일 새 Flow Show 보도에서 위험축소를 유지하고, 정책당국의 금리인하 전환·포지션 약세·이익 비관이 확인될 때까지 기다린다는 관점이 확인됐습니다. 12월 4일 관점과 같은 방향이라 독립된 반전으로 보지 않습니다."
+      "summary_ko": "12월 13일 실제 재검색: 최근 24시간 Michael Hartnett/BofA Flow Show의 새 독립 발언 0건. 마지막 확인은 12월 11일 정책당국의 금리인하 전환 전까지 위험축소를 유지한다는 관점이며 과거 자료입니다."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C01",
-        "C04"
+        "C03",
+        "C06"
       ],
       "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
       "id": "pimco",
       "institution": "PIMCO",
       "name": "PIMCO",
       "role": "기관 · Ivascyn / Balls / Wilding 등",
-      "summary_ko": "12월 12일 실제 재검색: PIMCO Ivascyn/Balls/Wilding의 최근 24시간 새 독립 발언 0건. 마지막 확인은 12월 9일 Wilding의 긴축 후 성장·인플레이션 정점 접근 관점이며 과거 자료입니다."
+      "summary_ko": "12월 13일 실제 재검색: PIMCO Ivascyn/Balls/Wilding의 최근 24시간 새 독립 발언 0건. 마지막 확인은 12월 9일 Wilding의 긴축 이후 성장·인플레이션 정점 접근 관점이며 과거 자료입니다."
     }
   ],
   "coverage": [
@@ -445,210 +447,159 @@
     },
     {
       "name": "Michael Hartnett · BofA Flow Show/FMS",
-      "note": "12월 11일 Flow Show 전문 보도 확인. 동일 사건 재전송은 E01로 통합.",
+      "note": "BofA·Bloomberg·전문언론 재검색. 최근 24시간 새 독립 발언 0건; 12월 11일 이전 관점 유지.",
       "status": "checked",
-      "url": "https://www.investing.com/news/stock-market-news/these-9-crowded-quality-havens-are-exposed-to-a-bond-rotation-bofas-hartnett-5081365"
+      "url": "https://www.fa-mag.com/news/bofa-s-hartnett-staying-risk-off-until-policymakers-flip-to-cuts-89553.html"
     },
     {
       "name": "PIMCO · Ivascyn/Balls/Wilding",
-      "note": "PIMCO 공식 사이트·언론 재검색. 최근 24시간 새 독립 발언 0건.",
+      "note": "PIMCO 공식 사이트와 언론 재검색. 최근 24시간 새 독립 발언 0건.",
       "status": "checked",
-      "url": "https://www.pimco.com/gbl/en/insights"
+      "url": "https://www.pimco.com/us/en/insights/a-hawkish-fed-meets-a-peaking-economy"
     },
     {
       "name": "글로벌 헤지펀드·프라임브로커 gross/net·롱/숏",
-      "note": "언론·프라임브로커 공개자료 검색. 현재 창의 당일 gross/net 장부와 거래 분해 0건.",
-      "status": "partial",
-      "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/"
+      "note": "Goldman Prime 표본의 11월 말 net/gross와 12월 3일 종료 주간 숏커버·롱매도 분해 확인. 관측 지연 명시.",
+      "status": "checked",
+      "url": "https://thedarksideoftheboom.substack.com/p/the-hedge-fund-industry-scorecard"
     },
     {
       "name": "CTA·변동성 목표·딜러 감마",
-      "note": "공개 자료 검색. 최신 당일 CTA·vol-control 체결액·딜러 감마 원자료 0건.",
+      "note": "BofA·Citadel·Wells Fargo·옵션 공개자료 검색. 현재 창에 정확한 게시시각이 확인된 새 독립 원자료 0건.",
       "status": "partial",
       "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/"
     },
     {
       "name": "펀드·ETF 자금흐름",
-      "note": "Hartnett 보도의 12월 9일까지 EPFR 표본 흐름 확인. 헤지펀드 단독 표본은 아님.",
+      "note": "Goldman Prime의 ETF·지수 숏커버와 단일주식 신규 쇼트 흐름 확인. 12월 3일 종료 주간 자료.",
       "status": "checked",
-      "url": "https://www.investing.com/news/stock-market-news/these-9-crowded-quality-havens-are-exposed-to-a-bond-rotation-bofas-hartnett-5081365"
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-resume-global-equity-115900419.html"
     },
     {
       "name": "국채 베이시스·레포·마진·엔 캐리",
-      "note": "NY Fed·CFTC·규제·언론 검색. 새 basis 청산·repo 급등·haircut·마진콜·엔캐리 원자료 0건; 네덜란드 경고는 본문 미확인.",
-      "status": "partial",
+      "note": "NY Fed·CFTC·Fed·ECB·언론 재검색. 최근 24시간 새 강제청산·repo 급등·margin·엔캐리 원자료 0건.",
+      "status": "checked",
       "url": "https://www.newyorkfed.org/markets/data-hub"
     },
     {
       "name": "13F·CFTC 공시",
-      "note": "공식 CFTC 재검색. 최신 검색 가능 COT 관측일은 12월 1일로 현재 포지션 판단에 지연; 13F는 쇼트·현금·대부분 파생 미포함.",
+      "note": "새 13F 없음. 최신 검색 가능 COT 관측일은 12월 1일로 지연; 13F는 쇼트·현금·대부분 파생 미포함.",
       "status": "checked",
       "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
     },
     {
       "name": "한국 직접 전달 경로",
-      "note": "12월 11일 KOSPI 종가와 외국인·기관·개인 수급, 반도체 종가 확인.",
-      "status": "checked",
-      "url": "https://en.yna.co.kr/view/AEN20261211005852320?section=k-biz%2Fstocks"
+      "note": "주말이라 신규 한국장 데이터 0건. 아시아 헤지펀드 저순노출을 조건부 경로로만 사용.",
+      "status": "partial",
+      "url": "https://thedarksideoftheboom.substack.com/p/the-hedge-fund-industry-scorecard"
     },
     {
       "name": "언론·공식 원문",
-      "note": "Reuters·Yonhap·Investing.com 본문 확인. BofA 고객노트와 Bloomberg·Hedgeweek 원문 일부는 미접근.",
+      "note": "공개 전문 2건 확인. Goldman 고객노트·HSBC Hedge Weekly 원문은 미접근하고 2차 보도 범위만 요약.",
       "status": "partial",
-      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+      "url": "https://thedarksideoftheboom.substack.com/p/the-hedge-fund-industry-scorecard"
     },
     {
       "name": "공개 커뮤니티",
-      "note": "Reddit 반도체 사이클 논쟁과 반대 댓글 확인. community/unverified로 판단에서 제외.",
+      "note": "Reddit의 AI 저점 주장 본문 확인. community/unverified로 판단에서 제외.",
       "status": "checked",
-      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yhxrpw/this_semi_cycle_is_over_get_over_it/"
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yivn35/the_bottom_is_in_rainbow_and_butterflies_ahead/"
     },
     {
       "name": "기사 후보 수집",
-      "note": "원격 discovery/latest.json 후보 9건 확인. 수집 완료와 분석 발행을 분리 기록.",
+      "note": "원격 discovery/latest.json 후보 10건 확인. 재전송·CTA 티커 오탐·암호화폐 기사는 분석 근거에서 제외.",
       "status": "checked",
       "url": "https://github.com/33hankei-afk/radar-telegram-reports/blob/main/global-position/discovery/latest.json"
     }
   ],
-  "coverage_note": "최근 24시간 신규 확인은 Hartnett/BofA의 위험축소 유지, 한국 주식·반도체 급락과 대규모 외국인·기관 매도, 이후 미국 반도체의 부분 반등입니다. Tuteja와 PIMCO는 실제 재검색 후 새 독립 발언 0건입니다. 당일 프라임브로커 gross/net, CTA·딜러 감마, repo·basis·마진·엔캐리 청산 원자료는 확보하지 못했습니다. 네덜란드 국채당국 경고는 제목만 확인해 미검증 후보로 분리했습니다.",
-  "date_kst": "2026-12-12",
+  "coverage_note": "최근 24시간의 새 독립 핵심대상 발언은 0건입니다. 신규 확인 자료는 12월 12일 공개된 헤지펀드 성과·레버리지 종합과 Goldman Prime의 12월 3일 종료 주간 숏커버 중심 순매수입니다. 관측 지연 때문에 현재 실시간 장부로 취급하지 않았습니다. 주말 한국장 데이터와 새 repo·basis·margin·엔캐리 청산 원자료는 0건이며, 커뮤니티의 AI 저점 주장은 판단에서 제외했습니다.",
+  "date_kst": "2026-12-13",
   "entries": [
     {
       "access": "full_text",
       "actors": [
-        "hartnett",
-        "Michael Hartnett",
-        "BofA Global Research",
-        "글로벌 펀드 투자자"
+        "Goldman Sachs Prime Services",
+        "글로벌 주식 롱숏 헤지펀드",
+        "아시아 주식 롱숏 헤지펀드",
+        "HFR",
+        "HSBC"
       ],
-      "claim_type": "opinion",
+      "claim_type": "reported_flow",
       "direction": "risk_reduce",
-      "event_date": "2026-12-11",
-      "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
+      "event_date": "2026-11-30",
+      "event_key": "hedge-fund-industry-scorecard-gs-prime-20261212",
       "id": "E01",
       "mechanisms": [
-        "fund_flows",
+        "gross_deleveraging",
+        "net_exposure",
         "crowding",
-        "rates_credit",
-        "net_exposure"
+        "fund_flows"
       ],
-      "published_at_kst": "2026-12-11T18:14:24+09:00",
-      "published_date": "2026-12-11",
-      "publisher": "Investing.com · BofA Global Research 소개",
+      "published_at_kst": "2026-12-12T19:30:45+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "The Dark Side of the Boom · Goldman Sachs/HFR/HSBC 자료 종합",
       "source_kind": "news",
-      "summary_ko": "12월 11일 Michael Hartnett 팀은 주식 하락 추세에도 채권 매수가 약하다며 포지션·이익 전망·정책당국이 모두 약세 신호로 바뀔 때까지 위험축소를 유지한다고 밝혔습니다. 12월 9일까지 표본 흐름은 머니마켓 +193억달러, 글로벌 주식 +99억달러, 채권 +8억달러였지만 액티브 주식펀드는 380억달러가 유출됐습니다. BofA Bull & Bear 지표는 6.5에서 6.1로 하락했고 글로벌 주가지수의 64%가 과매도였으나 역발상 매수 기준 88%에는 못 미쳤습니다. BofA 고객노트 원문이 아닌 전문 보도이며, 실제 헤지펀드 gross/net 장부는 아닙니다.",
-      "title_ko": "Hartnett: 정책당국이 금리인하로 돌아설 때까지 위험축소",
-      "title_original": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
-      "url": "https://www.investing.com/news/stock-market-news/these-9-crowded-quality-havens-are-exposed-to-a-bond-rotation-bofas-hartnett-5081365"
+      "summary_ko": "12월 12일 공개된 분석은 Goldman Sachs Prime Services 자료를 인용해 11월 글로벌 fundamental long/short 순레버리지가 5.2%p 하락한 44%로 3년·5년 분포의 1백분위, 아시아 전략 순노출은 한 달 새 33.9%p 하락한 약 7%로 각 기간 최저라고 전했습니다. 반면 더 넓은 prime book의 gross leverage는 315.8%로 5년 98백분위였습니다. 글로벌 prime book 순매도는 3개월 연속이며 신규 쇼트가 주도했고 신흥아시아 순매도는 10여년 중 최대였다고 보도했습니다. 서로 다른 표본을 기계적으로 합칠 수 없고 관측은 11월 말 이전이라 현재 장부가 아닙니다.",
+      "title_ko": "헤지펀드 점검: 저순노출·고총레버리지와 아시아 순매도 병존",
+      "title_original": "The Hedge Fund Industry Scorecard",
+      "url": "https://thedarksideoftheboom.substack.com/p/the-hedge-fund-industry-scorecard"
     },
     {
       "access": "full_text",
       "actors": [
-        "미국 주식 투자자",
-        "반도체 투자자",
-        "Nvidia"
+        "Goldman Sachs Prime Services",
+        "글로벌 주식 헤지펀드",
+        "미국 TMT 헤지펀드"
       ],
-      "claim_type": "observed_metric",
-      "direction": "mixed",
-      "event_date": "2026-12-11",
-      "event_key": "reuters-us-stocks-rebound-20261211",
+      "claim_type": "reported_flow",
+      "direction": "short_cover",
+      "event_date": "2026-12-03",
+      "event_key": "goldman-prime-short-covering-week-ended-20261203",
       "id": "E02",
       "mechanisms": [
         "short_covering",
-        "crowding",
-        "rates_credit"
+        "net_exposure",
+        "gross_deleveraging",
+        "fund_flows"
       ],
-      "published_at_kst": "2026-12-11T19:46:37+09:00",
-      "published_date": "2026-12-11",
-      "publisher": "Reuters",
+      "published_at_kst": "2026-12-12T20:59:00+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "Yahoo Finance · Goldman Sachs Prime Services 소개",
       "source_kind": "news",
-      "summary_ko": "12월 11일 S&P 500은 0.28%, Nasdaq은 1.09%, 필라델피아 반도체지수는 4.2% 상승해 전일 급락을 일부 되돌렸습니다. 그러나 S&P 500은 주간 3.2%, Nasdaq은 2.5% 하락했고 Nvidia는 주간 8% 넘게 내렸습니다. 거래량은 196.6억주로 20일 평균 211.9억주보다 적었고 NYSE 하락 종목이 상승 종목보다 1.05배 많아 광범위한 위험선호 복귀로 보기는 어렵습니다. 이는 가격·시장폭 관측으로 롱 청산과 숏커버를 직접 분해하지 못합니다.",
-      "title_ko": "미국 기술주 매도 일시 정지: 반도체 4.2% 반등, 주간 낙폭은 지속",
-      "title_original": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
-    },
-    {
-      "access": "full_text",
-      "actors": [
-        "한국 외국인 투자자",
-        "한국 기관 투자자",
-        "개인 투자자",
-        "삼성전자",
-        "SK하이닉스"
-      ],
-      "claim_type": "observed_metric",
-      "direction": "risk_reduce",
-      "event_date": "2026-12-11",
-      "event_key": "yonhap-kospi-ai-funding-crash-20261211",
-      "id": "E03",
-      "mechanisms": [
-        "long_liquidation",
-        "fund_flows",
-        "crowding"
-      ],
-      "published_at_kst": "2026-12-11T16:34:00+09:00",
-      "published_date": "2026-12-11",
-      "publisher": "Yonhap News Agency",
-      "source_kind": "news",
-      "summary_ko": "12월 11일 KOSPI는 5,064.32로 5.36% 하락했고 장 초반 프로그램매매가 5분 중단됐습니다. 외국인과 기관은 합계 3.2조원을 순매도하고 개인은 2.4조원을 순매수했습니다. 삼성전자 -5.89%, SK하이닉스 -8.12%로 AI 조달 우려의 한국 반도체 전달이 확인됐습니다. 현물 주체별 합산이며 해외 헤지펀드만의 몫이나 선물·옵션 헤지를 분리하지 못합니다.",
-      "title_ko": "KOSPI 5.36% 급락, 외국인·기관 3.2조원 동반 순매도",
-      "title_original": "(2nd LD) Seoul stocks crash over 5 pct on AI funding fears, Fed rates",
-      "url": "https://en.yna.co.kr/view/AEN20261211005852320?section=k-biz%2Fstocks"
-    },
-    {
-      "access": "headline_only",
-      "actors": [
-        "Dutch State Treasury Agency",
-        "글로벌 채권 헤지펀드"
-      ],
-      "claim_type": "unverified",
-      "direction": "risk_reduce",
-      "event_date": null,
-      "event_key": "dutch-treasury-hedge-fund-bond-warning-20261210",
-      "id": "E04",
-      "mechanisms": [
-        "treasury_basis",
-        "repo_margin",
-        "gross_deleveraging"
-      ],
-      "published_at_kst": "2026-12-11T19:45:18+09:00",
-      "published_date": "2026-12-11",
-      "publisher": "Hedgeweek · Bloomberg 인터뷰 소개",
-      "source_kind": "candidate",
-      "summary_ko": "제목 기반 요약 · 본문 미확인. Bloomberg 인터뷰를 소개한 후보 제목에서 네덜란드 국채당국이 국채시장의 헤지펀드 활동 증가와 충격 증폭 위험을 경고한 것으로 확인했습니다. 원 인터뷰 전문과 보유규모·레버리지·베이시스 포지션 수치는 확보하지 못해 headline_only/unverified로 유지하며 판단 근거에는 사용하지 않습니다.",
-      "title_ko": "네덜란드 국채당국, 헤지펀드 활동이 충격 시 변동성을 키울 수 있다고 경고",
-      "title_original": "Dutch Treasury warns rising hedge fund activity threatens bond market stability",
-      "url": "https://hedgeweek.com/news/dutch-treasury-warns-rising-hedge-fund-activity-threatens-bond-market-stability"
+      "summary_ko": "12월 12일 보도는 Goldman Sachs Prime Services의 12월 3일 종료 주간 자료를 인용해 헤지펀드가 5주 만에 글로벌 주식 순매수로 전환했다고 전했습니다. 숏커버가 롱 매도의 2.7배였고 gross 거래활동은 3주 만에 감소했습니다. net leverage는 1.6%p 상승한 71.4%였으나 최근 1년 8백분위에 머물렀습니다. 미국 TMT는 약 3개월 중 최대 순매수였지만 금융주는 4주 연속 순매도였고 신규 쇼트가 대부분이었습니다. 발표는 새롭지만 관측 종료일이 9일 지연돼 현재 포지션으로 간주하지 않습니다.",
+      "title_ko": "헤지펀드 5주 만에 글로벌 주식 순매수, 주된 동력은 신규 롱 아닌 숏커버",
+      "title_original": "Hedge Funds Resume Global Equity Buying After Five Weeks as Short Covering Drives Inflows",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-resume-global-equity-115900419.html"
     },
     {
       "access": "full_text",
       "actors": [
         "Reddit r/wallstreetbets 게시자",
-        "AI·반도체 개인투자자"
+        "AI 개인투자자"
       ],
       "claim_type": "unverified",
-      "direction": "mixed",
+      "direction": "risk_add",
       "event_date": null,
-      "event_key": "reddit-semiconductor-cycle-claim-20261211",
-      "id": "E05",
+      "event_key": "reddit-ai-bottom-claim-20261212",
+      "id": "E03",
       "mechanisms": [
         "crowding",
         "rates_credit"
       ],
       "published_at_kst": null,
-      "published_date": "2026-12-11",
+      "published_date": "2026-12-12",
       "publisher": "Reddit · r/wallstreetbets",
       "source_kind": "community",
-      "summary_ko": "공개 게시물은 hyperscaler 현금·부채조달 한계와 Nvidia 경쟁 심화를 근거로 반도체 사이클 종료를 주장했습니다. 댓글에는 현금흐름·향후 데이터센터 수요를 들어 반박하는 의견도 다수였습니다. 작성자의 포지션·원자료가 확인되지 않은 community/unverified 주장으로 판단 근거에서 제외합니다.",
-      "title_ko": "커뮤니티 주장: AI 조달 부담으로 반도체 사이클이 끝났다는 논쟁",
-      "title_original": "This semi cycle is over, get over it",
-      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yhxrpw/this_semi_cycle_is_over_get_over_it/"
+      "summary_ko": "게시자는 하이일드 스프레드가 약 3.6%이고 VIX가 26 위에서 약 23.25로 되돌렸으며 Broadcom이 반등했다는 점을 들어 AI 인프라 종목의 저점 형성을 주장했습니다. 일부 가격 수치는 금요일 시장과 대체로 일치하지만, 신용자료 시점·산식과 작성자의 포지션은 독립 검증되지 않았습니다. community/unverified로 유지하고 판단 근거에 사용하지 않습니다.",
+      "title_ko": "커뮤니티 주장: 신용스프레드와 VIX 하락을 근거로 AI 저점 형성 주장",
+      "title_original": "The Bottom is In. Rainbow and Butterflies Ahead 🌈🦋",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yivn35/the_bottom_is_in_rainbow_and_butterflies_ahead/"
     }
   ],
-  "generated_at_kst": "2026-12-12T08:10:38+09:00",
+  "generated_at_kst": "2026-12-13T08:19:38+09:00",
   "producer": "gpt_verified",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-12T08:10:38+09:00",
-  "window_start_kst": "2026-12-11T08:10:38+09:00",
-  "content_sha256": "5667f757830abd548d2b76a0dd09cc787a295656630874fcfbfbf49bac6bf4ee"
+  "window_end_kst": "2026-12-13T08:19:38+09:00",
+  "window_start_kst": "2026-12-12T08:19:38+09:00",
+  "content_sha256": "46a6c80c4ee7ef00e812be1027e2ebc3f88f56dc273e5fdd77a53f420d9383df"
 }
