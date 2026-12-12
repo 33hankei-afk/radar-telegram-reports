@@ -1,0 +1,330 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 5,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-12",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:4c8b1b21ecab12fbde916590",
+      "id": "D84f27c44ad12d005",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T23:57:36+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "TradingView",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdzZvZE10ZFFYVkZYVm9WTFBDT1lDVmh2UUFZaDV2VDR6c2tTVVJ5dnc1VFdfVXJPSFNNeTFkYzQ3NGlzWGd1cHRLS1NCQ19JZHc4NjRjenp1OHptRnQ4T3JmLW1WcF96RG53TF8yMFBiZmwtR2sxYjFqOEF4SXUzam5yRDVtdXZLSG9mNDUtUEZORHBNNkJXUVg1dG9BcWYxZzlMUEFZLV9reVhyeVM1QWJDVTBnRm1vS21BZ2pmbWVVVnBwdGo1VzlyWC12YW5ncUlITFlNWjJqdTU0ZUJVTnhISDV2aFZZOTY4?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:930023b9037ecd1beefafd09",
+      "id": "D10fe62eb1d7337c6",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T22:05:00+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "BigGo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bank of America's Hartnett: US Stocks Haven't Bottomed Yet — Must Wait for Fed to Pivot to Rate Cuts - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11YTBWc2o2UjU2aEY0STRZWFNVOUVxcWEyemEySkVuZ2lZbHl2eWNaOGFHRzlCVFhnNmE0a2t1OHpNYm1tYW5aVF9TY1JRNTREdFFURFpFVkxFb3RQbTd3V0VOZVpxUkk3c0tYY1luTnNKYlBBaEE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:24367aa371dc86877d7d5e6c",
+      "id": "D6f134cdf3e176ee7",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T23:57:00+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Stocktwits",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk - Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdkJ6VDVvVDFVSXpqQWRraGlBWU45U2RFc3dTWjNybEU3SlZhSURIbmdEQXFTUV9Sa0dxRGFGUzFDMExmSk11NXdFYjJjXzVMcnRacDNFeDJIU1hBc2tvdi1Lc3JpMXFiLWlpUkotZUdMUjZCc1RjSGZTZ1pKczRZSjRMT1o4aGJ1Qm92Yk9wczEzN1U3ZHFMejU4MDNadGNZMXVXWEo3aTZpNnlSZEpKZHBJby13LTB0RW81bXZtOWFiR1YzM1JjMGJxX1ZQLWt1akRWOF8xN0FfOENuQXBfZUdZU3pqamF5elFRS2p6Vmw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:b31773b14dacb5dad5edf86f",
+      "id": "D2457042e82614c03",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-12T19:30:45+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "The Dark Side Of The Boom",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "The Hedge Fund Industry Scorecard - The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSEJhNTZ1NExxYUE1d0gxc3B2aklDZVpVQTJPQk9vd3dwRzI5MDFzdDc1WnhPWWpqb3M3MV9ZWGFqMUtEZDM0RllmS09weUdOQXM1SS1JRmQ2ZzhWb1R1eEpYYnV0cFluQnc0TXdfWWZVMUY1Z2ItR0hUUnVjZ0lUUGZqZw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:1679a5bbb64b4f9a98e49698",
+      "id": "D1c1708cf46f4122c",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-12T06:10:29+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "Yahoo! Finance Canada",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "CTA Dec 2026 40.000 call (CTA261218C00040000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WVVJ0eERmd3lMTW9aT1pHOFEyZ091QTNESzBQOGVTQzJGd2RrdmhLbEtPOGZOdU56Ri1VZ1oteklyN2R2NEdfY0NHUVNjdUUxR3JKVTh3RERaOU42SW5mbXdBYjlfX2R3ZVFLOA?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:f80f9768d553efd308fae5dd",
+      "id": "D3d3b54b60af63657",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-12T00:05:00+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "BigGo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Wells Fargo: Until the S&P 500 Clears 7,400, CTA Selling of US Stocks Is Unlikely to Stop - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mdFJmWmlWU0JLQWJSa1lLZnlHb0xGbWZNWXRNNldNVnFIY3RwZWJTR19OUG50eHR5Tzcta3Q2LXVDb1E3Z2V0bTgwRVNMazdaU0JrejNGVTlfY2JOR1pPMGNzazBGMEx1a3ZyR1JjR2xzU29WWWc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:4c8b1b21ecab12fbde916590",
+      "id": "D7c0e01a4837563ad",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T23:57:36+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "TradingView",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "BofA's Hartnett Says Wait For Fed Rate Cuts Before Buying Risk Assets — Flags AI Debt Crisis Risk - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUDJLUjhlbzgtU2FBZFZqTmZCTTZQRlBqUTM2bWMyZTJKcGtFS21pZWhXZkZOVV8yalZxS0lISlM4TW83ZnJweUtYYUdfNHNYZVVYQTBPUWItOS1teTU5bURidlBtZkJ1N3N5TkRIY0VhS0lMdU1EYmRQem9sZjlWSHI2UkJ3VXQ4TzhjUEdvMWxua2drdW9uajIwZF9ObmJMbWRrSzJfT3RqNU1MMFpyVGoxanJwVzlVS09DX1NRSVoyMGJZU2t2cDlwV0NIY1pLME9Dd2RHTEt3NE03YUEzWVR3MWk2cVY4QWpldUVEcnE3cmR0Y1NxdTl6akdmQXVlejRlRA?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:7222499f01b034d9436369cd",
+      "id": "Deddaa6a7afd9410a",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-12T08:35:00+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "Wisevoter",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Wall Street Stocks Rebound as Short Covering Lifts the S&P 500 From Correction Territory - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd29ncDFFM0t3dW1YVjJfQWFVbG9oTEVwX2NzS2pBR2cyWGU5bkFfbllqVXRnOHZxT0dob2tpTk5VemhiMzBJZTdLNWFDZlNMcHBaVDYxSHQ0Mks3MHkycjJRWWtMdTJVdTM5ZkNFVHdVa1VmZVdWaHJXVVZMcEN0NHZVQWNra3VxOWE4?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:f7ca19c88d5f12860d1c42b0",
+      "id": "D183e06f917d3577c",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-11T21:27:46+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "NDTV Profit",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "7.5% Yield Edge: How RBI's Liquidity And Rate Moves Revived The Rupee Carry Trade - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUZ6cEYwcUpwcEN5T2tYcUdZRHgwU0JLVGdQZHY5ZnJWRktUS0dZUGN3TFc4RnFpQm9fZjRRaGR0NGtCdXBYVXpVcnV6azBGN3Zya3p5YmNxX2Y1eHc0UXBhdkZ5bDhwMTVaQzlnc0FGNEJSQW4wUktzcFh5a3pBOFRDMGY5ZVdjbVVIVWlHdEVQY0YxZVRweExqVGdMamZnWmhXQmU4Z3pFQnJsRE15OG9QTnM1RUFsY1VVYW8zc9IBxwFBVV95cUxQYWtmMmZmbno3aTdHdXg2emhPdzFmVk9CbHphNlBPSmZrcU0ydmZWSWVNemI2cHV1RDZTSnd1SkFCWFdwX1NNaVFlLTRlNnZkdnVaWnMwZVlPRnY3aGdFMmJ5eWJuZ0R6ZHBBODB1ekk2N0hMQXpmNHpGaWhzQjl2YjdhbURHTkt6OHRDOGlwZ0Q3OUtaUFlEc1VnSEJBeGpfT29sRW1aN1Q1TmlENnZHanNkM0JRUGdjX053ZFFLUEh5WFMwM0Nj?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:1a49ba990d70eb8f181ae1c4",
+      "id": "D26afb6fdd346c46b",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-12T15:54:00+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "CoinGabbar",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "What Is the Bitcoin Basis Trade? Why ETF Flows Can Mislead - CoinGabbar",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNklIb05Tb1NmQ3dHWUc5SlFBLS03UEtoNHM1OWpReUN3RThSOWtsZXhxZzBIRnZhanZpRnp6cFYxeTZOUGNBZHRZc0NaamRlQ3EzamZnOVdiajE3dGR0aktLZ2hBdDhWcnc2MXlBNjNjMnZOYXVaTVNYanZ5MlV0TA?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-12T21:16:54.510005+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-12T21:16:54.510005+09:00",
+  "window_start_kst": "2026-12-11T21:16:54.510005+09:00",
+  "content_sha256": "73d744066eee67c7f4499e7992db51cbe39a7c39137a4940ca8e381b3170e5bb"
+}
