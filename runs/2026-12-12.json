@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-12",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-12T21:57:13+09:00",
-  "updated_at_kst": "2026-12-12T21:59:03+09:00",
+  "updated_at_kst": "2026-12-12T21:59:55+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 340,
@@ -19,7 +19,8 @@
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
     "eqmirae: #3364: view counter missing/invalid",
-    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview"
+    "report_figure_by_offset: public read failed: ValueError: not an approved public channel preview",
+    "129 posts require image/attachment review; text-only verification does not claim media contents"
   ],
   "history": [],
   "collection_request_id": "20261212T215732p0900-daily12",
@@ -28,5 +29,6 @@
   "collection_workflow_run_id": 48976957064,
   "partial_channels": [
     "eqmirae"
-  ]
+  ],
+  "publication_results": {}
 }
