@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-13",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-13T21:06:40+09:00",
-  "updated_at_kst": "2026-12-13T21:10:24+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-13T21:11:03+09:00",
+  "ended_at_kst": "2026-12-13T21:11:03+09:00",
   "attempt": 1,
   "verified_posts": 215,
   "checked_channels": 59,
@@ -49,5 +49,20 @@
       "success": true,
       "commit_sha": "1bd889fb1dcd3e419de2df3760f769c4a5d6c7df"
     }
-  }
+  },
+  "verification": {
+    "artifact_sha256_match": true,
+    "post_body_hashes_match": true,
+    "post_dates_match": true,
+    "post_urls_match": true,
+    "post_views_present": true,
+    "dated_json_latest_json_equal": true,
+    "dated_md_latest_md_equal": true,
+    "remote_blob_matches_local": true,
+    "latest_date_kst": "2026-12-13",
+    "report_schema_valid": true,
+    "github_actions_run_id": 49107817525,
+    "github_actions_conclusion": "success"
+  },
+  "report_status_reason": "Verified partial report published and remotely re-read; two fixed channels and SEARFin had public preview failures."
 }
