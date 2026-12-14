@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-14",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-14T21:09:24+09:00",
-  "updated_at_kst": "2026-12-14T21:11:54+09:00",
+  "updated_at_kst": "2026-12-14T21:13:49+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 358,
@@ -12,7 +12,12 @@
   "failed_channels": [
     "searfin"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-14.json",
+    "reports/2026-12-14.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "collector/checkpoint failed: ValueError",
@@ -71,5 +76,33 @@
     "maddingStock",
     "globaletfi"
   ],
-  "publication_results": {}
+  "publication_results": {
+    "reports/2026-12-14.json": {
+      "success": true,
+      "blob_sha": "6fc1b44b71079601fa26daddafd9a24f3dcdc191"
+    },
+    "reports/2026-12-14.md": {
+      "success": true,
+      "blob_sha": "23d36c2c488d21b54ad37507280c66b422716de7"
+    },
+    "latest.md": {
+      "success": true,
+      "blob_sha": "23d36c2c488d21b54ad37507280c66b422716de7"
+    },
+    "latest.json": {
+      "success": true,
+      "blob_sha": "6fc1b44b71079601fa26daddafd9a24f3dcdc191"
+    }
+  },
+  "verification": {
+    "remote_reread_started_at_kst": "2026-12-14T21:13:49+09:00",
+    "dated_json_valid": true,
+    "dated_markdown_valid": true,
+    "latest_markdown_matches_dated": true,
+    "latest_json_matches_dated": true,
+    "date_kst_matches": true,
+    "urls_validated": true,
+    "local_remote_blob_sha_match": true,
+    "ci_status": "pending"
+  }
 }
