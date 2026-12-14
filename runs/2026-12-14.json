@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-14",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-14T21:09:24+09:00",
-  "updated_at_kst": "2026-12-14T21:13:49+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-14T21:14:21+09:00",
+  "ended_at_kst": "2026-12-14T21:14:21+09:00",
   "attempt": 1,
   "verified_posts": 358,
   "checked_channels": 14,
@@ -103,6 +103,17 @@
     "date_kst_matches": true,
     "urls_validated": true,
     "local_remote_blob_sha_match": true,
-    "ci_status": "pending"
-  }
+    "ci_status": "completed",
+    "remote_reread_completed_at_kst": "2026-12-14T21:14:21+09:00",
+    "ci_conclusion": "success",
+    "ci_run_id": 49283551100,
+    "ci_url": "https://github.com/33hankei-afk/radar-telegram-reports/actions/runs/49283551100",
+    "ci_head_sha": "96fd33a83ea5edf3e0e9b494a559c1be40ec3954"
+  },
+  "collection_artifact": {
+    "id": 16750915461,
+    "name": "telegram-public-originals-49282901442",
+    "digest": "sha256:9a3933f05a283e6d66e7b70048e862843ca326d9459656dd13e051b6e75dfd9a"
+  },
+  "completion_note": "부분 보고서 게시 및 원격 재조회·CI 검증 성공. 고정 59개 중 14개만 전수 처리되었고 45개는 수집기 체크포인트 오류로 미처리, SEARFin은 공개 미리보기 승인 오류로 검증 실패."
 }
