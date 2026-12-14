@@ -1,66 +1,124 @@
 {
   "assessments": {
     "ai_positioning": {
-      "confidence": "낮음",
+      "confidence": "중간",
       "counter_ids": [
-        "C01",
-        "C02"
+        "C04",
+        "C15"
       ],
-      "evidence_ids": [],
-      "label": "판단 자료 부족",
+      "evidence_ids": [
+        "E02",
+        "E03"
+      ],
+      "label": "미국 AI·반도체 재압박, 한국 반등은 선별적",
       "limitations": [
-        "커뮤니티 질문은 수치 출처와 작성자 포지션이 미확인입니다.",
-        "주말에는 미국·한국 정규장 신규 체결 자료가 없습니다."
+        "가격 움직임은 헤지펀드의 실재 포지션 방향을 직접 보여주지 않습니다.",
+        "미국과 한국의 거래시간·뉴스 충격이 달라 단순 인과 연결은 어렵습니다."
       ],
-      "summary": "AI 자금조달 우려를 다룬 새 커뮤니티 게시물은 있었지만 독립 검증 자료가 아니며, 최근 24시간 AI·반도체 헤지펀드 포지션 원자료는 확보하지 못했습니다. 이전의 모멘텀 축소와 TMT 선택적 재매수 관점은 문맥으로만 유지합니다."
+      "summary": "미국 반도체지수 -3.1%, 기술주 -2%, Nvidia -3.1%로 AI 집중위험 축소 압력이 재확인됐습니다. 한국에서는 SK하이닉스가 2.23% 반등했지만 삼성전자는 0.23% 내려 반도체 전반의 동조적 위험 추가로 보기는 어렵습니다."
     },
     "korea_path": {
-      "confidence": "낮음",
+      "confidence": "중간",
       "counter_ids": [
-        "C01",
-        "C07"
+        "C15"
       ],
-      "evidence_ids": [],
-      "label": "판단 자료 부족",
+      "evidence_ids": [
+        "E02",
+        "E03"
+      ],
+      "label": "외국인 매도 속 기관 주도 반등, 미국 AI 하락 재전달 위험",
       "limitations": [
-        "한국 현물·파생의 해외 헤지펀드 포지션을 분리할 새 자료가 없습니다.",
-        "암호자산 선물 흐름을 한국 반도체로 연결하지 않습니다."
+        "한국 선물·옵션에서 해외 헤지펀드만 분리한 당일 자료는 없습니다.",
+        "미국 약세가 한국장에 전달되는 크기와 방향은 환율·유가·현지 기관 수급에 따라 달라집니다."
       ],
-      "summary": "주말이라 한국장 신규 수급·선물·옵션 데이터가 없고, 최근 24시간 자료에서 한국 직접 노출을 확인하지 못했습니다. 이전 아시아 저순노출 자료는 월요일 변동성 확대의 조건부 경로일 뿐 방향 예측이 아닙니다."
+      "summary": "코스피는 기관 순매수로 반등했지만 외국인 순매도가 컸고 삼성전자·SK하이닉스 흐름도 엇갈렸습니다. 이후 미국 AI·반도체 약세가 재개돼 다음 한국장에서 반도체와 외국인 수급에 하방 경로가 열려 있으나, Citi의 이전 KOSPI 손실 쇼트북은 반등 시 숏커버 반대 경로를 남깁니다."
     },
     "liquidity": {
-      "confidence": "낮음",
+      "confidence": "중간",
       "counter_ids": [
-        "E01",
-        "C11",
-        "C12"
+        "C13",
+        "C14"
       ],
-      "evidence_ids": [],
-      "label": "판단 자료 부족",
+      "evidence_ids": [
+        "E01"
+      ],
+      "label": "국채 레버리지 감시 강화·현재 자금경색은 미확인",
       "limitations": [
-        "선물 숏은 현물 ETF 롱의 헤지 또는 독립 방향성 거래일 수 있습니다.",
-        "CFTC 관측일과 ETF 흐름 종료일이 일치하지 않습니다."
+        "FSB 제안은 협의 단계이며 국가별 데이터 구축에 2~3년이 거론됐습니다.",
+        "현재 펀드별 레포 차입·마진·차환 자료는 공개 확인하지 못했습니다."
       ],
-      "summary": "최근 24시간 SOFR 급등, 상설 레포 사용, haircut·마진 상승, 국채 베이시스 또는 엔 캐리 강제청산을 보여주는 새 공개 원자료가 없습니다. 비트코인 선물 숏과 ETF 흐름의 시점이 달라 베이시스 청산 여부도 확정할 수 없습니다."
+      "summary": "FSB는 국채시장의 비은행 레버리지에 대해 차입·차환·유동성·잠재 손실 등 공통 지표를 제안했습니다. 이는 베이시스·레포 구조의 취약성을 정책적으로 재확인한 것이지만, 최근 24시간 실제 마진콜·haircut 상승·강제 디레버리징을 관측한 자료는 아닙니다."
     },
     "pressure": {
-      "confidence": "낮음",
+      "confidence": "중간",
       "counter_ids": [
-        "E01",
-        "C01",
-        "C02"
+        "C15"
       ],
-      "evidence_ids": [],
-      "label": "판단 자료 부족",
+      "evidence_ids": [
+        "E02",
+        "E03"
+      ],
+      "label": "미국 매도 압력·한국 기관 반등 매수 혼재",
       "limitations": [
-        "CME 비트코인 선물 자료의 관측일은 12월 8일로 지연됐습니다.",
-        "암호자산 선물 포지션은 글로벌 주식 헤지펀드 장부를 대표하지 않습니다."
+        "미국 기사에는 당일 헤지펀드 gross/net·롱 청산·신규 쇼트 규모가 없습니다.",
+        "한국 외국인 현물 순매도는 해외 헤지펀드만을 분리하지 않습니다."
       ],
-      "summary": "최근 24시간 새 글로벌 주식 gross/net, 롱 청산·신규 쇼트·숏커버 또는 CTA 체결 원자료가 없습니다. 비트코인 선물 레버리지 펀드 순쇼트 증가는 확인됐지만 주식시장 매수·매도 압력으로 일반화하지 않습니다."
+      "summary": "미국 3대 지수와 반도체가 광범위하게 하락해 12월 14일 현물 매도 압력은 확인됐습니다. 한국은 기관 순매수로 반등했지만 외국인은 9,643억원 순매도했습니다. 12월 8일 Citi 모델의 숏커버 중심 개선은 이전 표본이므로 월요일 반등을 신규 롱 또는 숏커버로 확정하지 않습니다."
     }
   },
   "complete": true,
   "context_entries": [
+    {
+      "access": "full_text",
+      "actors": [
+        "CME 비트코인 선물 레버리지 펀드",
+        "미국 현물 비트코인 ETF 투자자",
+        "CFTC"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "mixed",
+      "event_date": "2026-12-08",
+      "event_key": "cme-bitcoin-leveraged-funds-shorts-20261208",
+      "id": "C01",
+      "mechanisms": [
+        "net_exposure",
+        "fund_flows",
+        "treasury_basis",
+        "other"
+      ],
+      "published_at_kst": "2026-12-13T12:42:21+09:00",
+      "published_date": "2026-12-13",
+      "publisher": "NewsBTC · CFTC CME 자료 소개",
+      "source_kind": "news",
+      "summary_ko": "12월 13일 보도는 12월 8일 관측 CME 표준 비트코인 선물에서 레버리지 펀드가 롱 5,665계약·쇼트 8,353계약을 보유해 순쇼트가 전주 868계약에서 2,688계약으로 늘었다고 전했습니다. 쇼트 2,274계약과 롱 454계약을 모두 추가했지만 쇼트 증가가 더 컸습니다. 미국 현물 비트코인 ETF는 12월 11일 1억9,720만달러 유출에도 주간 5억7,130만달러 순유입이었습니다. 선물 숏은 현물 ETF 롱과 짝지은 베이시스 거래일 수 있고, 관측 종료일이 ETF 흐름보다 3일 빠르므로 이를 방향성 현물 매도나 확정된 베이시스 청산으로 해석하지 않습니다.",
+      "title_ko": "CME 비트코인 레버리지 펀드 순쇼트 확대, ETF 주간 흐름은 순유입",
+      "title_original": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 게시자",
+        "AI 개인투자자"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-ai-financing-monday-question-20261213",
+      "id": "C02",
+      "mechanisms": [
+        "crowding",
+        "rates_credit"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-13",
+      "publisher": "Reddit · r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "게시자는 AI 기업의 자금수요, 데이터센터 프로젝트 조달 지연, Nvidia 파트너 보증 노출 등을 열거하며 월요일 AI 주식 상승 기대의 근거를 질문했습니다. 글은 투자 판단을 제시한 분석이 아니며 수치의 원출처·작성자 포지션·게시시각을 확인하지 못했습니다. community/unverified로 유지하고 판단 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 질문: AI 자금수요와 조달 지연 속 월요일 상승 기대의 근거",
+      "title_original": "AI Needs More Money Than Ever… So Why Are We Bullish Monday?",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yk1cxf/ai_needs_more_money_than_ever_so_why_are_we/"
+    },
     {
       "access": "full_text",
       "actors": [
@@ -74,7 +132,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-11-30",
       "event_key": "hedge-fund-industry-scorecard-gs-prime-20261212",
-      "id": "C01",
+      "id": "C03",
       "mechanisms": [
         "gross_deleveraging",
         "net_exposure",
@@ -101,7 +159,7 @@
       "direction": "short_cover",
       "event_date": "2026-12-03",
       "event_key": "goldman-prime-short-covering-week-ended-20261203",
-      "id": "C02",
+      "id": "C04",
       "mechanisms": [
         "short_covering",
         "net_exposure",
@@ -129,7 +187,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
-      "id": "C03",
+      "id": "C05",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -157,7 +215,7 @@
       "direction": "unknown",
       "event_date": "2026-11-10",
       "event_key": "bloomberg-volatility-forum-tuteja-20261110",
-      "id": "C04",
+      "id": "C06",
       "mechanisms": [
         "crowding",
         "dealer_gamma",
@@ -184,7 +242,7 @@
       "direction": "hedge",
       "event_date": "2026-12-09",
       "event_key": "pimco-wilding-hawkish-fed-peaking-economy-20261209",
-      "id": "C05",
+      "id": "C07",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -210,7 +268,7 @@
       "direction": "mixed",
       "event_date": "2026-12-11",
       "event_key": "reuters-us-stocks-rebound-20261211",
-      "id": "C06",
+      "id": "C08",
       "mechanisms": [
         "short_covering",
         "crowding",
@@ -238,7 +296,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "yonhap-kospi-ai-funding-crash-20261211",
-      "id": "C07",
+      "id": "C09",
       "mechanisms": [
         "long_liquidation",
         "fund_flows",
@@ -265,7 +323,7 @@
       "direction": "hedge",
       "event_date": "2026-11-24",
       "event_key": "pimco-ivascyn-ai-disruption-bonds-20261124",
-      "id": "C08",
+      "id": "C10",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -292,7 +350,7 @@
       "direction": "short_cover",
       "event_date": "2026-12-01",
       "event_key": "citadel-technicals-healing-20261202",
-      "id": "C09",
+      "id": "C11",
       "mechanisms": [
         "short_covering",
         "cta",
@@ -320,7 +378,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-07",
       "event_key": "sophos-systematic-buying-squeeze-20261207",
-      "id": "C10",
+      "id": "C12",
       "mechanisms": [
         "net_exposure",
         "cta",
@@ -349,7 +407,7 @@
       "direction": "mixed",
       "event_date": "2026-12-04",
       "event_key": "cepr-euro-sovereign-repo-hf-20261204",
-      "id": "C11",
+      "id": "C13",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -377,7 +435,7 @@
       "direction": "mixed",
       "event_date": "2026-11-12",
       "event_key": "boe-fsr-gilt-repo-leverage-20261127",
-      "id": "C12",
+      "id": "C14",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -392,45 +450,72 @@
       "title_ko": "BoE: 헤지펀드 gilt repo 차입은 줄었지만 역사적으로 높고 단기 만기에 집중",
       "title_original": "Financial Stability Report - November 2026",
       "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Citi 포지셔닝 모델",
+        "미국 주식 투자자",
+        "아시아 주식 투자자",
+        "KOSPI 쇼트 투자자"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "short_cover",
+      "event_date": null,
+      "event_key": "citi-global-equity-positioning-short-covering-week-20261208",
+      "id": "C15",
+      "mechanisms": [
+        "short_covering",
+        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-08",
+      "publisher": "Investing.com · Citi 포지셔닝 모델 소개",
+      "source_kind": "news",
+      "summary_ko": "12월 8일 보도에 따르면 Citi 모델은 전주 미국과 아시아의 포지션 개선이 주로 숏커버에서 나왔고 신규 롱 축적은 제한적이었다고 봤습니다. S&P 500 숏커버 약 139억달러, 나스닥 약 100억달러, Russell 2000 약 10억달러로 추정했으며 KOSPI도 상당한 숏커버가 있었지만 약 55억달러의 손실 중인 쇼트북이 남았다고 전했습니다. 이는 Citi 모델 표본의 지연 관측이며 현재 전체 펀드 장부나 12월 14일 체결을 뜻하지 않습니다.",
+      "title_ko": "Citi: 미국·아시아 포지션 개선은 신규 매수보다 숏커버 중심",
+      "title_original": "Stock positioning improves on short covering, but conviction stays weak: Citi",
+      "url": "https://www.investing.com/news/stock-market-news/stock-positioning-improves-on-short-covering-but-conviction-stays-weak-citi-5073157"
     }
   ],
   "core_targets": [
     {
       "change": "미확인",
       "evidence_ids": [
-        "C04"
+        "C06"
       ],
       "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
       "id": "tuteja",
       "institution": "Goldman Sachs",
       "name": "Shawn Tuteja",
       "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
-      "summary_ko": "12월 14일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인은 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼이며 과거 관점, 변화 미확인입니다."
+      "summary_ko": "12월 15일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인은 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼이며 과거 관점, 변화 미확인입니다."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C03"
+        "C05"
       ],
       "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
       "id": "hartnett",
       "institution": "BofA Global Research",
       "name": "Michael Hartnett",
       "role": "최고 투자전략가 · Flow Show",
-      "summary_ko": "12월 14일 실제 재검색: 최근 24시간 Michael Hartnett/BofA Flow Show의 새 독립 발언 0건. 12월 13일 재전송된 Cloud 9 기사는 12월 11일 동일 사건으로 묶었으며 새 발언으로 집계하지 않았습니다."
+      "summary_ko": "12월 15일 실제 재검색: Michael Hartnett/BofA Flow Show의 새 독립 발언 0건. 12월 14일 게재된 Cloud 9 기사들은 12월 10일 Flow Show 및 12월 11일 보도의 동일 사건 재전송으로 묶어 신규로 집계하지 않았습니다."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C05",
-        "C08"
+        "C07",
+        "C10"
       ],
       "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
       "id": "pimco",
       "institution": "PIMCO",
       "name": "PIMCO",
       "role": "기관 · Ivascyn / Balls / Wilding 등",
-      "summary_ko": "12월 14일 실제 재검색: PIMCO Ivascyn/Balls/Wilding의 최근 24시간 새 독립 발언 0건. 마지막 확인은 12월 9일 Wilding의 긴축 이후 성장·인플레이션 정점 접근 관점이며 과거 자료입니다."
+      "summary_ko": "12월 15일 실제 재검색: PIMCO Ivascyn/Balls/Wilding의 최근 24시간 새 독립 발언 0건. 마지막 확인은 12월 9일 Wilding의 긴축 이후 성장·인플레이션 정점 접근 관점이며 과거 자료입니다."
     }
   ],
   "coverage": [
@@ -442,130 +527,184 @@
     },
     {
       "name": "Michael Hartnett · BofA Flow Show/FMS",
-      "note": "BofA·Bloomberg·전문언론 재검색. 12월 13일 기사는 12월 11일 Cloud 9 사건 재전송으로 묶음; 새 발언 0건.",
+      "note": "BofA·Bloomberg·전문언론 재검색. 12월 14일 Cloud 9 재게시는 12월 10~11일 동일 사건으로 통합; 새 독립 발언 0건.",
       "status": "checked",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bofas-hartnett-says-wait-fed-145736539.html"
+      "url": "https://www.afr.com/markets/equity-markets/hartnett-warns-investors-are-hiding-in-the-wrong-stocks-20261214-p5p7d9"
     },
     {
       "name": "PIMCO · Ivascyn/Balls/Wilding",
-      "note": "PIMCO 공식 사이트·언론 재검색. 최근 24시간 새 독립 발언 0건.",
+      "note": "PIMCO 공식 사이트와 언론 재검색. 최근 24시간 새 독립 발언 0건.",
       "status": "checked",
       "url": "https://www.pimco.com/us/en/insights/a-hawkish-fed-meets-a-peaking-economy"
     },
     {
       "name": "글로벌 헤지펀드·프라임브로커 gross/net·롱/숏",
-      "note": "공개 웹·언론 재검색. 주식 당일 gross/net 장부 0건; CME 비트코인 레버리지 펀드 포지션만 별도 확인.",
+      "note": "언론·프라임브로커 공개자료 재검색. 당일 전체 장부 0건; 이전 Citi 모델과 월요일 현물 수급을 구분.",
       "status": "partial",
-      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/"
+      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
     },
     {
       "name": "CTA·변동성 목표·딜러 감마",
-      "note": "Wells Fargo·Citadel·옵션 자료 재검색. 현재 창의 새 독립 관측 0건; 재수집 자료는 신규 entry로 승격하지 않음.",
+      "note": "Citadel·옵션·공개 웹 재검색. 현재 창의 새 독립 모델 관측 0건; 12월 초 자료만 문맥으로 유지.",
       "status": "partial",
       "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/"
     },
     {
       "name": "펀드·ETF 자금흐름",
-      "note": "미국 현물 비트코인 ETF의 12월 11일·주간 흐름 확인. 주식 펀드 새 흐름 0건.",
-      "status": "checked",
-      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/"
+      "note": "미국·한국 현물 수급과 이전 Citi 표본 확인. 현재 창의 새 글로벌 펀드·ETF 집계는 0건.",
+      "status": "partial",
+      "url": "https://en.yna.co.kr/view/AEN20261214006551320?section=economy-finance%2Feconomy"
     },
     {
       "name": "국채 베이시스·레포·마진·엔 캐리",
-      "note": "NY Fed·CFTC·Fed·OFR·언론 재검색. 최근 24시간 새 Treasury basis·repo·margin·엔캐리 강제청산 원자료 0건.",
+      "note": "FSB 공식 협의안과 Reuters 본문 확인. 구조적 감시 제안이며 실제 최근 마진콜·청산 관측은 없음.",
       "status": "checked",
-      "url": "https://www.newyorkfed.org/markets/data-hub"
+      "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets/"
     },
     {
       "name": "13F·CFTC 공시",
-      "note": "CME 비트코인 선물 12월 8일 관측치를 확인. leveraged funds는 헤지펀드 외 운용사 포함 가능; 새 13F 없음, 13F는 쇼트·현금·대부분 파생 미포함.",
+      "note": "새 13F·주식 COT 없음. 13F는 쇼트·현금·대부분 파생을 포함하지 않고 공시 지연이 있어 현재 포지션으로 사용하지 않음.",
       "status": "checked",
-      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+      "url": "https://www.sec.gov/edgar/search/"
     },
     {
       "name": "한국 직접 전달 경로",
-      "note": "주말 신규 한국장 데이터 0건. 이전 아시아 저순노출을 조건부 문맥으로만 유지.",
+      "note": "연합뉴스 장 마감 수급·반도체 종목 흐름 확인. 외국인 현물은 헤지펀드 단독 자료가 아님.",
       "status": "checked",
-      "url": "https://en.yna.co.kr/view/AEN20261211005852320?section=k-biz%2Fstocks"
+      "url": "https://en.yna.co.kr/view/AEN20261214006551320?section=economy-finance%2Feconomy"
     },
     {
       "name": "언론·공식 원문",
-      "note": "NewsBTC 공개 본문과 CFTC 수치 설명 확인. BofA 재전송은 동일 사건으로 제외; 은행 고객노트는 미접근.",
+      "note": "Reuters·연합뉴스·FSB 공개 본문 확인. BofA 원 고객노트는 비공개여서 재전송을 동일 사건으로 처리.",
       "status": "partial",
-      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/"
+      "url": "https://www.reuters.com/business/finance/global-watchdog-calls-more-oversight-hedge-funds-2026-12-14/"
     },
     {
       "name": "공개 커뮤니티",
-      "note": "Reddit AI 자금조달 질문 본문 확인. community/unverified로 판단에서 제외.",
+      "note": "Reddit 일일 토론의 AI·기술주 언급 확인. community/unverified로 평가 근거에서 제외.",
       "status": "checked",
-      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yk1cxf/ai_needs_more_money_than_ever_so_why_are_we/"
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/"
     },
     {
       "name": "기사 후보 수집",
-      "note": "원격 discovery/latest.json 후보 5건 확인. Hartnett·Goldman 재전송, 암호자산 중복 기사를 event_key로 통합.",
+      "note": "원격 discovery/latest.json 후보 7건 확인. 수집 완료와 분석 발행을 별개로 기록.",
       "status": "checked",
       "url": "https://github.com/33hankei-afk/radar-telegram-reports/blob/main/global-position/discovery/latest.json"
     }
   ],
-  "coverage_note": "최근 24시간 핵심 3대상과 글로벌 주식 프라임브로커의 새 독립 발언·관측은 0건입니다. 신규 자료는 12월 8일 관측 CME 비트코인 레버리지 펀드 순쇼트 확대와 12월 11일 ETF 흐름을 다룬 보도 1건, 미검증 AI 커뮤니티 질문 1건입니다. 주말 한국장과 새 repo·Treasury basis·margin·엔캐리 자료가 없어 네 평가 모두 판단 자료 부족으로 표시했습니다. 후보 수집은 완료했으며 검증·분석 발행과 구분했습니다.",
-  "date_kst": "2026-12-14",
+  "coverage_note": "최근 24시간 독립 신규 자료는 FSB 국채시장 비은행 레버리지 감시 제안, 미국 AI·반도체 중심 하락, 기관 주도 코스피 반등·외국인 순매도, 미검증 Reddit 토론입니다. 핵심 3대상의 새 독립 발언은 0건이며 Hartnett Cloud 9 재게시는 동일 사건으로 통합했습니다. 글로벌 헤지펀드의 당일 전체 gross/net 장부와 실제 레포 마진콜은 공개 확인하지 못했습니다. 기사 후보 수집은 완료했고, 원문 검증·분석·발행과 구분했습니다.",
+  "date_kst": "2026-12-15",
   "entries": [
     {
       "access": "full_text",
       "actors": [
-        "CME 비트코인 선물 레버리지 펀드",
-        "미국 현물 비트코인 ETF 투자자",
-        "CFTC"
+        "Financial Stability Board",
+        "국채시장 레버리지 헤지펀드",
+        "프라임브로커·규제당국"
       ],
-      "claim_type": "reported_flow",
-      "direction": "mixed",
-      "event_date": "2026-12-08",
-      "event_key": "cme-bitcoin-leveraged-funds-shorts-20261208",
+      "claim_type": "opinion",
+      "direction": "hedge",
+      "event_date": "2026-12-14",
+      "event_key": "fsb-nbf-leverage-sovereign-bonds-consultation-20261214",
       "id": "E01",
       "mechanisms": [
-        "net_exposure",
-        "fund_flows",
         "treasury_basis",
-        "other"
+        "repo_margin",
+        "gross_deleveraging",
+        "rates_credit"
       ],
-      "published_at_kst": "2026-12-13T12:42:21+09:00",
-      "published_date": "2026-12-13",
-      "publisher": "NewsBTC · CFTC CME 자료 소개",
+      "published_at_kst": "2026-12-14T15:31:28+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Reuters · Financial Stability Board",
       "source_kind": "news",
-      "summary_ko": "12월 13일 보도는 12월 8일 관측 CME 표준 비트코인 선물에서 레버리지 펀드가 롱 5,665계약·쇼트 8,353계약을 보유해 순쇼트가 전주 868계약에서 2,688계약으로 늘었다고 전했습니다. 쇼트 2,274계약과 롱 454계약을 모두 추가했지만 쇼트 증가가 더 컸습니다. 미국 현물 비트코인 ETF는 12월 11일 1억9,720만달러 유출에도 주간 5억7,130만달러 순유입이었습니다. 선물 숏은 현물 ETF 롱과 짝지은 베이시스 거래일 수 있고, 관측 종료일이 ETF 흐름보다 3일 빠르므로 이를 방향성 현물 매도나 확정된 베이시스 청산으로 해석하지 않습니다.",
-      "title_ko": "CME 비트코인 레버리지 펀드 순쇼트 확대, ETF 주간 흐름은 순유입",
-      "title_original": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
-      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/"
+      "summary_ko": "FSB는 국채시장에서 거시·상대가치 전략을 쓰는 레버리지 헤지펀드가 유동성을 공급하지만 스트레스를 증폭할 수 있다며, 익스포저·레버리지·차입·차환 위험·유동성·잠재 손실 등 6개 핵심 지표를 중심으로 공통 감시 체계를 제안했습니다. 당국이 2~3년 안에 펀드 공시, 거래저장소, 청산소, 거래소, 프라임브로커 등에서 자료를 모으는 방안을 협의하는 정책 제안입니다. 현재 레포 금리 급등이나 실제 베이시스 포지션 청산이 관측됐다는 보도는 아닙니다.",
+      "title_ko": "FSB, 국채시장 헤지펀드 레버리지 감시 강화를 위한 공통 지표 제안",
+      "title_original": "Global watchdog calls for more oversight of hedge funds",
+      "url": "https://www.reuters.com/business/finance/global-watchdog-calls-more-oversight-hedge-funds-2026-12-14/"
     },
     {
       "access": "full_text",
       "actors": [
-        "Reddit r/wallstreetbets 게시자",
+        "미국 주식 투자자",
+        "AI·반도체 투자자",
+        "Nvidia"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-14",
+      "event_key": "us-equities-ai-selloff-close-20261214",
+      "id": "E02",
+      "mechanisms": [
+        "crowding",
+        "long_liquidation",
+        "net_exposure",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-14T20:11:30+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 14일 미국장에서 다우 -1.01%, S&P 500 -1.15%, 나스닥 -1.18%로 마감했고 필라델피아 반도체지수는 3.1%, 기술주는 2% 하락했습니다. Nvidia는 3.1% 내렸고 NYSE·나스닥 모두 하락 종목이 상승 종목보다 약 1.9배 많았습니다. 기사에 인용된 자산운용사 관계자는 이를 집중위험 축소와 차익실현을 포함한 재포지셔닝으로 해석했지만, 전체 헤지펀드의 gross/net 또는 신규 쇼트·롱 청산 규모는 공개되지 않았습니다.",
+      "title_ko": "미국 3대 지수 1%대 하락, AI·반도체 우려가 매도 압력 주도",
+      "title_original": "Wall Street indexes fall 1% as AI concerns persist",
+      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 주식 외국인",
+        "한국 기관투자자",
+        "한국 개인투자자",
+        "한국 반도체 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-14",
+      "event_key": "kospi-institution-rebound-foreign-selling-20261214",
+      "id": "E03",
+      "mechanisms": [
+        "fund_flows",
+        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-14T15:44:00+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "연합뉴스",
+      "source_kind": "news",
+      "summary_ko": "12월 14일 코스피는 전 거래일 5.36% 급락 뒤 1.32% 오른 5,131.24로 마감했습니다. 기관이 4,283억원 순매수한 반면 외국인과 개인은 각각 9,643억원, 3,922억원 순매도했습니다. SK하이닉스는 2.23% 올랐지만 삼성전자는 0.23% 내렸습니다. 반등은 낙폭과대 매수와 유가 하락 기대가 배경으로 보도됐으며, 해외 헤지펀드의 신규 롱이나 숏커버로 확인된 것은 아닙니다.",
+      "title_ko": "코스피 1.32% 반등했지만 외국인은 9,643억원 순매도",
+      "title_original": "(LEAD) Seoul stocks rebound on tech gains, falling oil prices",
+      "url": "https://en.yna.co.kr/view/AEN20261214006551320?section=economy-finance%2Feconomy"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 참여자",
         "AI 개인투자자"
       ],
       "claim_type": "unverified",
       "direction": "unknown",
       "event_date": null,
-      "event_key": "reddit-ai-financing-monday-question-20261213",
-      "id": "E02",
+      "event_key": "reddit-wsb-ai-tech-red-discussion-20261214",
+      "id": "E04",
       "mechanisms": [
         "crowding",
-        "rates_credit"
+        "other"
       ],
       "published_at_kst": null,
-      "published_date": "2026-12-13",
+      "published_date": "2026-12-14",
       "publisher": "Reddit · r/wallstreetbets",
       "source_kind": "community",
-      "summary_ko": "게시자는 AI 기업의 자금수요, 데이터센터 프로젝트 조달 지연, Nvidia 파트너 보증 노출 등을 열거하며 월요일 AI 주식 상승 기대의 근거를 질문했습니다. 글은 투자 판단을 제시한 분석이 아니며 수치의 원출처·작성자 포지션·게시시각을 확인하지 못했습니다. community/unverified로 유지하고 판단 근거에서 제외합니다.",
-      "title_ko": "커뮤니티 질문: AI 자금수요와 조달 지연 속 월요일 상승 기대의 근거",
-      "title_original": "AI Needs More Money Than Ever… So Why Are We Bullish Monday?",
-      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yk1cxf/ai_needs_more_money_than_ever_so_why_are_we/"
+      "summary_ko": "공개 토론 댓글에는 AI·기술주 전반 약세와 특정 AI 종목의 시가총액 확대를 대비시키는 반응이 있었습니다. 이는 표본화되지 않은 개인 의견이며 작성자의 실제 포지션, gross/net, 거래 규모를 확인할 수 없습니다. community/unverified로 유지하고 평가 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 일일 토론: AI·기술주 약세와 개별 AI 종목 쏠림 언급",
+      "title_original": "Daily Discussion Thread for December 14, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/"
     }
   ],
-  "generated_at_kst": "2026-12-14T08:42:10+09:00",
+  "generated_at_kst": "2026-12-15T08:11:58+09:00",
   "producer": "gpt_verified",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-14T08:42:10+09:00",
-  "window_start_kst": "2026-12-13T08:42:10+09:00",
-  "content_sha256": "98260ead0512c9b8e5474941085ecf2b4449aef2e60f8ce8b74a91e715c1e6e3"
+  "window_end_kst": "2026-12-15T08:11:58+09:00",
+  "window_start_kst": "2026-12-14T08:11:58+09:00",
+  "content_sha256": "6cdae2e29749fb9f6eb197ed854cf2fd512ce2f226c62e949d16f5b522d560ad"
 }
