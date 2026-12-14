@@ -1,0 +1,273 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-14",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:ccb3d05201ad73e56d4bd886",
+      "id": "Da4cb278c28185e7d",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-14T00:19:59+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Longbridge",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "If AI Bubbles Burst, Choose Cloud 9—BofA's Hartnett Picks US Stocks as \"Safe Havens\" - Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jb1F6dHRhUURJYWhIZHpxMnZrd1FvRXg5X0J4UGcwczR3ZHNkc1NkN3lFVnVROXhWLUYydEtzQXU5bmtVVi1oR3Y1NjNUTlp1N2c?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:937d0e1b268007dd35528f1f",
+      "id": "D25032692c558c04f",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-14T19:13:49+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Hedgeweek",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Regulators step up scrutiny of hedge fund leverage in sovereign bond markets - Hedgeweek",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTVhSHNiQk54NE9rd0daOG14RFN5bEF4UXZhTDAwVDhZaXdjbDQxS0lOYTQtYVhJalRrWVQ1dWJYMHlQa0IxanR6eEhnZWRlb0lybzJhS2tuRjJBMmNwX2RKQmpHbTJfckg1UjZseFFoSFh4VG1nbm1tblRQMzllaDJqRFEtbk5SRTZPSWM2V1UwZnVfaWY5WW1PU2g3WGYwUGVFTlFB?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:8dd4b50b611db94df39f7281",
+      "id": "Db561ffa8dd65f9bd",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-13T22:34:00+09:00",
+      "published_date": "2026-12-13",
+      "publisher": "Yahoo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Citi Reports Improved Global Equity Positioning as Short Covering Drives US and Asian Market Flows - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRUlVYXZRTElsOTR2VG5oS1ExRUxyUjVtZlV1eEtEYS1STm1kdGo3d0dzMlpJWEg5RS1DOGl3UHlMd3lfVURIanFFWHJGRFdOQkFPNm5SR0lvNXhrTUpnbDhpaUkwRXlqZUpDRFZyWGVoRHdDTmItTEJoaG5Pay1zYmZJQW83LTg3ZVVKeWN6WG5weTJENVB6UTZLdTJjUnQ0Q3Q4bDRQdkhNLVk?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:23f436f18044ecad464fbb61",
+      "id": "D1614dfb01c34dc23",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-14T15:00:00+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "FXEmpire",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Natural Gas News: Short Covering Fuels Rally as January Cold Remains in Focus - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRzFuNzhqQzNXU3ZDRFRoRlZhMmJUVGVJX2RDZkVfQU9NSk5DTFU5bk96ZEVPa3pQWVloa2NkeFpXTHhXVTA1TUFmWExGellEMUlVTC1ob1VWUEZXV1ZSNXNkRF9VaW84U0NPaDNXVy1KZlRtNUdSZGRBZ20zaXVObHRQVzFTU2pxenBBV2k1RU9jWU9BQ1dyaUJ2R1ZkdUhlN0s3TGRfSkROVjl1SmY5bklEUDlxT2ppNVUyQlEydjVPVXFILWc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:04772ccf42cbd3f6d176aa02",
+      "id": "D05be31c6fd73e1b2",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-13T22:34:00+09:00",
+      "published_date": "2026-12-13",
+      "publisher": "Yahoo Finance UK",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Citi Highlights Limited New Equity Buying Despite $23.9 Billion in S&P 500 and Nasdaq Short Covering - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcF9XbDZjRTNXQkR2Q0JmQzd1MVpUdFI4M0NTSHhiSzR0elAtV3dITVdSYmlKUFFLcHhYc0Z4ZDJSOGRNWk9jTFZNaDI1QVNwT3g3anJmUlN3XzAySURjRWRnMG1Zc0dKaFVYMllndDcwMWNVdzR2T1dveWRpLXAwMGxjeUQyQzhOQ0ZuRkczWQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:07db7070f2054096a0bc99fc",
+      "id": "D9c11469f75770007",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-14T15:00:00+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Bloomberg.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge Funds’ Basis Trades Risk More Scrutiny Under FSB Proposals - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX0NoLUxUWjdneXFPdnczdmR6aW9XWnZwQlZpYzZGaXJKQ2tIMWw4NDZJb3BpcTR4d1l1VHBrM0RtZlFtY25oN3JKQnJWSmRQemhEdTVEMm0yc1Fpb3hfWkVOdC0tWEZlYW9sTGhOR0Rnbk1SdWFqWERMMllwbkpfT2JwVUhIRjl3Sldmb0lweDhsMkVMYmNqOHJEZjNoTWg2Y0hmYzBOcTMtVmI5NDNLTHEtSl8?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:1cbfd88c8cc2df55b8d9c8b8",
+      "id": "D7863c687e027c7f0",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-14T15:36:00+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Yahoo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Global watchdog calls for more oversight of hedge funds - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1pMSkRrZkN5WjFIaVQxa3MxZm5icUhkUVo4YnUwb0ZHMkMxN2R4bEtJNEZJZDNyeU9vVW5nWHNYMzMyeHQ5Z1A1Y3hTWU9UZzN1eTFRbnM1NGVSMjRNRmdlQWVCY29MdzZmang4THJtTjVqVjdBZVRIaDJCYWY4RW8wOTNLY3lZakIta24ySkNLdFJmRFpQbUFKeVlveWZfTUxF?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-14T19:38:48.046370+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-14T19:38:48.046370+09:00",
+  "window_start_kst": "2026-12-13T19:38:48.046370+09:00",
+  "content_sha256": "6b909a1ad0b326b2f6c1ade29bfb2fd53ffa06887a0a3e271c5cf9c7c1c81599"
+}
