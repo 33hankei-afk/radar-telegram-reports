@@ -25,10 +25,6 @@
   "collection_source_status": "failed",
   "collection_workflow_run_id": 49282901442,
   "unprocessed_channels": [
-    "tazastock",
-    "growthresearch",
-    "ym_research",
-    "bulls_pirates",
     "shmstory",
     "realtime_stock_news",
     "kwusa",
@@ -69,7 +65,11 @@
     "yieldnspread",
     "shinhanresearch",
     "athletes_village",
-    "bio_shinhan"
+    "bio_shinhan",
+    "goupstock",
+    "rafikiresearch",
+    "maddingStock",
+    "globaletfi"
   ],
   "publication_results": {}
 }
