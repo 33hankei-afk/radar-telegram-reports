@@ -3,71 +3,178 @@
     "ai_positioning": {
       "confidence": "중간",
       "counter_ids": [
-        "C04",
-        "C15"
+        "C08"
       ],
       "evidence_ids": [
-        "E02",
-        "E03"
+        "E01",
+        "E03",
+        "E04"
       ],
-      "label": "미국 AI·반도체 재압박, 한국 반등은 선별적",
+      "label": "반도체 과밀 롱과 AI 신용우려 병존",
       "limitations": [
-        "가격 움직임은 헤지펀드의 실재 포지션 방향을 직접 보여주지 않습니다.",
-        "미국과 한국의 거래시간·뉴스 충격이 달라 단순 인과 연결은 어렵습니다."
+        "FMS는 12월 4~10일 설문이며 당일 포지션이 아닙니다.",
+        "가격 하락만으로 롱 청산과 신규 쇼트를 분해할 수 없습니다."
       ],
-      "summary": "미국 반도체지수 -3.1%, 기술주 -2%, Nvidia -3.1%로 AI 집중위험 축소 압력이 재확인됐습니다. 한국에서는 SK하이닉스가 2.23% 반등했지만 삼성전자는 0.23% 내려 반도체 전반의 동조적 위험 추가로 보기는 어렵습니다."
+      "summary": "BofA FMS에서는 반도체 롱이 달러 롱 다음의 과밀 거래였지만 AI 버블과 하이퍼스케일러 신용사건이 최대 꼬리위험으로 꼽혔습니다. Oracle 호재가 기술주 전반으로 확산되지 못했고 한국도 AI·금리 우려로 하락해, 과밀 롱의 선택적 청산 압력이 지속되는 모습입니다."
     },
     "korea_path": {
       "confidence": "중간",
       "counter_ids": [
-        "C15"
+        "C19"
       ],
       "evidence_ids": [
         "E02",
-        "E03"
+        "E04"
       ],
-      "label": "외국인 매도 속 기관 주도 반등, 미국 AI 하락 재전달 위험",
+      "label": "외국인 대규모 매도·CTA 하방 경로, 반등 시 아시아 숏커버",
       "limitations": [
-        "한국 선물·옵션에서 해외 헤지펀드만 분리한 당일 자료는 없습니다.",
-        "미국 약세가 한국장에 전달되는 크기와 방향은 환율·유가·현지 기관 수급에 따라 달라집니다."
+        "외국인 현물 합계는 해외 헤지펀드 포지션과 동일하지 않습니다.",
+        "CTA 모델의 지역별 경로는 실제 선물·옵션 체결을 보장하지 않습니다."
       ],
-      "summary": "코스피는 기관 순매수로 반등했지만 외국인 순매도가 컸고 삼성전자·SK하이닉스 흐름도 엇갈렸습니다. 이후 미국 AI·반도체 약세가 재개돼 다음 한국장에서 반도체와 외국인 수급에 하방 경로가 열려 있으나, Citi의 이전 KOSPI 손실 쇼트북은 반등 시 숏커버 반대 경로를 남깁니다."
+      "summary": "코스피 2.36% 하락과 외국인 2.8조원 순매도로 미국 AI·금리 충격의 한국 전달이 확인됐습니다. BofA 모델은 아시아 시스템 숏이 극단적이라고 보면서도 상승 경로에서는 아시아 숏커버를 예상해 방향 비대칭을 제시합니다. 따라서 하방 추종과 반등 가속 가능성을 함께 둡니다."
     },
     "liquidity": {
       "confidence": "중간",
       "counter_ids": [
-        "C13",
-        "C14"
+        "C17",
+        "C18"
       ],
       "evidence_ids": [
-        "E01"
+        "E01",
+        "E03"
       ],
-      "label": "국채 레버리지 감시 강화·현재 자금경색은 미확인",
+      "label": "낮은 현금완충·AI 신용경계, 레포 경색은 미확인",
       "limitations": [
-        "FSB 제안은 협의 단계이며 국가별 데이터 구축에 2~3년이 거론됐습니다.",
-        "현재 펀드별 레포 차입·마진·차환 자료는 공개 확인하지 못했습니다."
+        "설문 인식은 실제 자금시장 스트레스 지표가 아닙니다.",
+        "펀드별 차입·담보·마진과 엔 캐리 장부는 공개 확인하지 못했습니다."
       ],
-      "summary": "FSB는 국채시장의 비은행 레버리지에 대해 차입·차환·유동성·잠재 손실 등 공통 지표를 제안했습니다. 이는 베이시스·레포 구조의 취약성을 정책적으로 재확인한 것이지만, 최근 24시간 실제 마진콜·haircut 상승·강제 디레버리징을 관측한 자료는 아닙니다."
+      "summary": "FMS의 현금 3.5%는 위험자산 조정 시 완충력이 낮을 수 있음을 시사하고, 응답자들은 AI 하이퍼스케일러 신용사건을 주요 꼬리위험으로 봤습니다. 미국에서는 추가 금리인상 기대와 금융주 약세가 이어졌지만 최근 24시간 repo haircut 상승, 마진콜, 국채 베이시스 강제청산은 확인되지 않았습니다."
     },
     "pressure": {
       "confidence": "중간",
       "counter_ids": [
-        "C15"
+        "E01"
       ],
       "evidence_ids": [
         "E02",
-        "E03"
+        "E03",
+        "E04"
       ],
-      "label": "미국 매도 압력·한국 기관 반등 매수 혼재",
+      "label": "매도 압력 우세·상승 시 숏커버 비대칭",
       "limitations": [
-        "미국 기사에는 당일 헤지펀드 gross/net·롱 청산·신규 쇼트 규모가 없습니다.",
-        "한국 외국인 현물 순매도는 해외 헤지펀드만을 분리하지 않습니다."
+        "BofA 시스템 수치는 자산가정과 단일규칙 모델이며 실제 전체 펀드 체결액이 아닙니다.",
+        "미국·한국 현물 수급에서 헤지펀드만 분리하지 못합니다."
       ],
-      "summary": "미국 3대 지수와 반도체가 광범위하게 하락해 12월 14일 현물 매도 압력은 확인됐습니다. 한국은 기관 순매수로 반등했지만 외국인은 9,643억원 순매도했습니다. 12월 8일 Citi 모델의 숏커버 중심 개선은 이전 표본이므로 월요일 반등을 신규 롱 또는 숏커버로 확정하지 않습니다."
+      "summary": "미국은 전 업종 하락과 약한 시장폭, 한국은 외국인 2.8조원 순매도로 현물 위험축소가 우세했습니다. BofA 단일규칙 모델도 하락·보합 경로의 CTA 매도를 상승 경로 매수보다 크게 추정했지만, 이는 조건부 모델입니다. 롱숏 순노출의 2009년 이후 최저는 추가 매도 여력 축소와 반등 시 숏커버의 반대 경로를 남깁니다."
     }
   },
   "complete": true,
   "context_entries": [
+    {
+      "access": "full_text",
+      "actors": [
+        "Financial Stability Board",
+        "국채시장 레버리지 헤지펀드",
+        "프라임브로커·규제당국"
+      ],
+      "claim_type": "opinion",
+      "direction": "hedge",
+      "event_date": "2026-12-14",
+      "event_key": "fsb-nbf-leverage-sovereign-bonds-consultation-20261214",
+      "id": "C01",
+      "mechanisms": [
+        "treasury_basis",
+        "repo_margin",
+        "gross_deleveraging",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-14T15:31:28+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Reuters · Financial Stability Board",
+      "source_kind": "news",
+      "summary_ko": "FSB는 국채시장에서 거시·상대가치 전략을 쓰는 레버리지 헤지펀드가 유동성을 공급하지만 스트레스를 증폭할 수 있다며, 익스포저·레버리지·차입·차환 위험·유동성·잠재 손실 등 6개 핵심 지표를 중심으로 공통 감시 체계를 제안했습니다. 당국이 2~3년 안에 펀드 공시, 거래저장소, 청산소, 거래소, 프라임브로커 등에서 자료를 모으는 방안을 협의하는 정책 제안입니다. 현재 레포 금리 급등이나 실제 베이시스 포지션 청산이 관측됐다는 보도는 아닙니다.",
+      "title_ko": "FSB, 국채시장 헤지펀드 레버리지 감시 강화를 위한 공통 지표 제안",
+      "title_original": "Global watchdog calls for more oversight of hedge funds",
+      "url": "https://www.reuters.com/business/finance/global-watchdog-calls-more-oversight-hedge-funds-2026-12-14/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "AI·반도체 투자자",
+        "Nvidia"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-14",
+      "event_key": "us-equities-ai-selloff-close-20261214",
+      "id": "C02",
+      "mechanisms": [
+        "crowding",
+        "long_liquidation",
+        "net_exposure",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-14T20:11:30+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 14일 미국장에서 다우 -1.01%, S&P 500 -1.15%, 나스닥 -1.18%로 마감했고 필라델피아 반도체지수는 3.1%, 기술주는 2% 하락했습니다. Nvidia는 3.1% 내렸고 NYSE·나스닥 모두 하락 종목이 상승 종목보다 약 1.9배 많았습니다. 기사에 인용된 자산운용사 관계자는 이를 집중위험 축소와 차익실현을 포함한 재포지셔닝으로 해석했지만, 전체 헤지펀드의 gross/net 또는 신규 쇼트·롱 청산 규모는 공개되지 않았습니다.",
+      "title_ko": "미국 3대 지수 1%대 하락, AI·반도체 우려가 매도 압력 주도",
+      "title_original": "Wall Street indexes fall 1% as AI concerns persist",
+      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 주식 외국인",
+        "한국 기관투자자",
+        "한국 개인투자자",
+        "한국 반도체 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-14",
+      "event_key": "kospi-institution-rebound-foreign-selling-20261214",
+      "id": "C03",
+      "mechanisms": [
+        "fund_flows",
+        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-14T15:44:00+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "연합뉴스",
+      "source_kind": "news",
+      "summary_ko": "12월 14일 코스피는 전 거래일 5.36% 급락 뒤 1.32% 오른 5,131.24로 마감했습니다. 기관이 4,283억원 순매수한 반면 외국인과 개인은 각각 9,643억원, 3,922억원 순매도했습니다. SK하이닉스는 2.23% 올랐지만 삼성전자는 0.23% 내렸습니다. 반등은 낙폭과대 매수와 유가 하락 기대가 배경으로 보도됐으며, 해외 헤지펀드의 신규 롱이나 숏커버로 확인된 것은 아닙니다.",
+      "title_ko": "코스피 1.32% 반등했지만 외국인은 9,643억원 순매도",
+      "title_original": "(LEAD) Seoul stocks rebound on tech gains, falling oil prices",
+      "url": "https://en.yna.co.kr/view/AEN20261214006551320?section=economy-finance%2Feconomy"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 참여자",
+        "AI 개인투자자"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-wsb-ai-tech-red-discussion-20261214",
+      "id": "C04",
+      "mechanisms": [
+        "crowding",
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-14",
+      "publisher": "Reddit · r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 토론 댓글에는 AI·기술주 전반 약세와 특정 AI 종목의 시가총액 확대를 대비시키는 반응이 있었습니다. 이는 표본화되지 않은 개인 의견이며 작성자의 실제 포지션, gross/net, 거래 규모를 확인할 수 없습니다. community/unverified로 유지하고 평가 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 일일 토론: AI·기술주 약세와 개별 AI 종목 쏠림 언급",
+      "title_original": "Daily Discussion Thread for December 14, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/"
+    },
     {
       "access": "full_text",
       "actors": [
@@ -79,7 +186,7 @@
       "direction": "mixed",
       "event_date": "2026-12-08",
       "event_key": "cme-bitcoin-leveraged-funds-shorts-20261208",
-      "id": "C01",
+      "id": "C05",
       "mechanisms": [
         "net_exposure",
         "fund_flows",
@@ -105,7 +212,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-ai-financing-monday-question-20261213",
-      "id": "C02",
+      "id": "C06",
       "mechanisms": [
         "crowding",
         "rates_credit"
@@ -132,7 +239,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-11-30",
       "event_key": "hedge-fund-industry-scorecard-gs-prime-20261212",
-      "id": "C03",
+      "id": "C07",
       "mechanisms": [
         "gross_deleveraging",
         "net_exposure",
@@ -159,7 +266,7 @@
       "direction": "short_cover",
       "event_date": "2026-12-03",
       "event_key": "goldman-prime-short-covering-week-ended-20261203",
-      "id": "C04",
+      "id": "C08",
       "mechanisms": [
         "short_covering",
         "net_exposure",
@@ -187,7 +294,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
-      "id": "C05",
+      "id": "C09",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -215,7 +322,7 @@
       "direction": "unknown",
       "event_date": "2026-11-10",
       "event_key": "bloomberg-volatility-forum-tuteja-20261110",
-      "id": "C06",
+      "id": "C10",
       "mechanisms": [
         "crowding",
         "dealer_gamma",
@@ -242,7 +349,7 @@
       "direction": "hedge",
       "event_date": "2026-12-09",
       "event_key": "pimco-wilding-hawkish-fed-peaking-economy-20261209",
-      "id": "C07",
+      "id": "C11",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -268,7 +375,7 @@
       "direction": "mixed",
       "event_date": "2026-12-11",
       "event_key": "reuters-us-stocks-rebound-20261211",
-      "id": "C08",
+      "id": "C12",
       "mechanisms": [
         "short_covering",
         "crowding",
@@ -296,7 +403,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "yonhap-kospi-ai-funding-crash-20261211",
-      "id": "C09",
+      "id": "C13",
       "mechanisms": [
         "long_liquidation",
         "fund_flows",
@@ -323,7 +430,7 @@
       "direction": "hedge",
       "event_date": "2026-11-24",
       "event_key": "pimco-ivascyn-ai-disruption-bonds-20261124",
-      "id": "C10",
+      "id": "C14",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -350,7 +457,7 @@
       "direction": "short_cover",
       "event_date": "2026-12-01",
       "event_key": "citadel-technicals-healing-20261202",
-      "id": "C11",
+      "id": "C15",
       "mechanisms": [
         "short_covering",
         "cta",
@@ -378,7 +485,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-07",
       "event_key": "sophos-systematic-buying-squeeze-20261207",
-      "id": "C12",
+      "id": "C16",
       "mechanisms": [
         "net_exposure",
         "cta",
@@ -407,7 +514,7 @@
       "direction": "mixed",
       "event_date": "2026-12-04",
       "event_key": "cepr-euro-sovereign-repo-hf-20261204",
-      "id": "C13",
+      "id": "C17",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -435,7 +542,7 @@
       "direction": "mixed",
       "event_date": "2026-11-12",
       "event_key": "boe-fsr-gilt-repo-leverage-20261127",
-      "id": "C14",
+      "id": "C18",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -463,7 +570,7 @@
       "direction": "short_cover",
       "event_date": null,
       "event_key": "citi-global-equity-positioning-short-covering-week-20261208",
-      "id": "C15",
+      "id": "C19",
       "mechanisms": [
         "short_covering",
         "net_exposure",
@@ -483,39 +590,40 @@
     {
       "change": "미확인",
       "evidence_ids": [
-        "C06"
+        "C10"
       ],
       "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
       "id": "tuteja",
       "institution": "Goldman Sachs",
       "name": "Shawn Tuteja",
       "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
-      "summary_ko": "12월 15일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인은 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼이며 과거 관점, 변화 미확인입니다."
+      "summary_ko": "12월 16일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인은 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼이며 과거 관점, 변화 미확인입니다."
     },
     {
-      "change": "미확인",
+      "change": "신규 확인",
       "evidence_ids": [
-        "C05"
+        "E01",
+        "C09"
       ],
       "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
       "id": "hartnett",
       "institution": "BofA Global Research",
       "name": "Michael Hartnett",
       "role": "최고 투자전략가 · Flow Show",
-      "summary_ko": "12월 15일 실제 재검색: Michael Hartnett/BofA Flow Show의 새 독립 발언 0건. 12월 14일 게재된 Cloud 9 기사들은 12월 10일 Flow Show 및 12월 11일 보도의 동일 사건 재전송으로 묶어 신규로 집계하지 않았습니다."
+      "summary_ko": "12월 15일 BofA 12월 FMS에서 Hartnett는 현금 3.5%와 주식 비중 확대가 조정 종료형 비관과 거리가 있다며 위험축소를 유지했습니다. 롱숏 펀드 순노출의 2009년 이후 최저는 반대 근거로 함께 제시했습니다. 12월 11일 Flow Show의 위험축소 기조와 방향은 같아 관점 전환으로 보지 않습니다."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C07",
-        "C10"
+        "C11",
+        "C14"
       ],
       "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
       "id": "pimco",
       "institution": "PIMCO",
       "name": "PIMCO",
       "role": "기관 · Ivascyn / Balls / Wilding 등",
-      "summary_ko": "12월 15일 실제 재검색: PIMCO Ivascyn/Balls/Wilding의 최근 24시간 새 독립 발언 0건. 마지막 확인은 12월 9일 Wilding의 긴축 이후 성장·인플레이션 정점 접근 관점이며 과거 자료입니다."
+      "summary_ko": "12월 16일 실제 재검색: PIMCO Ivascyn/Balls/Wilding의 최근 24시간 새 독립 발언 0건. 마지막 확인은 12월 9일 Wilding의 긴축 이후 성장·인플레이션 정점 접근 관점이며 과거 자료입니다."
     }
   ],
   "coverage": [
@@ -527,127 +635,160 @@
     },
     {
       "name": "Michael Hartnett · BofA Flow Show/FMS",
-      "note": "BofA·Bloomberg·전문언론 재검색. 12월 14일 Cloud 9 재게시는 12월 10~11일 동일 사건으로 통합; 새 독립 발언 0건.",
+      "note": "Reuters·Bloomberg·전문언론에서 12월 FMS 신규 발언 확인. 위험축소 유지, 롱숏 저순노출은 반대 근거로 보존.",
       "status": "checked",
-      "url": "https://www.afr.com/markets/equity-markets/hartnett-warns-investors-are-hiding-in-the-wrong-stocks-20261214-p5p7d9"
+      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/"
     },
     {
       "name": "PIMCO · Ivascyn/Balls/Wilding",
-      "note": "PIMCO 공식 사이트와 언론 재검색. 최근 24시간 새 독립 발언 0건.",
+      "note": "PIMCO 공식 사이트·언론 재검색. 최근 24시간 새 독립 발언 0건.",
       "status": "checked",
-      "url": "https://www.pimco.com/us/en/insights/a-hawkish-fed-meets-a-peaking-economy"
+      "url": "https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy"
     },
     {
       "name": "글로벌 헤지펀드·프라임브로커 gross/net·롱/숏",
-      "note": "언론·프라임브로커 공개자료 재검색. 당일 전체 장부 0건; 이전 Citi 모델과 월요일 현물 수급을 구분.",
+      "note": "FMS 롱숏 순노출과 BofA 시스템 모델 확인. 전체 prime book 실재 gross/net 장부는 미공개.",
       "status": "partial",
-      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/"
     },
     {
       "name": "CTA·변동성 목표·딜러 감마",
-      "note": "Citadel·옵션·공개 웹 재검색. 현재 창의 새 독립 모델 관측 0건; 12월 초 자료만 문맥으로 유지.",
+      "note": "BofA 12월 11일 원노트의 12월 15일 재전문 확인. 원 고객노트·모델별 체결은 미접근.",
       "status": "partial",
-      "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/"
+      "url": "https://unhidea.com/en/articles/bank-of-america-slow-moving-ctas-join-stock-market-short-e7ee2950"
     },
     {
       "name": "펀드·ETF 자금흐름",
-      "note": "미국·한국 현물 수급과 이전 Citi 표본 확인. 현재 창의 새 글로벌 펀드·ETF 집계는 0건.",
+      "note": "BofA FMS 배분과 미국·한국 현물 수급 확인. 새 글로벌 ETF 주간 집계는 0건.",
       "status": "partial",
-      "url": "https://en.yna.co.kr/view/AEN20261214006551320?section=economy-finance%2Feconomy"
+      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/"
     },
     {
       "name": "국채 베이시스·레포·마진·엔 캐리",
-      "note": "FSB 공식 협의안과 Reuters 본문 확인. 구조적 감시 제안이며 실제 최근 마진콜·청산 관측은 없음.",
+      "note": "공식·언론·시장 자료 재검색. 최근 24시간 실제 레포 경색·마진콜·베이시스 강제청산 0건. CTA 엔·국채 트리거는 조건부 모델로만 기록.",
       "status": "checked",
-      "url": "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets/"
+      "url": "https://unhidea.com/en/articles/bank-of-america-slow-moving-ctas-join-stock-market-short-e7ee2950"
     },
     {
       "name": "13F·CFTC 공시",
-      "note": "새 13F·주식 COT 없음. 13F는 쇼트·현금·대부분 파생을 포함하지 않고 공시 지연이 있어 현재 포지션으로 사용하지 않음.",
+      "note": "새 13F·주식 COT 없음. 13F는 쇼트·현금·대부분 파생 미포함, 공시 지연을 명시.",
       "status": "checked",
       "url": "https://www.sec.gov/edgar/search/"
     },
     {
       "name": "한국 직접 전달 경로",
-      "note": "연합뉴스 장 마감 수급·반도체 종목 흐름 확인. 외국인 현물은 헤지펀드 단독 자료가 아님.",
+      "note": "연합뉴스 마감 수급과 BofA 아시아 시스템 경로 확인. 헤지펀드 단독 자료는 아님.",
       "status": "checked",
-      "url": "https://en.yna.co.kr/view/AEN20261214006551320?section=economy-finance%2Feconomy"
+      "url": "https://en.yna.co.kr/view/AEN20261215006400320"
     },
     {
       "name": "언론·공식 원문",
-      "note": "Reuters·연합뉴스·FSB 공개 본문 확인. BofA 원 고객노트는 비공개여서 재전송을 동일 사건으로 처리.",
+      "note": "Reuters·연합뉴스 공개 본문 확인. BofA 고객노트는 직접 접근하지 못해 재전문 한계를 표시.",
       "status": "partial",
-      "url": "https://www.reuters.com/business/finance/global-watchdog-calls-more-oversight-hedge-funds-2026-12-14/"
+      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/"
     },
     {
       "name": "공개 커뮤니티",
-      "note": "Reddit 일일 토론의 AI·기술주 언급 확인. community/unverified로 평가 근거에서 제외.",
+      "note": "Reddit AI·Nvidia 상반 의견 확인. community/unverified로 평가 근거에서 제외.",
       "status": "checked",
-      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/"
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yldnac/daily_discussion_thread_for_december_15_2026/"
     },
     {
       "name": "기사 후보 수집",
-      "note": "원격 discovery/latest.json 후보 7건 확인. 수집 완료와 분석 발행을 별개로 기록.",
+      "note": "원격 discovery/latest.json 후보 6건 확인. 수집 완료와 분석 발행을 분리.",
       "status": "checked",
       "url": "https://github.com/33hankei-afk/radar-telegram-reports/blob/main/global-position/discovery/latest.json"
     }
   ],
-  "coverage_note": "최근 24시간 독립 신규 자료는 FSB 국채시장 비은행 레버리지 감시 제안, 미국 AI·반도체 중심 하락, 기관 주도 코스피 반등·외국인 순매도, 미검증 Reddit 토론입니다. 핵심 3대상의 새 독립 발언은 0건이며 Hartnett Cloud 9 재게시는 동일 사건으로 통합했습니다. 글로벌 헤지펀드의 당일 전체 gross/net 장부와 실제 레포 마진콜은 공개 확인하지 못했습니다. 기사 후보 수집은 완료했고, 원문 검증·분석·발행과 구분했습니다.",
-  "date_kst": "2026-12-15",
+  "coverage_note": "최근 24시간 신규 핵심 자료는 BofA 12월 FMS의 Hartnett 위험축소 유지, BofA 시스템 모델 재전문, 미국 전 업종 하락, 코스피 외국인 2.8조원 순매도, 미검증 Reddit 토론입니다. Tuteja와 PIMCO의 새 독립 발언은 0건입니다. CTA 수치는 조건부 모델, FMS는 12월 4~10일 설문이며 전체 펀드 실재 장부가 아닙니다. 기사 후보 수집은 완료했고 원문 검증·분석·발행과 구분했습니다.",
+  "date_kst": "2026-12-16",
   "entries": [
     {
       "access": "full_text",
       "actors": [
-        "Financial Stability Board",
-        "국채시장 레버리지 헤지펀드",
-        "프라임브로커·규제당국"
+        "hartnett",
+        "Michael Hartnett",
+        "BofA Global Research",
+        "글로벌 펀드매니저",
+        "롱숏 헤지펀드"
       ],
       "claim_type": "opinion",
-      "direction": "hedge",
-      "event_date": "2026-12-14",
-      "event_key": "fsb-nbf-leverage-sovereign-bonds-consultation-20261214",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-15",
+      "event_key": "bofa-december-fms-hartnett-riskoff-20261215",
       "id": "E01",
       "mechanisms": [
-        "treasury_basis",
-        "repo_margin",
-        "gross_deleveraging",
+        "net_exposure",
+        "fund_flows",
+        "crowding",
         "rates_credit"
       ],
-      "published_at_kst": "2026-12-14T15:31:28+09:00",
-      "published_date": "2026-12-14",
-      "publisher": "Reuters · Financial Stability Board",
+      "published_at_kst": "2026-12-15T18:23:22+09:00",
+      "published_date": "2026-12-15",
+      "publisher": "Reuters · BofA Global Fund Manager Survey",
       "source_kind": "news",
-      "summary_ko": "FSB는 국채시장에서 거시·상대가치 전략을 쓰는 레버리지 헤지펀드가 유동성을 공급하지만 스트레스를 증폭할 수 있다며, 익스포저·레버리지·차입·차환 위험·유동성·잠재 손실 등 6개 핵심 지표를 중심으로 공통 감시 체계를 제안했습니다. 당국이 2~3년 안에 펀드 공시, 거래저장소, 청산소, 거래소, 프라임브로커 등에서 자료를 모으는 방안을 협의하는 정책 제안입니다. 현재 레포 금리 급등이나 실제 베이시스 포지션 청산이 관측됐다는 보도는 아닙니다.",
-      "title_ko": "FSB, 국채시장 헤지펀드 레버리지 감시 강화를 위한 공통 지표 제안",
-      "title_original": "Global watchdog calls for more oversight of hedge funds",
-      "url": "https://www.reuters.com/business/finance/global-watchdog-calls-more-oversight-hedge-funds-2026-12-14/"
+      "summary_ko": "12월 4~10일 161명·운용자산 4,640억달러를 조사한 BofA FMS에서 현금 비중은 3.6%에서 3.5%로 낮아지고 글로벌 주식 배분은 장기 평균보다 1표준편차 높아졌습니다. 반면 롱숏 펀드의 주식 순노출은 2009년 2월 이후 최저로 하락했습니다. Michael Hartnett는 전체 심리가 통상 조정 종료를 알리는 약세 수준과 거리가 있다며 위험축소를 유지했습니다. 반도체 롱은 달러 롱 다음의 과밀 거래였고 AI 버블 35%, AI 하이퍼스케일러 신용사건 34%가 최대 꼬리위험이었습니다. 설문 응답과 롱숏 순노출 표본은 전체 펀드 실재 장부가 아닙니다.",
+      "title_ko": "BofA 12월 FMS: 현금 3.5%·주식 비중 확대에도 Hartnett는 위험축소 유지",
+      "title_original": "Global investors stay bullish in December despite AI fears, BofA survey shows",
+      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "BofA 시스템 전략 모델",
+        "CTA",
+        "위험균형 전략",
+        "변동성 목표 전략",
+        "딜러"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-11",
+      "event_key": "bofa-systematic-cta-paths-note-20261211",
+      "id": "E02",
+      "mechanisms": [
+        "cta",
+        "vol_control",
+        "dealer_gamma",
+        "short_covering",
+        "gross_deleveraging"
+      ],
+      "published_at_kst": "2026-12-15T14:21:00+09:00",
+      "published_date": "2026-12-15",
+      "publisher": "Unhidea · BofA 시스템 전략 노트 재전문",
+      "source_kind": "news",
+      "summary_ko": "12월 15일 공개된 BofA 12월 11일자 시스템 전략 노트 재전문은 CTA·위험균형·변동성목표 전략의 합산 글로벌 주식 포지션이 5년 중앙값 아래로 내려갔다고 전했습니다. BofA 단일규칙 모델은 향후 1주 글로벌 주식 흐름을 하락 시 160억달러 매도, 보합 시 50억달러 매도, 상승 시 70억달러 매수로 조건부 추정했고 CTA가 매도 비대칭의 주축이라고 봤습니다. 아시아 시스템 숏은 2022년 극단을 넘어섰으나 시장 상승 시 아시아 숏커버 가능성도 제시했습니다. 12월 10일 S&P 딜러 감마 -22억달러와 최근 5일 평균 장중 감마 -32억달러도 소개했습니다. AI 보조 재전문이며 원 고객노트·모델별 실제 체결은 확인하지 못했습니다.",
+      "title_ko": "BofA 모델 재전문: 느린 CTA도 주식 숏 전환, 하락 경로 매도 비대칭",
+      "title_original": "Bank of America: Slow-moving CTAs join stock market short camp; buy triggers for yen and gold are near",
+      "url": "https://unhidea.com/en/articles/bank-of-america-slow-moving-ctas-join-stock-market-short-e7ee2950"
     },
     {
       "access": "full_text",
       "actors": [
         "미국 주식 투자자",
         "AI·반도체 투자자",
+        "Oracle",
         "Nvidia"
       ],
       "claim_type": "observed_metric",
       "direction": "risk_reduce",
-      "event_date": "2026-12-14",
-      "event_key": "us-equities-ai-selloff-close-20261214",
-      "id": "E02",
+      "event_date": "2026-12-15",
+      "event_key": "us-equities-broad-selloff-close-20261215",
+      "id": "E03",
       "mechanisms": [
         "crowding",
         "long_liquidation",
         "net_exposure",
         "rates_credit"
       ],
-      "published_at_kst": "2026-12-14T20:11:30+09:00",
-      "published_date": "2026-12-14",
+      "published_at_kst": "2026-12-15T20:20:46+09:00",
+      "published_date": "2026-12-15",
       "publisher": "Reuters",
       "source_kind": "news",
-      "summary_ko": "12월 14일 미국장에서 다우 -1.01%, S&P 500 -1.15%, 나스닥 -1.18%로 마감했고 필라델피아 반도체지수는 3.1%, 기술주는 2% 하락했습니다. Nvidia는 3.1% 내렸고 NYSE·나스닥 모두 하락 종목이 상승 종목보다 약 1.9배 많았습니다. 기사에 인용된 자산운용사 관계자는 이를 집중위험 축소와 차익실현을 포함한 재포지셔닝으로 해석했지만, 전체 헤지펀드의 gross/net 또는 신규 쇼트·롱 청산 규모는 공개되지 않았습니다.",
-      "title_ko": "미국 3대 지수 1%대 하락, AI·반도체 우려가 매도 압력 주도",
-      "title_original": "Wall Street indexes fall 1% as AI concerns persist",
-      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+      "summary_ko": "12월 15일 미국장에서 다우 -1.62%, S&P 500 -1.30%, 나스닥 -0.87%로 마감했고 S&P 500의 11개 업종이 모두 내렸습니다. Oracle은 9.9% 급등했지만 기술·커뮤니케이션 업종은 약 1% 하락했고 반도체지수는 장중 2.7% 상승을 반납해 0.5% 하락했습니다. NYSE 하락 종목은 상승 종목의 3.2배였고 금융주는 1.6% 하락해 5거래일 연속 약세였습니다. 이는 광범위한 현물 매도 관측이지 헤지펀드의 신규 쇼트·롱 청산 규모 분해는 아닙니다.",
+      "title_ko": "Oracle 급등에도 미국 전 업종 하락, S&P 500 1.30% 하락",
+      "title_original": "Oracle jumps but US stocks close down as energy shares weigh",
+      "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
     },
     {
       "access": "full_text",
@@ -658,23 +799,24 @@
         "한국 반도체 투자자"
       ],
       "claim_type": "observed_metric",
-      "direction": "mixed",
-      "event_date": "2026-12-14",
-      "event_key": "kospi-institution-rebound-foreign-selling-20261214",
-      "id": "E03",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-15",
+      "event_key": "kospi-foreign-selling-ai-rates-20261215",
+      "id": "E04",
       "mechanisms": [
         "fund_flows",
-        "net_exposure",
-        "crowding"
+        "long_liquidation",
+        "crowding",
+        "rates_credit"
       ],
-      "published_at_kst": "2026-12-14T15:44:00+09:00",
-      "published_date": "2026-12-14",
+      "published_at_kst": "2026-12-15T15:37:00+09:00",
+      "published_date": "2026-12-15",
       "publisher": "연합뉴스",
       "source_kind": "news",
-      "summary_ko": "12월 14일 코스피는 전 거래일 5.36% 급락 뒤 1.32% 오른 5,131.24로 마감했습니다. 기관이 4,283억원 순매수한 반면 외국인과 개인은 각각 9,643억원, 3,922억원 순매도했습니다. SK하이닉스는 2.23% 올랐지만 삼성전자는 0.23% 내렸습니다. 반등은 낙폭과대 매수와 유가 하락 기대가 배경으로 보도됐으며, 해외 헤지펀드의 신규 롱이나 숏커버로 확인된 것은 아닙니다.",
-      "title_ko": "코스피 1.32% 반등했지만 외국인은 9,643억원 순매도",
-      "title_original": "(LEAD) Seoul stocks rebound on tech gains, falling oil prices",
-      "url": "https://en.yna.co.kr/view/AEN20261214006551320?section=economy-finance%2Feconomy"
+      "summary_ko": "12월 15일 코스피는 2.36% 내린 5,010.04로 마감했고 하락 종목이 상승 종목의 약 2.9배였습니다. 외국인은 2조8,000억원을 순매도했고 기관과 개인은 각각 3,015억원, 1조6,900억원 순매수했습니다. AI 투자비용과 미국 추가 금리인상 우려가 배경으로 보도됐습니다. 외국인 현물 합계에는 헤지펀드 외 투자자가 포함되므로 이를 해외 헤지펀드 롱 청산액으로 간주하지 않습니다.",
+      "title_ko": "코스피 2.36% 하락, 외국인 2.8조원 순매도",
+      "title_original": "Seoul shares fall over 2 pct. amid AI, rate woes",
+      "url": "https://en.yna.co.kr/view/AEN20261215006400320"
     },
     {
       "access": "full_text",
@@ -685,26 +827,26 @@
       "claim_type": "unverified",
       "direction": "unknown",
       "event_date": null,
-      "event_key": "reddit-wsb-ai-tech-red-discussion-20261214",
-      "id": "E04",
+      "event_key": "reddit-wsb-ai-nvda-sentiment-20261215",
+      "id": "E05",
       "mechanisms": [
         "crowding",
         "other"
       ],
       "published_at_kst": null,
-      "published_date": "2026-12-14",
+      "published_date": "2026-12-15",
       "publisher": "Reddit · r/wallstreetbets",
       "source_kind": "community",
-      "summary_ko": "공개 토론 댓글에는 AI·기술주 전반 약세와 특정 AI 종목의 시가총액 확대를 대비시키는 반응이 있었습니다. 이는 표본화되지 않은 개인 의견이며 작성자의 실제 포지션, gross/net, 거래 규모를 확인할 수 없습니다. community/unverified로 유지하고 평가 근거에서 제외합니다.",
-      "title_ko": "커뮤니티 일일 토론: AI·기술주 약세와 개별 AI 종목 쏠림 언급",
-      "title_original": "Daily Discussion Thread for December 14, 2026",
-      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/"
+      "summary_ko": "공개 토론에는 Nvidia 장기옵션 진입 시점, 회복 기대, 성장 둔화와 규제 위험, 시장 매도 체감에 관한 상반된 댓글이 함께 나타났습니다. 표본화되지 않은 개인 의견이며 작성자의 실제 포지션·거래 규모·손익을 검증할 수 없습니다. community/unverified로 유지하고 평가 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 일일 토론: Nvidia 회복 기대와 추가 하락 우려가 병존",
+      "title_original": "Daily Discussion Thread for December 15, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yldnac/daily_discussion_thread_for_december_15_2026/"
     }
   ],
-  "generated_at_kst": "2026-12-15T08:11:58+09:00",
+  "generated_at_kst": "2026-12-16T08:40:29+09:00",
   "producer": "gpt_verified",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-15T08:11:58+09:00",
-  "window_start_kst": "2026-12-14T08:11:58+09:00",
-  "content_sha256": "6cdae2e29749fb9f6eb197ed854cf2fd512ce2f226c62e949d16f5b522d560ad"
+  "window_end_kst": "2026-12-16T08:40:29+09:00",
+  "window_start_kst": "2026-12-15T08:40:29+09:00",
+  "content_sha256": "2e666a120afcd4f59a4922f7c6e1587b3214e40a24f1d482d5d6c6633c1e7965"
 }
