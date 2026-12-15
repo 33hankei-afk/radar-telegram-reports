@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-15",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-15T21:36:45+09:00",
-  "updated_at_kst": "2026-12-15T21:40:59+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-15T21:41:25+09:00",
+  "ended_at_kst": "2026-12-15T21:41:25+09:00",
   "attempt": 1,
   "verified_posts": 248,
   "checked_channels": 4,
@@ -119,6 +119,12 @@
     "date_kst_matches": true,
     "urls_validated": true,
     "local_remote_blob_sha_match": true,
-    "ci_status": "pending"
-  }
+    "ci_status": "completed",
+    "remote_reread_completed_at_kst": "2026-12-15T21:41:25+09:00",
+    "ci_conclusion": "success",
+    "ci_run_id": 49542225403,
+    "ci_url": "https://github.com/33hankei-afk/radar-telegram-reports/actions/runs/49542225403",
+    "ci_head_sha": "2cc780ca990d3f7a83305a12f9a10f67bac3ce8a"
+  },
+  "completion_note": "부분 보고서 게시 및 원격 재조회·CI 검증 성공. 고정 59개 중 4개만 전수 처리되었고 55개는 수집기 체크포인트 오류로 미처리, SEARFin은 공개 미리보기 승인 오류로 검증 실패."
 }
