@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-15",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-15T21:36:45+09:00",
-  "updated_at_kst": "2026-12-15T21:40:07+09:00",
+  "updated_at_kst": "2026-12-15T21:40:59+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 248,
@@ -12,7 +12,12 @@
   "failed_channels": [
     "searfin"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-15.json",
+    "reports/2026-12-15.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "collector/checkpoint failed: ValueError",
@@ -87,5 +92,33 @@
     "name": "telegram-public-originals-49541598807",
     "digest": "sha256:55d1f18e03049ff9d364eca8122f3c39446a45d480ab01e73e4c87b70bd1b451"
   },
-  "publication_results": {}
+  "publication_results": {
+    "reports/2026-12-15.json": {
+      "success": true,
+      "blob_sha": "ad9f25e4750248c6504d21e7dbc47d19571d7dc5"
+    },
+    "reports/2026-12-15.md": {
+      "success": true,
+      "blob_sha": "695fd8c92b3c4c071aa4f035990b31086da6cfb8"
+    },
+    "latest.md": {
+      "success": true,
+      "blob_sha": "695fd8c92b3c4c071aa4f035990b31086da6cfb8"
+    },
+    "latest.json": {
+      "success": true,
+      "blob_sha": "ad9f25e4750248c6504d21e7dbc47d19571d7dc5"
+    }
+  },
+  "verification": {
+    "remote_reread_started_at_kst": "2026-12-15T21:40:59+09:00",
+    "dated_json_valid": true,
+    "dated_markdown_valid": true,
+    "latest_markdown_matches_dated": true,
+    "latest_json_matches_dated": true,
+    "date_kst_matches": true,
+    "urls_validated": true,
+    "local_remote_blob_sha_match": true,
+    "ci_status": "pending"
+  }
 }
