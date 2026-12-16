@@ -3,12 +3,12 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-16T21:44:49+09:00",
-  "updated_at_kst": "2026-12-16T21:45:58+09:00",
+  "updated_at_kst": "2026-12-16T21:47:41+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 505,
-  "checked_channels": 24,
-  "verified_full_channels": 22,
+  "verified_posts": 993,
+  "checked_channels": 59,
+  "verified_full_channels": 56,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
@@ -17,11 +17,23 @@
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "kwusa: #61949: view counter missing/invalid",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "pharmbiohana: #12320: view counter missing/invalid",
+    "362 posts require image/attachment review; text-only verification does not claim media contents"
   ],
   "history": [],
   "collection_request_id": "20261216T214504p0900-daily16",
   "collection_request_commit": "216bfbb6c5ac03f3a138e5fd626a216cc96a817c",
-  "collection_source_status": "running",
-  "searfin_status": "failed"
+  "collection_source_status": "partial",
+  "searfin_status": "failed",
+  "partial_channels": [
+    "kwusa",
+    "pharmbiohana"
+  ],
+  "collection_workflow_run_id": 49799680856,
+  "collection_artifact": {
+    "id": 17000136300,
+    "name": "telegram-public-originals-49799680856",
+    "digest": "sha256:4245cf614f68f849c86c29673e68c71c25b29a8dd39f1721d52eb54da6ea0bf9"
+  }
 }
