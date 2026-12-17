@@ -1,28 +1,25 @@
 {
   "schema": "telegram_collection_status_v1",
-  "request_id": "20261216T214504p0900-daily16",
-  "date_kst": "2026-12-16",
-  "execution_date_kst": "2026-12-16",
-  "status": "partial",
-  "stage": "finished",
-  "started_at_kst": "2026-12-16T21:45:15.978385+09:00",
-  "updated_at_kst": "2026-12-16T21:46:40.221981+09:00",
-  "ended_at_kst": "2026-12-16T21:46:40.222022+09:00",
-  "checked_channels": 59,
-  "verified_full_channels": 56,
-  "verified_posts": 993,
+  "request_id": "20261217T212722p0900-daily17",
+  "date_kst": "2026-12-17",
+  "execution_date_kst": "2026-12-17",
+  "status": "running",
+  "stage": "collecting",
+  "started_at_kst": "2026-12-17T21:27:33.990551+09:00",
+  "updated_at_kst": "2026-12-17T21:27:48.903744+09:00",
+  "ended_at_kst": null,
+  "checked_channels": 4,
+  "verified_full_channels": 3,
+  "verified_posts": 214,
   "searfin_status": "failed",
   "failed_channels": [
-    "searfin",
-    "aetherjapanresearch"
+    "searfin"
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
-    "kwusa: #61949: view counter missing/invalid",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "pharmbiohana: #12320: view counter missing/invalid"
+    "yeouidostory2: #121270: view counter missing/invalid"
   ],
-  "evidence_path": "collection/snapshots/20261216T214504p0900-daily16.json",
+  "evidence_path": "collection/snapshots/20261217T212722p0900-daily17.json",
   "report_published": false,
-  "status_path": "collection/status/20261216T214504p0900-daily16.json"
+  "status_path": "collection/status/20261217T212722p0900-daily17.json"
 }
