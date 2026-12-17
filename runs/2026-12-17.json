@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-17",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-17T21:27:05+09:00",
-  "updated_at_kst": "2026-12-17T21:31:29+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-17T21:32:21+09:00",
+  "ended_at_kst": "2026-12-17T21:32:21+09:00",
   "attempt": 1,
   "verified_posts": 943,
   "checked_channels": 59,
@@ -66,6 +66,12 @@
     "date_kst_matches": true,
     "urls_validated": true,
     "local_remote_blob_sha_match": true,
-    "ci_status": "pending"
-  }
+    "ci_status": "completed",
+    "remote_reread_completed_at_kst": "2026-12-17T21:32:21+09:00",
+    "ci_conclusion": "success",
+    "ci_run_id": 50053397996,
+    "ci_url": "https://github.com/33hankei-afk/radar-telegram-reports/actions/runs/50053397996",
+    "ci_head_sha": "99cffe4fb771803db68bea54fe154989aafbc363"
+  },
+  "completion_note": "부분 보고서 게시 및 원격 재조회·CI 검증 성공. 고정 59개 모두 처리했으나 57개 전수 확인, yeouidostory2는 조회수 누락 게시물로 부분 확인, aetherjapanresearch와 SEARFin은 공개 미리보기 접근 실패."
 }
