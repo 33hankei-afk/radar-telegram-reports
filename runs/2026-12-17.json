@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-17",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-17T21:27:05+09:00",
-  "updated_at_kst": "2026-12-17T21:30:38+09:00",
+  "updated_at_kst": "2026-12-17T21:31:29+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 943,
@@ -13,7 +13,12 @@
     "searfin",
     "aetherjapanresearch"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-17.json",
+    "reports/2026-12-17.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "yeouidostory2: #121270: view counter missing/invalid",
@@ -34,5 +39,33 @@
     "name": "telegram-public-originals-50052693555",
     "digest": "sha256:62f3c490dd8efc0312a8be67cae3b40cbb76091b5597ae144b5da17581b4560b"
   },
-  "publication_results": {}
+  "publication_results": {
+    "reports/2026-12-17.json": {
+      "success": true,
+      "blob_sha": "0b47774d235c1384e620a0eb96b202a2fece7d94"
+    },
+    "reports/2026-12-17.md": {
+      "success": true,
+      "blob_sha": "8a7a25151c8c5f46a32b28638ea332663cada9f0"
+    },
+    "latest.md": {
+      "success": true,
+      "blob_sha": "8a7a25151c8c5f46a32b28638ea332663cada9f0"
+    },
+    "latest.json": {
+      "success": true,
+      "blob_sha": "0b47774d235c1384e620a0eb96b202a2fece7d94"
+    }
+  },
+  "verification": {
+    "remote_reread_started_at_kst": "2026-12-17T21:31:29+09:00",
+    "dated_json_valid": true,
+    "dated_markdown_valid": true,
+    "latest_markdown_matches_dated": true,
+    "latest_json_matches_dated": true,
+    "date_kst_matches": true,
+    "urls_validated": true,
+    "local_remote_blob_sha_match": true,
+    "ci_status": "pending"
+  }
 }
