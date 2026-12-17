@@ -3,12 +3,12 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-17T21:27:05+09:00",
-  "updated_at_kst": "2026-12-17T21:29:02+09:00",
+  "updated_at_kst": "2026-12-17T21:30:23+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 725,
-  "checked_channels": 44,
-  "verified_full_channels": 42,
+  "verified_posts": 943,
+  "checked_channels": 59,
+  "verified_full_channels": 57,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
@@ -17,11 +17,21 @@
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "yeouidostory2: #121270: view counter missing/invalid",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "309 posts require image/attachment review; text-only verification does not claim media contents"
   ],
   "history": [],
   "collection_request_id": "20261217T212722p0900-daily17",
   "collection_request_commit": "e5f928f49d70fb800b7f4bef3b871a8aef67d220",
-  "collection_source_status": "running",
-  "searfin_status": "failed"
+  "collection_source_status": "partial",
+  "searfin_status": "failed",
+  "partial_channels": [
+    "yeouidostory2"
+  ],
+  "collection_workflow_run_id": 50052693555,
+  "collection_artifact": {
+    "id": 17116473575,
+    "name": "telegram-public-originals-50052693555",
+    "digest": "sha256:62f3c490dd8efc0312a8be67cae3b40cbb76091b5597ae144b5da17581b4560b"
+  }
 }
