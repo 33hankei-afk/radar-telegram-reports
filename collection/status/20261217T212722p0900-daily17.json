@@ -4,16 +4,21 @@
   "date_kst": "2026-12-17",
   "execution_date_kst": "2026-12-17",
   "status": "running",
-  "stage": "started",
+  "stage": "collecting",
   "started_at_kst": "2026-12-17T21:27:33.990551+09:00",
-  "updated_at_kst": "2026-12-17T21:27:33.990551+09:00",
+  "updated_at_kst": "2026-12-17T21:27:48.903744+09:00",
   "ended_at_kst": null,
-  "checked_channels": 0,
-  "verified_full_channels": 0,
-  "verified_posts": 0,
-  "searfin_status": "pending",
-  "failed_channels": [],
-  "errors": [],
+  "checked_channels": 4,
+  "verified_full_channels": 3,
+  "verified_posts": 214,
+  "searfin_status": "failed",
+  "failed_channels": [
+    "searfin"
+  ],
+  "errors": [
+    "searfin: public read failed: ValueError: not an approved public channel preview",
+    "yeouidostory2: #121270: view counter missing/invalid"
+  ],
   "evidence_path": "collection/snapshots/20261217T212722p0900-daily17.json",
   "report_published": false
 }
