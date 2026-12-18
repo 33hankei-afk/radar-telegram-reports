@@ -3,12 +3,12 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-18T21:43:03+09:00",
-  "updated_at_kst": "2026-12-18T21:44:56+09:00",
+  "updated_at_kst": "2026-12-18T21:45:59+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 811,
-  "checked_channels": 54,
-  "verified_full_channels": 52,
+  "verified_posts": 934,
+  "checked_channels": 59,
+  "verified_full_channels": 57,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
@@ -17,11 +17,21 @@
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "hanachina: #74226: view counter missing/invalid",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "306 posts require image/attachment review; text-only verification does not claim media contents"
   ],
   "history": [],
   "collection_request_id": "20261218T214317p0900-daily18",
   "collection_request_commit": "3118f3ebea2ea57a282eef7be27e11b845fa1954",
-  "collection_source_status": "running",
-  "searfin_status": "failed"
+  "collection_source_status": "partial",
+  "searfin_status": "failed",
+  "partial_channels": [
+    "hanachina"
+  ],
+  "collection_workflow_run_id": 50297715083,
+  "collection_artifact": {
+    "id": 17227305715,
+    "name": "telegram-public-originals-50297715083",
+    "digest": "sha256:96613a13fea8ff7cfb7969a4d037ccb63e5e7d8726c8ae97c571c30158f4ab10"
+  }
 }
