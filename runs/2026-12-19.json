@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-19",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-19T21:11:37+09:00",
-  "updated_at_kst": "2026-12-19T21:14:22+09:00",
+  "updated_at_kst": "2026-12-19T21:14:35+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 250,
@@ -30,5 +30,6 @@
     "id": 17309425412,
     "name": "telegram-public-originals-50485804450",
     "digest": "sha256:beb841b53999780d2bb52582e2a1889384876b2f24e3eadd0f2c15e7c9066c25"
-  }
+  },
+  "publication_results": {}
 }
