@@ -3,12 +3,12 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-20T21:53:07+09:00",
-  "updated_at_kst": "2026-12-20T21:54:32+09:00",
+  "updated_at_kst": "2026-12-20T21:55:32+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 137,
-  "checked_channels": 24,
-  "verified_full_channels": 22,
+  "verified_posts": 224,
+  "checked_channels": 59,
+  "verified_full_channels": 57,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
@@ -24,5 +24,9 @@
   "collection_request_id": "20261220T215334p0900-daily20",
   "collection_request_commit": "57f2f362be829cf551cabbfed5ddf5d13429b1af",
   "collection_workflow_run_id": 50627721808,
-  "searfin_status": "failed"
+  "searfin_status": "failed",
+  "partial_channels": [
+    "ym_research"
+  ],
+  "collection_source_status": "partial"
 }
