@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-20",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-20T21:53:07+09:00",
-  "updated_at_kst": "2026-12-20T21:57:49+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-20T21:58:27+09:00",
+  "ended_at_kst": "2026-12-20T21:58:27+09:00",
   "attempt": 1,
   "verified_posts": 224,
   "checked_channels": 59,
@@ -82,6 +82,9 @@
     "date_kst_matches": true,
     "urls_validated": true,
     "local_remote_blob_sha_match": true,
-    "ci_status": "pending"
-  }
+    "ci_status": "success",
+    "ci_workflow_name": "Validate domestic Telegram reports",
+    "ci_run_id": 50628099496
+  },
+  "completion_note": "부분 완료: 고정 59개 중 57개 채널은 당일 00:00까지 전수 확인했다. ym_research는 게시글 #6626의 조회수 누락으로 부분 확인, aetherjapanresearch는 공개 프리뷰 접근 실패다. 별도 SEARFin도 공개 프리뷰 접근 실패로 컨센서스 상향·하향 0행은 실제 없음이 아니라 미검증이다. 검증된 보고서 4개는 게시·원격 재조회·CI 검증을 통과했다."
 }
