@@ -6,18 +6,20 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-20T21:53:52.890590+09:00",
-  "updated_at_kst": "2026-12-20T21:54:06.069970+09:00",
+  "updated_at_kst": "2026-12-20T21:54:19.995535+09:00",
   "ended_at_kst": null,
-  "checked_channels": 14,
-  "verified_full_channels": 13,
-  "verified_posts": 96,
+  "checked_channels": 24,
+  "verified_full_channels": 22,
+  "verified_posts": 137,
   "searfin_status": "failed",
   "failed_channels": [
-    "searfin"
+    "searfin",
+    "aetherjapanresearch"
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
-    "ym_research: #6626: view counter missing/invalid"
+    "ym_research: #6626: view counter missing/invalid",
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
   ],
   "evidence_path": "collection/snapshots/20261220T215334p0900-daily20.json",
   "report_published": false,
