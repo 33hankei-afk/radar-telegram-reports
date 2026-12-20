@@ -6,17 +6,18 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-20T21:53:52.890590+09:00",
-  "updated_at_kst": "2026-12-20T21:53:57.378305+09:00",
+  "updated_at_kst": "2026-12-20T21:54:06.069970+09:00",
   "ended_at_kst": null,
-  "checked_channels": 4,
-  "verified_full_channels": 4,
-  "verified_posts": 43,
+  "checked_channels": 14,
+  "verified_full_channels": 13,
+  "verified_posts": 96,
   "searfin_status": "failed",
   "failed_channels": [
     "searfin"
   ],
   "errors": [
-    "searfin: public read failed: ValueError: not an approved public channel preview"
+    "searfin: public read failed: ValueError: not an approved public channel preview",
+    "ym_research: #6626: view counter missing/invalid"
   ],
   "evidence_path": "collection/snapshots/20261220T215334p0900-daily20.json",
   "report_published": false,
