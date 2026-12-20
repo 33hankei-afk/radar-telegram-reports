@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-20",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-20T21:53:07+09:00",
-  "updated_at_kst": "2026-12-20T21:55:32+09:00",
+  "updated_at_kst": "2026-12-20T21:56:48+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 224,
@@ -28,5 +28,27 @@
   "partial_channels": [
     "ym_research"
   ],
-  "collection_source_status": "partial"
+  "collection_source_status": "partial",
+  "collection_artifact": {
+    "id": 17367170067,
+    "name": "telegram-public-originals-50627721808",
+    "digest": "sha256:e0386c70ee19631f88dff5843361b20a6f721ec04462af07e2dfcdef2b538f5c"
+  },
+  "report_summary": {
+    "entries": 104,
+    "top20": 20,
+    "related_posts": 89,
+    "media_review_count": 87,
+    "theme_counts": {
+      "T1": 0,
+      "T2": 0,
+      "T3": 0,
+      "T4": 15,
+      "T5": 5,
+      "OTHER": 69
+    },
+    "consensus_up": 0,
+    "consensus_down": 0
+  },
+  "publication_results": {}
 }
