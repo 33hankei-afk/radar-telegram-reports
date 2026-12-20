@@ -1,0 +1,239 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-20",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "hartnett"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:3764d37340dba19ff66ab6e2",
+      "id": "D84e80b2a2e1992e1",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-20T05:20:00+09:00",
+      "published_date": "2026-12-20",
+      "publisher": "Nasdaq",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0JPeTZHNEJNd1hFbDAwaVE5c0kzYzQyUEZPMDFQZmdkVDZXZDRBSFRudGdUUHNrTnNmMzQyZFZtVTVOV3VYRkVQV3JfSTdSeE0zTHQ3ZTRNMHAtM09VVS1ZVE9JY3BrWDZoNlhReXY2Z0hhVUVrWlNmODJyelJBYnpIdmZGeTVEQWphbnJzYUZpcXNGUl9IMlVFZUFZb0JVdVp6eHBZWXU?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:921e76ae896f39f4ad95d1cc",
+      "id": "Dbe1335011247f3b5",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-19T18:45:00+09:00",
+      "published_date": "2026-12-19",
+      "publisher": "Seeking Alpha",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "High Yields, High Quality: Positioning For 2027 - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGUxV3JpM20yLXV5WEJBQU16R0JDU1NXTnhUMVRlQ3owel8ycGNFMlRkUXFhSEhjNUtUTUxneDVtVTd2bjlKdGRadXpsQU9Ka2ltWlRhSm4xeV9mM2FTVWhiMmY0S2EyY3JUTmxfTkJ0NlNaa3ZrRlNySnRJUzl0ZHZUcVZUekhuZERsZXhnYw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:0c46607a4edf06f847698501",
+      "id": "D9199131f3179d729",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-19T11:25:00+09:00",
+      "published_date": "2026-12-19",
+      "publisher": "BigGo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge Funds Slash South Korean Semiconductor Holdings; Goldman Sachs Says Valuations at Historic Lows - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ub2lSSUhQYkZuMklXVTdRUFNkTkZCbWVUdERiYkstMllmRmxoSEFEN21ZbjhlaDItb1V0cW9iTVpZWGdfZTR6SlBJeURYeHNKclgwbFRzVURNTUdIak9xU0s2ZDB3V2xOS0J3V3VaVm9YcmJYbnc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:26f2bc469fc116aab34cde04",
+      "id": "D28ecc3a9abb06fce",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-20T01:30:01+09:00",
+      "published_date": "2026-12-20",
+      "publisher": "Billionaires.Africa",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge fund billionaires John Overdeck and David Siegel clash over $85 billion firm - Billionaires.Africa",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd0FLOHhkakUzMm5yWWRDeHZoSVdDNUNDMjU2OFh2a3AyUHVPdmRGWXhBdjBvWmVEQTRScEd2V1lMM1RHU0QxeWN3TGpzU0pUZ2FGNE45T1RIMTZIYUJRZy1uVXRIcVM3Z3gyaDBZOVNNQVM3a3VWclFKeXBnQnBzS0tjZFBHT1lnNDVCYloycUhEMHFVdjBOcVdibFg1OTF1VnczQ2d2NWp5YVFYQ0ZTaTRlbjluYXZNVWxWRjQ0c0NxLVE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:04fb03dc74157d7b2caa4fb2",
+      "id": "D78d90d2e2848f59b",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-19T22:02:33+09:00",
+      "published_date": "2026-12-19",
+      "publisher": "bloomingbit",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Analysis: Bitcoin Surge Driven by Short Covering, With Rebound to $60,000 Possible - bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03NjFLWnFzYnl1WkxiX0FLaTNTV3JqWF95Z0ZxVmhJVjZIQnhXbXc1eUo5d2NjT2FGWUppNm50RVhtTUQzcmNUUFhHU0w1d1pXS21ZNQ?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-20T10:49:22.885477+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-20T10:49:22.885477+09:00",
+  "window_start_kst": "2026-12-19T10:49:22.885477+09:00",
+  "content_sha256": "8c359252357e6dfe10f1fa5eb07d084d629abf676f72b36f3691f5ad15b23f07"
+}
