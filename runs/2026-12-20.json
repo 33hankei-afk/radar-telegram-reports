@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "started",
   "started_at_kst": "2026-12-20T21:53:07+09:00",
-  "updated_at_kst": "2026-12-20T21:53:07+09:00",
+  "updated_at_kst": "2026-12-20T21:53:34+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 0,
@@ -11,6 +11,10 @@
   "verified_full_channels": 0,
   "failed_channels": [],
   "published_paths": [],
-  "errors": [],
-  "history": []
+  "errors": [
+    "Initial collection request ID contained disallowed '+' and was replaced before collection with valid request_id 20261220T215334p0900-daily20"
+  ],
+  "history": [],
+  "collection_request_id": "20261220T215334p0900-daily20",
+  "collection_request_commit": "57f2f362be829cf551cabbfed5ddf5d13429b1af"
 }
