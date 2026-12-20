@@ -1,20 +1,28 @@
 {
   "date_kst": "2026-12-20",
   "status": "running",
-  "stage": "started",
+  "stage": "collecting",
   "started_at_kst": "2026-12-20T21:53:07+09:00",
-  "updated_at_kst": "2026-12-20T21:53:34+09:00",
+  "updated_at_kst": "2026-12-20T21:54:32+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 0,
-  "checked_channels": 0,
-  "verified_full_channels": 0,
-  "failed_channels": [],
+  "verified_posts": 137,
+  "checked_channels": 24,
+  "verified_full_channels": 22,
+  "failed_channels": [
+    "searfin",
+    "aetherjapanresearch"
+  ],
   "published_paths": [],
   "errors": [
-    "Initial collection request ID contained disallowed '+' and was replaced before collection with valid request_id 20261220T215334p0900-daily20"
+    "Initial collection request ID contained disallowed '+' and was replaced before collection with valid request_id 20261220T215334p0900-daily20",
+    "searfin: public read failed: ValueError: not an approved public channel preview",
+    "ym_research: #6626: view counter missing/invalid",
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
   ],
   "history": [],
   "collection_request_id": "20261220T215334p0900-daily20",
-  "collection_request_commit": "57f2f362be829cf551cabbfed5ddf5d13429b1af"
+  "collection_request_commit": "57f2f362be829cf551cabbfed5ddf5d13429b1af",
+  "collection_workflow_run_id": 50627721808,
+  "searfin_status": "failed"
 }
