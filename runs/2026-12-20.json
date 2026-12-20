@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-20",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2026-12-20T21:53:07+09:00",
-  "updated_at_kst": "2026-12-20T21:56:48+09:00",
+  "updated_at_kst": "2026-12-20T21:57:49+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 224,
@@ -13,7 +13,12 @@
     "searfin",
     "aetherjapanresearch"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-20.json",
+    "reports/2026-12-20.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "Initial collection request ID contained disallowed '+' and was replaced before collection with valid request_id 20261220T215334p0900-daily20",
     "searfin: public read failed: ValueError: not an approved public channel preview",
@@ -50,5 +55,33 @@
     "consensus_up": 0,
     "consensus_down": 0
   },
-  "publication_results": {}
+  "publication_results": {
+    "reports/2026-12-20.json": {
+      "success": true,
+      "blob_sha": "11bf0042e7d7e00e1a77bf8338594ee73ba4587a"
+    },
+    "reports/2026-12-20.md": {
+      "success": true,
+      "blob_sha": "b9e98e4acdfa23a3aa95d49eef6ff207c8789a5b"
+    },
+    "latest.md": {
+      "success": true,
+      "blob_sha": "b9e98e4acdfa23a3aa95d49eef6ff207c8789a5b"
+    },
+    "latest.json": {
+      "success": true,
+      "blob_sha": "11bf0042e7d7e00e1a77bf8338594ee73ba4587a"
+    }
+  },
+  "verification": {
+    "remote_reread_started_at_kst": "2026-12-20T21:57:49+09:00",
+    "dated_json_valid": true,
+    "dated_markdown_valid": true,
+    "latest_markdown_matches_dated": true,
+    "latest_json_matches_dated": true,
+    "date_kst_matches": true,
+    "urls_validated": true,
+    "local_remote_blob_sha_match": true,
+    "ci_status": "pending"
+  }
 }
