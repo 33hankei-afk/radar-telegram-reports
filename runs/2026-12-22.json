@@ -3,12 +3,12 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-22T21:53:29+09:00",
-  "updated_at_kst": "2026-12-22T21:55:35+09:00",
+  "updated_at_kst": "2026-12-22T21:56:13+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 682,
-  "checked_channels": 44,
-  "verified_full_channels": 42,
+  "verified_posts": 882,
+  "checked_channels": 59,
+  "verified_full_channels": 57,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
@@ -26,5 +26,6 @@
   "searfin_status": "failed",
   "partial_channels": [
     "pharmbiohana"
-  ]
+  ],
+  "collection_source_status": "partial"
 }
