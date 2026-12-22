@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-22",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-22T21:53:29+09:00",
-  "updated_at_kst": "2026-12-22T21:56:13+09:00",
+  "updated_at_kst": "2026-12-22T21:57:16+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 882,
@@ -27,5 +27,27 @@
   "partial_channels": [
     "pharmbiohana"
   ],
-  "collection_source_status": "partial"
+  "collection_source_status": "partial",
+  "collection_artifact": {
+    "id": 17548593395,
+    "name": "telegram-public-originals-51062514131",
+    "digest": "sha256:7a773ca016a3a0ab9e33cd25a89b64355b1a7671fd9b34390ff9ea115fa6c81a"
+  },
+  "report_summary": {
+    "entries": 324,
+    "top20": 20,
+    "related_posts": 311,
+    "media_review_count": 300,
+    "theme_counts": {
+      "T1": 12,
+      "T2": 4,
+      "T3": 0,
+      "T4": 42,
+      "T5": 4,
+      "OTHER": 249
+    },
+    "consensus_up": 0,
+    "consensus_down": 0
+  },
+  "publication_results": {}
 }
