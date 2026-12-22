@@ -1,0 +1,1979 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "중간",
+      "counter_ids": [
+        "E02"
+      ],
+      "evidence_ids": [
+        "E01",
+        "E03",
+        "E04"
+      ],
+      "label": "AI·반도체 위험축소 압력, 헤지펀드 gross/net은 미확인",
+      "limitations": [
+        "프라임브로커 계정별 AI gross/net·롱숏 비율의 새 원자료가 없습니다.",
+        "외국인 수급에는 장기자금·ETF·헤지펀드가 함께 포함됩니다."
+      ],
+      "summary": "수출통제와 Nvidia 신용등급 하향 속에 미국·한국 반도체가 동반 하락하고 한국 외국인 매도가 집중됐습니다. 다만 이는 가격·투자자군 합산 수급이며 롱 청산, 신규 쇼트, 옵션 헤지의 기여도를 분해하지 못합니다."
+    },
+    "korea_path": {
+      "confidence": "중간",
+      "counter_ids": [],
+      "evidence_ids": [
+        "E04",
+        "E05"
+      ],
+      "label": "외국인 매도 우세, ETF 유동성공급 매수가 하방 완충",
+      "limitations": [
+        "EWY 분배 관련 일회성 매도 추정과 실제 외국인 재량 매도를 완전히 분리할 수 없습니다.",
+        "PCE 발표 전 조건부 경로이며 한국 프라임브로커 계정 데이터가 없습니다."
+      ],
+      "summary": "외국인 1.22조원 순매도와 반도체 급락이 한국장 하방을 주도했습니다. 금융투자 7거래일 3.56조원 순매수는 ETF 유입에 따른 LP 기초자산 거래가 대부분이어서 완충 역할은 하지만 독립적인 기관 위험선호 회복으로 보기는 어렵습니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [
+        "C17"
+      ],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "12월 18일 Reuters의 제한적 연말 레포 스트레스 전망은 이전 자료입니다.",
+        "국채 매수를 주식 매도로, 금리 상승을 자동으로 마진콜로 해석하지 않습니다."
+      ],
+      "summary": "최근 24시간 레포 금리·헤어컷·마진콜·국채 베이시스 강제청산·엔 캐리 청산의 새 직접 관측을 확보하지 못했습니다. PCE 대기와 5%대 금리는 가격 배경이지 조달 경색의 증거가 아닙니다."
+    },
+    "pressure": {
+      "confidence": "중간",
+      "counter_ids": [
+        "E02",
+        "E05"
+      ],
+      "evidence_ids": [
+        "E03",
+        "E04"
+      ],
+      "label": "당일 매도 압력 우세, 지수 상승 시 CTA 숏커버 잠재력",
+      "limitations": [
+        "Citi의 max short와 트리거는 모델·데스크 판단이며 전체 CTA 장부가 아닙니다.",
+        "가격 하락과 외국인 매도를 신규 쇼트만으로 해석하지 않습니다."
+      ],
+      "summary": "미국 반도체와 한국 대형 반도체의 실제 가격·외국인 수급은 위험축소 방향이었습니다. 반면 Citi 모델은 추세추종·퀀트가 최대 쇼트이며 지수가 추가 상승하면 커버가 시작될 수 있다고 봅니다. 현재 매도와 미래 조건부 매수를 구분합니다."
+    }
+  },
+  "complete": true,
+  "context_entries": [
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets"
+      ],
+      "claim_type": "unverified",
+      "direction": "mixed",
+      "event_date": "2026-12-22",
+      "event_key": "reddit-wsb-ai-chip-selloff-20261222",
+      "id": "C01",
+      "mechanisms": [
+        "crowding",
+        "long_liquidation",
+        "short_covering"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-22",
+      "publisher": "Reddit r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 댓글에는 Nvidia 하락과 ‘청산’ 우려, 풋 보유, 장중 반등 기대가 함께 나타났습니다. 정확한 게시시각과 계정별 포지션을 고정할 수 없는 비정형 표본이며 독립 검증되지 않아 판단 근거에서 제외합니다.",
+      "title_ko": "WSB 토론의 반도체 손실·청산 공포와 반등 베팅 혼재",
+      "title_original": "Daily Discussion Thread for December 22, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yqxm7d/daily_discussion_thread_for_december_22_2026/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "US Treasury",
+        "hedge funds",
+        "foreign official buyers",
+        "Brookings Institution"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "mixed",
+      "event_date": "2026-12-21",
+      "event_key": "axios-treasury-buyer-mix-hedge-funds-20261221",
+      "id": "C02",
+      "mechanisms": [
+        "treasury_basis",
+        "repo_margin",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-21T21:10:06+09:00",
+      "published_date": "2026-12-21",
+      "publisher": "Axios",
+      "source_kind": "news",
+      "summary_ko": "미 재무부 지역별 보유 자료와 Brookings 연구를 인용해 중국·벨기에 합산 보유가 감소한 반면 룩셈부르크·케이맨·아일랜드 보유가 늘었다고 보도했습니다. 이를 빠르고 가격민감한 헤지펀드 수요 확대의 대리변수로 해석했지만, 등록지 자료는 최종 수익자나 레포 레버리지를 직접 식별하지 못하므로 실제 베이시스 포지션·마진 규모로 등치하지 않습니다.",
+      "title_ko": "미 국채 매수 주체가 외국 공공기관에서 가격민감한 헤지펀드로 이동",
+      "title_original": "The Treasury market's shifting mix of buyers",
+      "url": "https://www.axios.com/2026/12/21/treasury-bonds-china-hedge-funds"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "Goldman Sachs trading desk",
+        "CTA",
+        "hedge funds",
+        "money market funds"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_add",
+      "event_date": "2026-12-21",
+      "event_key": "goldman-year-end-cta-short-cover-20261221",
+      "id": "C03",
+      "mechanisms": [
+        "cta",
+        "short_covering",
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-21T19:00:00+09:00",
+      "published_date": "2026-12-21",
+      "publisher": "MarketWatch",
+      "source_kind": "news",
+      "summary_ko": "공개 본문과 검색 노출 문구에서 Goldman 거래 데스크는 시장이 보합이어도 이번 주 CTA의 미국 주식 매수를 약 27.5억달러, 향후 한 달을 약 165억달러로 추정했고 숏 스퀴즈 지속 가능성을 언급했습니다. 전주 후반 헤지펀드 순매수와 머니마켓펀드 자산 970억달러 감소도 함께 보도됐습니다. 데스크 시나리오와 일부 프라임 표본이며 전체 헤지펀드의 실재 주문이나 확정 매수액은 아닙니다.",
+      "title_ko": "Goldman 거래 데스크가 제시한 연말 CTA 매수·숏커버 가능성",
+      "title_original": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
+      "url": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Korea Exchange",
+        "Nextrade",
+        "Korean institutions",
+        "foreign investors",
+        "Samsung Electronics",
+        "SK hynix"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-21",
+      "event_key": "korea-institutional-buying-foreign-selling-20261221",
+      "id": "C04",
+      "mechanisms": [
+        "fund_flows",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-21T17:21:00+09:00",
+      "published_date": "2026-12-21",
+      "publisher": "MoneyToday",
+      "source_kind": "news",
+      "summary_ko": "KRX·넥스트레이드 합산 기준 기관이 1조4,384억원 순매수한 반면 개인은 1조3,085억원, 외국인은 1,437억원 순매도했습니다. 삼성전자 +4.21%, SK하이닉스 +1.80%와 12월 1~20일 반도체 수출 +237.3%가 지수를 지지했지만 외국인 현물 순매도는 12거래일 이어졌습니다. 한국장 반등은 기관 수급의 실제 관측치이며 글로벌 헤지펀드 포지션 전체를 뜻하지 않습니다.",
+      "title_ko": "KOSPI 2.72% 상승—기관 1.44조원 순매수, 외국인은 12거래일 연속 매도",
+      "title_original": "Santa Claus rally in the making? Kospi surges 2.7% toward 5,300, led by Hyundai Motor and Samsung Electronics",
+      "url": "https://www.mt.co.kr/en/stock/2026/12/21/2026122117040916588"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco",
+        "PIMCO"
+      ],
+      "claim_type": "unverified",
+      "direction": "risk_add",
+      "event_date": "2026-12-20",
+      "event_key": "bloomberg-em-top-trades-pimco-20261220",
+      "id": "C05",
+      "mechanisms": [
+        "rates_credit",
+        "carry_trade"
+      ],
+      "published_at_kst": "2026-12-21T13:58:48+09:00",
+      "published_date": "2026-12-21",
+      "publisher": "The Korea Herald Business",
+      "source_kind": "news",
+      "summary_ko": "제목 기반 요약 · 본문 미확인. 검색 결과에는 PIMCO가 신흥시장 채권의 높은 이자수익과 국가·통화·채권 선별을 강조한 것으로 노출됐으나 기사 본문과 원 Bloomberg 유료 원문에 접근하지 못했습니다. 새 PIMCO 발언이나 Ivascyn/Balls/Wilding의 직접 발언으로 승격하지 않습니다.",
+      "title_ko": "신흥시장 선호 거래에 PIMCO가 언급됐다는 제목·검색문구",
+      "title_original": "Wall Street's top picks for emerging markets next year — Korean won among favored currencies",
+      "url": "https://mbiz.heraldcorp.com/article/10976027"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "global equities",
+        "Nvidia",
+        "AMD",
+        "Federal Reserve"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-21",
+      "event_key": "reuters-global-markets-ai-rates-20261221",
+      "id": "C06",
+      "mechanisms": [
+        "crowding",
+        "rates_credit",
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-21T09:51:19+09:00",
+      "published_date": "2026-12-21",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "S&P 500 +0.66%, Nasdaq +0.52%, MSCI 세계지수 +0.86%를 보도했습니다. Nvidia는 +0.2%, AMD는 -1.5%로 AI 종목 내부는 갈렸고, 미 10년물 금리는 5.02%, 1월 27일 연준 인상 확률은 85%로 반영됐습니다. 이는 가격·금리 관측과 전문가 의견이며 AI 헤지펀드의 gross/net 실재 노출은 아닙니다.",
+      "title_ko": "미 증시 4일 연속 상승에도 AI·인플레이션 위험과 5%대 국채금리 지속",
+      "title_original": "Wall Street and oil gain as investors eye AI, inflation risks",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets"
+      ],
+      "claim_type": "unverified",
+      "direction": "mixed",
+      "event_date": "2026-12-21",
+      "event_key": "reddit-wsb-sentiment-flip-20261221",
+      "id": "C07",
+      "mechanisms": [
+        "crowding",
+        "short_covering"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-21",
+      "publisher": "Reddit r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 댓글에는 전주 비관에서 FOMO로 급변했다는 주장, SPY·Nvidia 상승 베팅, 생존자 편향과 풋 매수 질문이 함께 나타났습니다. 게시시각을 고정하지 못한 비정형 커뮤니티 표본이며 독립 검증되지 않아 판단 근거로 사용하지 않습니다.",
+      "title_ko": "WSB 일일 토론의 FOMO·강세와 약세 경계 혼재",
+      "title_original": "Daily Discussion Thread for December 21, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yq4711/daily_discussion_thread_for_december_21_2026/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "hartnett",
+        "Michael Hartnett",
+        "BofA Global Research",
+        "Apple"
+      ],
+      "claim_type": "opinion",
+      "direction": "mixed",
+      "event_date": "2026-12-11",
+      "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
+      "id": "C08",
+      "mechanisms": [
+        "crowding",
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-20T05:00:00+09:00",
+      "published_date": "2026-12-20",
+      "publisher": "The Motley Fool",
+      "source_kind": "news",
+      "summary_ko": "12월 20일 05:00 KST 공개된 기사에서 저자는 Apple이 M7과 Hartnett의 방어적 대형주 묶음 ‘Cloud 9’에 함께 포함된 이유를 AI 데이터센터 투자 부담이 상대적으로 낮다는 점에서 해설했습니다. Hartnett의 새 인터뷰나 새 Flow Show가 아니라 12월 11일 보도된 동일 Cloud 9 사건을 재사용한 투자 칼럼이므로 신규 발언으로 집계하지 않습니다.",
+      "title_ko": "Apple의 M7·Cloud 9 중복 편입 해설—새 Hartnett 발언 아님",
+      "title_original": "Apple Is in the Magnificent Seven and Michael Hartnett's ‘Cloud 9.’ Which One Is It Really?",
+      "url": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "Goldman Sachs 데스크 재전송",
+        "옵션 딜러",
+        "미국 주식"
+      ],
+      "claim_type": "unverified",
+      "direction": "mixed",
+      "event_date": "2026-12-18",
+      "event_key": "goldman-opex-technical-buying-retransmission-20261218",
+      "id": "C09",
+      "mechanisms": [
+        "dealer_gamma",
+        "short_covering",
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-20",
+      "publisher": "Binance Square",
+      "source_kind": "community",
+      "summary_ko": "제목 기반 요약 · 본문 미확인. 공개 검색 스니펫은 12월 18일 대규모 옵션 만기 뒤 음의 딜러 감마·변동성 하락·숏커버·풋 헤지 소멸이 만든 기술적 매수가 약해질 수 있다는 Goldman 데스크 해석을 전했습니다. 페이지 원문과 Goldman 원자료, 게시시각을 확보하지 못했으므로 12월 20일 경계일의 미검증 재전송으로만 보존합니다.",
+      "title_ko": "제목 기반 요약 · 본문 미확인: 옵션 만기 뒤 기술적 매수 약화 주장",
+      "title_original": "Goldman Flags Post-Quadruple Witching Fading Options-Driven Buying, Monday Will Test the U.S. Equity Rally",
+      "url": "https://www.binance.com/en/square/post/12-20-2026-goldman-flags-post-quadruple-witching-fading-options-driven-buying-monday-will-test-the-u-s-equity-rally-400760190611902"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "hartnett",
+        "Michael Hartnett",
+        "BofA Global Research",
+        "Goldman Sachs Prime Brokerage",
+        "equity long/short hedge funds"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-10",
+      "event_key": "hedgeco-bofa-fms-gs-prime-liquid-risk-20261220",
+      "id": "C10",
+      "mechanisms": [
+        "net_exposure",
+        "gross_deleveraging",
+        "long_liquidation",
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-20",
+      "publisher": "HedgeCo Insights",
+      "source_kind": "news",
+      "summary_ko": "이전 자료. BofA 12월 FMS의 주식 롱숏 순노출 2009년 2월 이후 최저와 현금 3.5%, Goldman Prime의 펀더멘털 롱숏 gross 1년 최저·베타조정 레버리지 3년 최저·IT 11.2% 언더웨이트를 함께 전했습니다. 서로 다른 표본과 시점의 2차 집계이며 순노출 감소를 신규 쇼트만으로 해석하지 않습니다.",
+      "title_ko": "BofA FMS·Goldman Prime의 저노출 자료를 묶은 12월 20일 해설",
+      "title_original": "Hedge Funds Cut Equity Exposure to 2009 Lows While Private Funds Hit Record Closes. Are Allocators De-Risking or Just Trading Daily Marks for Lockups?",
+      "url": "https://hedgeco.net/news/12/2026/hedge-funds-cut-equity-exposure-to-2009-lows-while-private-funds-hit-record-closes.html"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "SpotGamma",
+        "SPX dealers"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-20",
+      "event_key": "spotgamma-negative-gamma-year-end-20261220",
+      "id": "C11",
+      "mechanisms": [
+        "dealer_gamma",
+        "vol_control"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-20",
+      "publisher": "SpotGamma",
+      "source_kind": "primary",
+      "summary_ko": "이전 자료. SpotGamma 자체 모델은 SPX 딜러 감마를 -62억달러로 추정하고 12월 31일 7,250 풋 집중이 상승·하락 양쪽 헤지를 증폭할 수 있다고 설명했습니다. OPEX 뒤 변동성 하락 시 딜러 선물 환매가 지지할 수 있지만 7,300~7,350의 양의 감마는 저항으로 제시했습니다. 공급사별 포지션 분류·옵션 범위가 달라 다른 감마 모델과 직접 비교할 수 없습니다.",
+      "title_ko": "SPX 딜러 감마 -62억달러 모델과 7,250 행사가 연말 경로",
+      "title_original": "Why SPX 7,250 Matters Into Year-End",
+      "url": "https://spotgamma.com/why-spx-7250-matters-into-year-end/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Sophos Alpha",
+        "CTA",
+        "연기금",
+        "주식 롱숏 헤지펀드"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_add",
+      "event_date": "2026-12-19",
+      "event_key": "sophos-institutional-monitor-flows-over-fundamentals-20261219",
+      "id": "C12",
+      "mechanisms": [
+        "cta",
+        "short_covering",
+        "net_exposure",
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-19T23:07:15+09:00",
+      "published_date": "2026-12-19",
+      "publisher": "Sophos Alpha",
+      "source_kind": "news",
+      "summary_ko": "Sophos Alpha의 12월 19일 기관 모니터는 자체 모델상 CTA·추세추종이 여전히 순쇼트지만 숏커버를 시작했고, 상승 시 추가 매수가 하락 시 매도보다 큰 비대칭이라고 설명했습니다. 12월 15일 저점에서 추정한 연기금 월말 매수는 2000년 이후 네 번째 규모였고 이후 랠리로 절반 넘게 줄었지만 여전히 매수로 추정했습니다. 주식 롱숏 헤지펀드의 순노출은 약 3년 저점, 롱/숏 비율은 약 5년 저점 부근이며 최근 한 주 미국 주식 순매수는 4개월 최대이고 롱 매수가 주도했다고 적었습니다. 이는 독립 리서치의 모델·표본 추정으로 전체 펀드 실재 장부가 아닙니다.",
+      "title_ko": "기관 흐름 모델: CTA 숏커버·연기금 매수·낮은 헤지펀드 순노출",
+      "title_original": "Flows Over Fundamentals",
+      "url": "https://sophosalpha.com/institutional-monitor-2026/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "CFTC",
+        "leveraged funds",
+        "글로벌 매크로·선물 운용자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-16",
+      "event_key": "cftc-tff-yen-es-leveraged-funds-20261216",
+      "id": "C13",
+      "mechanisms": [
+        "net_exposure",
+        "cta",
+        "carry_trade"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-19",
+      "publisher": "U.S. Commodity Futures Trading Commission",
+      "source_kind": "primary",
+      "summary_ko": "12월 16일 관측 CFTC TFF에서 레버리지 펀드는 엔 선물 84,988계약 롱·112,737계약 쇼트로 순 -27,749계약이었고, 직전 관측 대비 롱은 402계약 감소하고 쇼트는 6,463계약 늘었습니다. E-mini S&P 500 선물은 285,988계약 롱·462,272계약 쇼트로 순 -176,284계약이며, 롱은 1,851계약 늘고 쇼트는 19,758계약 늘었습니다. 이는 공시 지연이 있는 선물 분류 자료로 현물·옵션·현금과 전체 헤지펀드 순노출을 포함하지 않으며, 엔 수치만으로 캐리 청산을 단정하지 않습니다.",
+      "title_ko": "CFTC TFF: 레버리지 펀드의 엔·E-mini S&P 선물 순매도 확대",
+      "title_original": "Traders in Financial Futures; Futures Only Positions as of December 16, 2026",
+      "url": "https://www.cftc.gov/dea/futures/financial_lf.htm"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Libella Group",
+        "딜러",
+        "레버리지 ETF",
+        "변동성 목표 펀드"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-18",
+      "event_key": "libella-positioning-sentiment-20261219",
+      "id": "C14",
+      "mechanisms": [
+        "dealer_gamma",
+        "vol_control",
+        "fund_flows"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-19",
+      "publisher": "Libella Group",
+      "source_kind": "primary",
+      "summary_ko": "Libella의 12월 19일 자체 모델은 12월 18일 종가 기준 SPY 딜러 감마를 1% 변동당 +30억달러로 추정해 전주 -76억달러에서 플러스로 전환했다고 제시했습니다. 레버리지·인버스 ETF는 금요일 56억달러, 주간 306억달러를 순매수한 것으로 추정한 반면 변동성 목표 펀드는 금요일 31억달러, 주간 166억달러를 순매도한 것으로 추정했습니다. CTA 수치는 모델 검증 중이라 공개하지 않았습니다. 이는 실제 거래 장부가 아닌 독립 모델이며 발행시각이 없어 이번 창의 신규 판단 근거로 쓰지 않습니다.",
+      "title_ko": "딜러 감마 플러스 전환·레버리지 ETF 매수, 변동성 목표 펀드는 매도",
+      "title_original": "Positioning & Sentiment, 19 December 2026",
+      "url": "https://www.libella-group.com/Libella_Positioning_Sentiment_19Dec2026.pdf"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "Goldman Sachs Prime",
+        "한국 주식",
+        "한국 반도체 헤지펀드"
+      ],
+      "claim_type": "unverified",
+      "direction": "risk_reduce",
+      "event_date": null,
+      "event_key": "biggo-korea-semiconductor-hf-exposure-unverified-20261219",
+      "id": "C15",
+      "mechanisms": [
+        "net_exposure",
+        "long_liquidation",
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-19",
+      "publisher": "AlphaMaven · BigGo Finance 재전송",
+      "source_kind": "news",
+      "summary_ko": "제목 기반 요약 · 본문 미확인. AlphaMaven은 BigGo Finance의 제목·짧은 스니펫을 인용해 Goldman Sachs Prime 자료상 헤지펀드의 한국 주식 순배분이 자체 과거 범위의 2백분위까지 낮아졌다고 전했습니다. 원 BigGo 기사와 Goldman Prime 원문, 관측기간·표본·명목금액을 확보하지 못했으므로 미검증 주장으로만 보존하며 한국장 판단 근거로 쓰지 않습니다.",
+      "title_ko": "제목 기반 요약 · 본문 미확인: 한국 반도체 헤지펀드 노출 축소 주장",
+      "title_original": "Hedge Funds Slash South Korean Semiconductor Holdings; Goldman Sachs Says Valuations at Historic Lows",
+      "url": "https://alpha-maven.com/story/hedge-fund/hedge-funds-slash-south-korean-semiconductor-holdings-goldman-sachs-says-valuations-at-historic-lows-biggo-finance"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "hartnett",
+        "Michael Hartnett",
+        "BofA Global Research",
+        "Flow Show 독자"
+      ],
+      "claim_type": "opinion",
+      "direction": "mixed",
+      "event_date": "2026-12-18",
+      "event_key": "bofa-flow-show-contrarian-buy-signal-20261218",
+      "id": "C16",
+      "mechanisms": [
+        "crowding",
+        "short_covering",
+        "fund_flows",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-18T21:00:00+09:00",
+      "published_date": "2026-12-18",
+      "publisher": "MarketWatch · BofA Flow Show 보도",
+      "source_kind": "news",
+      "summary_ko": "12월 18일 21:00 KST 보도된 BofA의 연말 Flow Show에서 Michael Hartnett 팀은 12월 15일 전 세계 주가지수의 91%가 50일·200일 이동평균 아래에 놓여 역발상 매수 신호가 발생했다고 설명했습니다. 2001년 이후 24회 표본에서 4주 평균 4~5% 반등·75% 적중이라는 BofA 역사 통계를 제시했지만, 포지셔닝·이익 기대·통화정책 때문에 S&P 500이 200일선 7,377 위에서 지속적으로 반등할 가능성은 낮다고 봤습니다. 이는 전략가의 표본·의견이며 전체 펀드 실재 포지션이나 본 보고서의 승률 추정이 아닙니다.",
+      "title_ko": "Hartnett/BofA: 역발상 매수 신호, 200일선 위 지속성은 경계",
+      "title_original": "This week's sharp stock-market rally was right on schedule. Here's why it might not last, according to these strategists.",
+      "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 자금시장",
+        "레포 시장 참가자",
+        "Federal Reserve"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "mixed",
+      "event_date": "2026-12-18",
+      "event_key": "reuters-us-year-end-repo-stress-20261218",
+      "id": "C17",
+      "mechanisms": [
+        "repo_margin",
+        "treasury_basis",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-18T20:08:21+09:00",
+      "published_date": "2026-12-18",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "Reuters는 12월 18일 미국 국채 공급·준비금 감소·연말 제약으로 레포 금리가 올랐지만 시장 참가자들은 연말 스트레스가 제한될 것으로 봤다고 보도했습니다. 기사에 따르면 12월 31일~1월 2일 레포는 4.34%로 당시 정책금리 범위 상단보다 약 9bp 높게 가격됐고, 11월·12월 월말 3개 세션에 상설레포기구 이용액은 거의 990억달러였습니다. 이는 특정 시점의 시장 가격과 전문가 전망이며, 모든 딜러의 마진·베이시스 장부를 보여주지 않습니다.",
+      "title_ko": "미국 자금시장: 연말 레포 압력은 제한적, 2027년 부채한도 위험은 잔존",
+      "title_original": "US funding markets face modest year-end stress, but debt ceiling risks loom",
+      "url": "https://www.reuters.com/markets/rates-bonds/us-funding-markets-face-modest-year-end-stress-debt-ceiling-risks-loom-2026-12-18/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "옵션 딜러",
+        "반도체 투자자",
+        "Micron"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_add",
+      "event_date": "2026-12-18",
+      "event_key": "us-equities-third-day-rally-record-options-expiry-20261218",
+      "id": "C18",
+      "mechanisms": [
+        "dealer_gamma",
+        "short_covering",
+        "crowding",
+        "vol_control"
+      ],
+      "published_at_kst": "2026-12-18T19:55:15+09:00",
+      "published_date": "2026-12-18",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 18일 미국장에서 다우 +1.23%, S&P 500 +1.46%, 나스닥 +1.92%로 3일 연속 상승했고 S&P 500 전 업종이 올랐습니다. Micron은 수요·수출통제 우려로 6.2% 하락해 반도체지수 상승률을 0.1%로 제한했습니다. 약 8.3조달러 주식 연계 옵션 만기로 거래량은 269.9억주로 20일 평균 202.3억주를 웃돌았지만 Reuters는 종가 전까지 만기 변동성의 뚜렷한 충격이 보이지 않았다고 전했습니다. VIX는 17.39로 3일 연속 하락했습니다.",
+      "title_ko": "미국 주식 3일 연속 상승, 8.3조달러 옵션 만기에도 종가 변동성 제한",
+      "title_original": "Stocks close higher for third day but Micron weighs on chip rally",
+      "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "LSEG Lipper",
+        "미국 주식형 펀드",
+        "미국 채권형 펀드"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-16",
+      "event_key": "lseg-lipper-us-fund-flows-week-20261216",
+      "id": "C19",
+      "mechanisms": [
+        "fund_flows",
+        "crowding",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-18T18:55:14+09:00",
+      "published_date": "2026-12-18",
+      "publisher": "Reuters · LSEG Lipper",
+      "source_kind": "news",
+      "summary_ko": "LSEG Lipper의 12월 16일까지 주간 자료를 인용한 Reuters 보도에서 미국 주식형 펀드는 81억달러 순유출로 직전 주 203.7억달러보다 유출폭이 줄었습니다. 기술주 펀드는 3주 연속 유출 뒤 83.9억달러 순유입, 대형주는 156.2억달러 순유출, 소형주는 26.3억달러 순유입이었습니다. 채권형은 36.2억달러 순유출이지만 국채·정부채 펀드는 29.5억달러 순유입이었습니다. 이는 주간 펀드 흐름이며 헤지펀드 gross/net이나 주식 매도 원인을 직접 보여주지 않습니다.",
+      "title_ko": "미국 주식형 펀드 순유출 지속, 기술주 펀드는 AI 기대에 순유입",
+      "title_original": "US equity funds see outflows, tech funds gain on AI optimism",
+      "url": "https://www.reuters.com/markets/us/us-equity-funds-see-outflows-tech-funds-gain-ai-optimism-2026-12-18/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 주식 외국인",
+        "한국 반도체 투자자",
+        "Micron"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-18",
+      "event_key": "kospi-flat-foreign-selling-micron-warning-20261218",
+      "id": "C20",
+      "mechanisms": [
+        "fund_flows",
+        "crowding",
+        "net_exposure"
+      ],
+      "published_at_kst": "2026-12-18T15:34:00+09:00",
+      "published_date": "2026-12-18",
+      "publisher": "연합뉴스",
+      "source_kind": "news",
+      "summary_ko": "12월 18일 코스피는 장중 5,236.44까지 올랐지만 외국인 매도와 반도체 차익실현으로 0.06% 내린 5,150.48에 마감했습니다. 전일 미국 기술주·반도체 급등의 긍정 효과가 Micron의 수출통제·중국 수요·매출 전망 경고로 약해졌고 원화는 강세였습니다. 공개 본문에는 투자주체별 순매매 금액이 없어 외국인 매도 규모와 헤지펀드 단독 수급은 확인되지 않습니다.",
+      "title_ko": "코스피 0.06% 하락, 외국인 매도·Micron 경고가 반도체 반등 제한",
+      "title_original": "Seoul shares end nearly flat after Micron warning",
+      "url": "https://en.yna.co.kr/view/AEN20261218008300320"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "Morgan Stanley 전략가",
+        "SpotGamma",
+        "S&P 500 옵션 딜러"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "mixed",
+      "event_date": "2026-12-17",
+      "event_key": "spx-triple-witching-negative-dealer-gamma-20261217",
+      "id": "C21",
+      "mechanisms": [
+        "dealer_gamma",
+        "vol_control",
+        "short_covering"
+      ],
+      "published_at_kst": "2026-12-18T05:43:00+09:00",
+      "published_date": "2026-12-18",
+      "publisher": "MarketWatch · Morgan Stanley·SpotGamma 자료",
+      "source_kind": "news",
+      "summary_ko": "12월 18일 05:43 KST 공개 기사에서 12월 18일 분기 만기 대상 옵션·선물 명목이 9조달러를 넘는다고 SpotGamma 자료를 인용했습니다. 검색으로 확인된 Morgan Stanley 수치는 S&P 500 딜러 감마를 지수 1% 움직임당 약 -80억달러로 추정해 2010년 이후 가장 음의 수준이라고 전했습니다. 음의 감마에서는 딜러 헤지가 상승 시 매수·하락 시 매도로 움직임을 증폭할 수 있으나, 유료벽으로 전체 산식·구간은 확인하지 못해 partial_text로 기록합니다.",
+      "title_ko": "9조달러 만기 앞둔 음의 딜러 감마, 상승·하락 추종 위험",
+      "title_original": "How Friday's record $9 trillion 'triple witching' could clear a path for a monster year-end rally",
+      "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "pimco",
+        "Daniel J. Ivascyn",
+        "Kimberley Stafford",
+        "PIMCO Investment Committee"
+      ],
+      "claim_type": "opinion",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-18",
+      "event_key": "pimco-ivascyn-high-yields-high-quality-20261218",
+      "id": "C22",
+      "mechanisms": [
+        "rates_credit",
+        "fund_flows",
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-18",
+      "publisher": "PIMCO",
+      "source_kind": "primary",
+      "summary_ko": "PIMCO 공식 전문에서 Dan Ivascyn은 우량채의 시작 수익률이 매력적이고 현금에는 재투자 위험이 있어 듀레이션을 늘려 수익률을 잠글 유인이 있다고 말했습니다. AI 설비투자와 금융시장·실물경제의 연결이 커졌고 AI 성장 둔화가 미국·세계 경제를 약화시킬 수 있다고 경계했습니다. PIMCO는 AI 조달 기회를 선별하되 기업 신용 베타는 스프레드 보상이 부족해 비중축소하고, 유동성·우량채 중심으로 방어적으로 운용한다고 설명했습니다. 공개일은 12월 18일이나 게시시각을 확보하지 못해 24시간 경계일의 신규 판단 증거에서는 제외합니다.",
+      "title_ko": "Ivascyn: 우량채 듀레이션 선호·AI 조달은 선별 접근",
+      "title_original": "High Yields, High Quality: Positioning for 2027",
+      "url": "https://www.pimco.com/be/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Brian Garrett",
+        "Goldman Sachs FICC & Equities",
+        "Stephen Innes",
+        "S&P 500 옵션 딜러"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_add",
+      "event_date": "2026-12-18",
+      "event_key": "spx-record-expiry-gamma-vanna-charm-20261218",
+      "id": "C23",
+      "mechanisms": [
+        "dealer_gamma",
+        "short_covering",
+        "vol_control"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-18",
+      "publisher": "Investing.com · Goldman Sachs 트레이딩데스크 자료 인용",
+      "source_kind": "news",
+      "summary_ko": "Stephen Innes는 Goldman Sachs 파생전략가 Brian Garrett의 데스크 자료를 인용해 12월 31일까지 7,250~7,300 구간에 음의 딜러 감마가 남아 있고, 변동성 하락·시간 경과·투자자의 하방 헤지 수익실현이 딜러 선물 환매수를 촉진했다고 분석했습니다. 만기 명목은 약 7.6조달러, 델타조정 노출은 약 2.6조달러로 제시됐습니다. 공개된 게시시각 16:10의 시간대가 명시되지 않아 경계일 신규 판단 증거에서는 제외하며, Goldman 원문 자체는 접근하지 못한 2차 보도입니다.",
+      "title_ko": "음의 딜러 감마·풋 민감도 하락이 헤지 환매수로 연결됐다는 분석",
+      "title_original": "The $7.6 Trillion Options Expiry Could Fuel Wall Street's Santa Rally",
+      "url": "https://www.investing.com/analysis/the-76-trillion-options-expiry-could-fuel-wall-streets-santa-rally-200693896"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 참여자",
+        "옵션 개인투자자"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-wsb-ai-options-expiry-sentiment-20261218",
+      "id": "C24",
+      "mechanisms": [
+        "crowding",
+        "dealer_gamma",
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-18",
+      "publisher": "Reddit · r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 토론에는 Micron·Nvidia 저가매수와 연말 랠리 기대, 풋 손실, 대규모 만기일 옵션 거래 경계가 동시에 나타났습니다. 작성자의 포지션·규모·체결을 검증할 수 없는 비표본 개인 의견이며 게시시각도 확보하지 못해 community/unverified로 보존하고 모든 판단 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 일일 토론: 반도체 저가매수·풋 손실·만기 경계 혼재",
+      "title_original": "Daily Discussion Thread for December 18, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ynsxeb/daily_discussion_thread_for_december_18_2026/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Hazeltree Data Insights",
+        "700개 이상 글로벌 헤지펀드 표본",
+        "M7 쇼트 투자자"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": "2026-11-30",
+      "event_key": "hazeltree-mag7-short-participation-november-2026",
+      "id": "C25",
+      "mechanisms": [
+        "crowding",
+        "net_exposure",
+        "short_covering"
+      ],
+      "published_at_kst": "2026-12-17T23:35:54+09:00",
+      "published_date": "2026-12-17",
+      "publisher": "Business Insider · Hazeltree Data Insights",
+      "source_kind": "news",
+      "summary_ko": "Hazeltree의 700개 이상 글로벌 펀드 증권금융 표본을 인용한 12월 17일 보도에 따르면 11월 중 Tesla를 제외한 M7 6종목에서 쇼트 보유 펀드 수가 2026년 최고를 기록했습니다. 모든 M7 종목에서 쇼트 참여 펀드 수가 늘었고 Meta·Apple은 큰 폭, Microsoft·Nvidia·Alphabet은 중간 폭 증가로 분류됐습니다. 펀드 수 변화는 쇼트 명목금액이나 전체 헤지펀드의 순노출이 아니며 관측월은 11월입니다.",
+      "title_ko": "Hazeltree 표본: M7 6종목 쇼트 참여 펀드 수 2026년 최고",
+      "title_original": "The number of hedge funds betting against Magnificent 7 stocks hit a 2026 record last month",
+      "url": "https://www.businessinsider.com/hedge-funds-short-magnificent-7-stocks-nvda-tsla-meta-2026-12"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "Ken Tropin",
+        "Graham Capital Management",
+        "글로벌 매크로 헤지펀드"
+      ],
+      "claim_type": "opinion",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-08",
+      "event_key": "graham-tropin-macro-ai-duration-interview-20261208",
+      "id": "C26",
+      "mechanisms": [
+        "rates_credit",
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-17T20:26:00+09:00",
+      "published_date": "2026-12-17",
+      "publisher": "MarketWatch · Goldman Sachs Exchanges 인터뷰 보도",
+      "source_kind": "news",
+      "summary_ko": "12월 17일 공개된 보도에서 Graham Capital Management의 Ken Tropin은 10년물 듀레이션 위험에 대한 약 60bp의 기간 프리미엄이 재정적자 위험을 보상하기에 낮다고 봤습니다. 12월 8일 녹음된 Goldman Sachs 인터뷰 원문에서 그는 위험무위험 금리가 4.5%인 환경에서 AI 설비투자 조달이 불안정하고, 단기 방어수단으로 현금이 매력적이라고 말했습니다. 이는 거시 운용자의 의견이며 Graham의 실제 금리·주식 포지션 규모는 공개되지 않았습니다.",
+      "title_ko": "Graham Capital Tropin: 듀레이션 보상 부족·AI 조달환경 불안정",
+      "title_original": "Bond investors aren't getting paid enough for deficit risks, and the AI debt market is 'shaky,' warns the founder of a $21 billion hedge fund",
+      "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "AI·반도체 투자자",
+        "Nvidia",
+        "옵션·변동성 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_add",
+      "event_date": "2026-12-17",
+      "event_key": "us-equities-broad-tech-rally-close-20261217",
+      "id": "C27",
+      "mechanisms": [
+        "short_covering",
+        "crowding",
+        "net_exposure",
+        "vol_control"
+      ],
+      "published_at_kst": "2026-12-17T19:19:11+09:00",
+      "published_date": "2026-12-17",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 17일 미국장에서 다우 +2.21%, S&P 500 +3.19%, 나스닥 +4.14%로 마감했고 S&P 500 전 업종이 상승했습니다. 기술업종은 5.5%, 필라델피아 반도체지수는 8.7%, Nvidia는 11.9% 올랐습니다. NYSE와 나스닥의 상승 종목 수가 하락 종목의 각각 3.2배와 3.09배였고 VIX는 20.38로 하락했습니다. 과매도 종목 저가매수 관측은 확인되지만 신규 롱과 숏커버의 비중은 분해되지 않습니다.",
+      "title_ko": "미국 전 업종 상승·나스닥 4.14% 급등, 반도체가 주도",
+      "title_original": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 주식 외국인",
+        "한국 기관투자자",
+        "한국 개인투자자",
+        "한국 반도체 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-17",
+      "event_key": "kospi-ai-rebound-institutional-buying-20261217",
+      "id": "C28",
+      "mechanisms": [
+        "fund_flows",
+        "short_covering",
+        "crowding",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-17T16:31:00+09:00",
+      "published_date": "2026-12-17",
+      "publisher": "연합뉴스",
+      "source_kind": "news",
+      "summary_ko": "12월 17일 코스피는 2.26% 오른 5,153.66으로 마감했고 상승 종목이 하락 종목의 약 두 배였습니다. 기관은 8,374억원 순매수했지만 외국인과 개인은 합산 8,590억원 순매도했습니다. 삼성전자 +2.87%, SK하이닉스 +4.08%로 AI·반도체가 반등을 이끌었고 원화는 달러당 1,344.8원으로 5.2원 강세였습니다. 외국인·개인 합산만 공개돼 외국인 단독 및 헤지펀드 단독 수급은 확인되지 않습니다.",
+      "title_ko": "코스피 2.26% 반등, 기관 8,374억원 순매수",
+      "title_original": "(2nd LD) Seoul stocks soar over 2 pct on renewed AI trade optimism",
+      "url": "https://en.yna.co.kr/view/AEN20261217006752320"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Investment Company Institute",
+        "미국 머니마켓펀드 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-16",
+      "event_key": "ici-money-market-assets-week-20261216",
+      "id": "C29",
+      "mechanisms": [
+        "fund_flows",
+        "repo_margin",
+        "rates_credit"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-17",
+      "publisher": "Investment Company Institute",
+      "source_kind": "primary",
+      "summary_ko": "ICI는 12월 16일 종료 주간 머니마켓펀드 자산이 232억2,000만달러 감소한 8조675억7,000만달러라고 발표했습니다. 기관 자산은 266억9,000만달러 줄었고 정부형은 294억4,000만달러 감소한 반면 프라임형은 27억9,000만달러 늘었습니다. ICI는 자산 변화를 순신규현금흐름의 대용치로 설명하지만, 게시시각을 확보하지 못해 24시간 경계일의 평가 근거에서는 제외합니다.",
+      "title_ko": "ICI: 머니마켓펀드 자산 232억달러 감소",
+      "title_original": "Release: Money Market Fund Assets",
+      "url": "https://www.ici.org/research/stats/mmf"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 참여자",
+        "옵션 개인투자자"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-wsb-ai-options-rally-sentiment-20261217",
+      "id": "C30",
+      "mechanisms": [
+        "crowding",
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-17",
+      "publisher": "Reddit · r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 토론에는 프리마켓 급등에 따른 풋 손실 우려, 당일 상승 추세 지속 기대, Micron 실적 뒤 옵션 변동성 경계가 함께 나타났습니다. 작성자의 실제 포지션·거래 규모·손익을 검증할 수 없는 비표본 개인 의견이므로 community/unverified로 유지하고 판단 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 일일 토론: 풋 손실·강세 지속·Micron 변동성 기대가 혼재",
+      "title_original": "Daily Discussion Thread for December 17, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/daily_discussion_thread_for_december_17_2026/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "CFTC",
+        "CME 엔 선물 비상업 거래자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-14",
+      "event_key": "cftc-jpy-noncommercial-futures-20261214",
+      "id": "C31",
+      "mechanisms": [
+        "carry_trade",
+        "net_exposure"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-17",
+      "publisher": "U.S. Commodity Futures Trading Commission",
+      "source_kind": "primary",
+      "summary_ko": "CFTC의 CME 선물 전용 보고서에서 12월 14일 관측 기준 일본 엔 비상업 포지션은 롱 162,402계약, 쇼트 147,624계약으로 순롱 14,778계약이었습니다. 12월 8일 대비 롱은 8,560계약 감소하고 쇼트는 17,219계약 증가해 순롱이 25,779계약 축소됐습니다. 이는 전통적 COT의 비상업 범주이며 헤지펀드·CTA만의 포지션도, 현물·옵션·차입을 포함한 전체 엔 캐리 장부도 아닙니다.",
+      "title_ko": "CFTC 엔 선물: 비상업 포지션 순롱 1만4,778계약으로 축소",
+      "title_original": "CFTC Commitments of Traders Report - CME (Futures Only)",
+      "url": "https://www.cftc.gov/dea/futures/deacmesf.htm"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Ken Tropin",
+        "Graham Capital Management",
+        "글로벌 매크로 헤지펀드"
+      ],
+      "claim_type": "opinion",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-08",
+      "event_key": "graham-tropin-macro-ai-duration-interview-20261208",
+      "id": "C32",
+      "mechanisms": [
+        "rates_credit",
+        "fund_flows"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-17",
+      "publisher": "Goldman Sachs Exchanges",
+      "source_kind": "primary",
+      "summary_ko": "12월 8일 녹음된 공식 전문에서 Ken Tropin은 AI 설비투자 조달을 불안정하다고 보고, 기간 프리미엄이 재정적자 위험을 충분히 보상하지 않으며 단기 방어에는 현금이 매력적이라고 말했습니다. 12월 17일 공개일만 확인돼 경계일 신규 근거가 아닌 이전 맥락으로 보존합니다.",
+      "title_ko": "Graham Capital 공식 인터뷰: AI 조달·듀레이션·현금 방어",
+      "title_original": "Graham Capital on Macro Investing, AI, and Market Volatility",
+      "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/graham-capital-on-macro-investing-ai-and-market-volatility"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "AI·반도체 투자자",
+        "Nvidia",
+        "Micron"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_add",
+      "event_date": "2026-12-16",
+      "event_key": "us-equities-tech-semiconductor-rebound-close-20261216",
+      "id": "C33",
+      "mechanisms": [
+        "crowding",
+        "short_covering",
+        "net_exposure",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-16T20:03:25+09:00",
+      "published_date": "2026-12-16",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 16일 미국장에서 다우 +0.43%, S&P 500 +1.17%, 나스닥 +1.48%로 마감했고 기술업종은 2.5%, 필라델피아 반도체지수는 6% 올랐습니다. Micron +7.9%, Nvidia +3.4%가 반등을 이끌었습니다. 다만 NYSE 상승·하락 종목 수는 1대1에 가까웠고 나스닥 상승 우위도 1.19대1에 그쳤으며 나스닥 52주 신저가는 409개였습니다. 가격 반등에는 저가매수와 숏커버가 함께 있을 수 있으나 헤지펀드 롱·숏 체결을 분해할 수 없습니다.",
+      "title_ko": "미국 기술주·반도체 급반등, 시장폭은 제한적",
+      "title_original": "US stocks rally, powered by tech shares",
+      "url": "https://www.reuters.com/business/us-stocks-rally-powered-by-tech-shares-2026-12-16/"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "pimco",
+        "PIMCO",
+        "Christian Stracke"
+      ],
+      "claim_type": "opinion",
+      "direction": "hedge",
+      "event_date": "2026-12-16",
+      "event_key": "pimco-stracke-fed-credibility-bond-signals-20261216",
+      "id": "C34",
+      "mechanisms": [
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-16T17:02:36+09:00",
+      "published_date": "2026-12-16",
+      "publisher": "Bloomberg TV · 공개 요약 재전문",
+      "source_kind": "news",
+      "summary_ko": "Bloomberg TV 영상의 공개 요약에서 PIMCO 사장 Christian Stracke는 채권 수익률곡선의 형태와 기대인플레이션이 시장이 연준의 신뢰성과 물가 안정 성공 가능성을 인정하고 있음을 보여준다고 말했습니다. 이는 금리·채권시장에 대한 의견이며 PIMCO 전체 장부의 듀레이션·신용 익스포저 수치는 아닙니다. Bloomberg 원영상은 접근하지 못해 공개된 영상 요약에서 확인한 범위만 partial_text로 기록합니다.",
+      "title_ko": "PIMCO Stracke: 수익률곡선·기대인플레이션은 Fed 물가안정 신뢰를 시사",
+      "title_original": "Pimco Says Bonds Signal Confidence in Fed's Inflation Fight",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 주식 외국인",
+        "한국 기관투자자",
+        "한국 개인투자자",
+        "한국 반도체 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-16",
+      "event_key": "kospi-tech-rebound-foreign-selling-close-20261216",
+      "id": "C35",
+      "mechanisms": [
+        "fund_flows",
+        "crowding",
+        "short_covering",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-16T15:51:00+09:00",
+      "published_date": "2026-12-16",
+      "publisher": "연합뉴스",
+      "source_kind": "news",
+      "summary_ko": "12월 16일 코스피는 장중 4,862.12까지 하락한 뒤 0.59% 오른 5,039.69로 마감했습니다. 외국인은 9,418억원, 개인은 1,981억원 순매도했고 기관은 2,156억원 순매수했습니다. 삼성전자 +1.34%, SK하이닉스 +1.82% 등 기술주가 회복했고 원화는 달러당 1,350.0원으로 5.6원 약세였습니다. 반등이 기관·기술주에 집중됐고 외국인 현물 합계는 헤지펀드 단독 포지션이 아닙니다.",
+      "title_ko": "코스피 0.59% 반등, 외국인 순매도는 지속",
+      "title_original": "(LEAD) Seoul shares end tad higher to retain 5,000-point level on tech rebound",
+      "url": "https://en.yna.co.kr/view/AEN20261216006451320"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Goldman Sachs Prime Services",
+        "펀더멘털 롱숏 헤지펀드"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-12",
+      "event_key": "goldman-prime-gross-leverage-tech-selling-week-20261212",
+      "id": "C36",
+      "mechanisms": [
+        "gross_deleveraging",
+        "net_exposure",
+        "crowding",
+        "long_liquidation"
+      ],
+      "published_at_kst": "2026-12-16T06:52:32+09:00",
+      "published_date": "2026-12-16",
+      "publisher": "HedgeCo · Goldman Sachs Prime Services 자료 재보도",
+      "source_kind": "news",
+      "summary_ko": "Goldman Sachs Prime Services 자료를 인용한 공개 보도에 따르면 12월 12일까지 한 주 동안 펀더멘털 롱숏 펀드의 gross leverage는 1년 최저, 베타조정 gross leverage는 3년 최저로 내려갔습니다. 정보기술은 글로벌 순매도 1위였고 고객의 MSCI World 대비 기술주 비중은 11.2%포인트 낮아 1년·5년 기준 3백분위였습니다. 원 Goldman 고객 보고서는 공개 확인하지 못했고, Prime 표본은 전체 헤지펀드 장부가 아닙니다.",
+      "title_ko": "Goldman Prime 재보도: 롱숏 gross leverage 하락·기술주 순매도",
+      "title_original": "Hedge funds slash leverage as tech sell-off intensifies",
+      "url": "https://www.hedgeco.net/news/12/2026/hedge-funds-slash-leverage-as-tech-sell-off-intensifies.html"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 참여자",
+        "옵션 개인투자자"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-wsb-daily-options-sentiment-20261216",
+      "id": "C37",
+      "mechanisms": [
+        "crowding",
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-16",
+      "publisher": "Reddit · r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 토론에는 장 초반 풋 매수, Nvidia 풋, 비관론을 역지표로 본 반등 기대 등 상반된 의견이 함께 나타났습니다. 작성자의 실제 포지션·규모·손익을 검증할 수 없는 비표본 개인 의견이므로 community/unverified로 유지하고 판단 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 일일 토론: 풋 진입과 기술주 반등 기대가 병존",
+      "title_original": "Daily Discussion Thread for December 16, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ym6yfz/daily_discussion_thread_for_december_16_2026/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Hazeltree Data Insights",
+        "700개 이상 글로벌 헤지펀드 표본",
+        "M7 쇼트 투자자"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": "2026-11-30",
+      "event_key": "hazeltree-mag7-short-participation-november-2026",
+      "id": "C38",
+      "mechanisms": [
+        "crowding",
+        "net_exposure",
+        "short_covering"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-16",
+      "publisher": "Hazeltree Data Insights",
+      "source_kind": "primary",
+      "summary_ko": "700개 이상 글로벌 펀드의 익명·집계 증권금융 활동을 바탕으로 11월 롱·숏 혼잡을 산출한 공식 자료입니다. 표본 범위와 방법론을 확인했으며 12월 16일 자료라 신규 창 밖의 동일 사건 맥락으로만 보존합니다.",
+      "title_ko": "Hazeltree 공식 표본: M7 쇼트 참여 확대",
+      "title_original": "Hedge Fund Short Participation in Six Magnificent Seven Stocks Hits 2026 Highs Amid AI Sell-Off, According to Data Insights",
+      "url": "https://hazeltree.com/resource/hedge-fund-short-participation-in-six-magnificent-seven-stocks-hits-2026-highs-amid-ai-sell-off/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "AI·반도체 투자자",
+        "Oracle",
+        "Nvidia"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-15",
+      "event_key": "us-equities-broad-selloff-close-20261215",
+      "id": "C39",
+      "mechanisms": [
+        "crowding",
+        "long_liquidation",
+        "net_exposure",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-15T20:20:46+09:00",
+      "published_date": "2026-12-15",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 15일 미국장에서 다우 -1.62%, S&P 500 -1.30%, 나스닥 -0.87%로 마감했고 S&P 500의 11개 업종이 모두 내렸습니다. Oracle은 9.9% 급등했지만 기술·커뮤니케이션 업종은 약 1% 하락했고 반도체지수는 장중 2.7% 상승을 반납해 0.5% 하락했습니다. NYSE 하락 종목은 상승 종목의 3.2배였고 금융주는 1.6% 하락해 5거래일 연속 약세였습니다. 이는 광범위한 현물 매도 관측이지 헤지펀드의 신규 쇼트·롱 청산 규모 분해는 아닙니다.",
+      "title_ko": "Oracle 급등에도 미국 전 업종 하락, S&P 500 1.30% 하락",
+      "title_original": "Oracle jumps but US stocks close down as energy shares weigh",
+      "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "hartnett",
+        "Michael Hartnett",
+        "BofA Global Research",
+        "글로벌 펀드매니저",
+        "롱숏 헤지펀드"
+      ],
+      "claim_type": "opinion",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-15",
+      "event_key": "bofa-december-fms-hartnett-riskoff-20261215",
+      "id": "C40",
+      "mechanisms": [
+        "net_exposure",
+        "fund_flows",
+        "crowding",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-15T18:23:22+09:00",
+      "published_date": "2026-12-15",
+      "publisher": "Reuters · BofA Global Fund Manager Survey",
+      "source_kind": "news",
+      "summary_ko": "12월 4~10일 161명·운용자산 4,640억달러를 조사한 BofA FMS에서 현금 비중은 3.6%에서 3.5%로 낮아지고 글로벌 주식 배분은 장기 평균보다 1표준편차 높아졌습니다. 반면 롱숏 펀드의 주식 순노출은 2009년 2월 이후 최저로 하락했습니다. Michael Hartnett는 전체 심리가 통상 조정 종료를 알리는 약세 수준과 거리가 있다며 위험축소를 유지했습니다. 반도체 롱은 달러 롱 다음의 과밀 거래였고 AI 버블 35%, AI 하이퍼스케일러 신용사건 34%가 최대 꼬리위험이었습니다. 설문 응답과 롱숏 순노출 표본은 전체 펀드 실재 장부가 아닙니다.",
+      "title_ko": "BofA 12월 FMS: 현금 3.5%·주식 비중 확대에도 Hartnett는 위험축소 유지",
+      "title_original": "Global investors stay bullish in December despite AI fears, BofA survey shows",
+      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 주식 외국인",
+        "한국 기관투자자",
+        "한국 개인투자자",
+        "한국 반도체 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-15",
+      "event_key": "kospi-foreign-selling-ai-rates-20261215",
+      "id": "C41",
+      "mechanisms": [
+        "fund_flows",
+        "long_liquidation",
+        "crowding",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-15T15:37:00+09:00",
+      "published_date": "2026-12-15",
+      "publisher": "연합뉴스",
+      "source_kind": "news",
+      "summary_ko": "12월 15일 코스피는 2.36% 내린 5,010.04로 마감했고 하락 종목이 상승 종목의 약 2.9배였습니다. 외국인은 2조8,000억원을 순매도했고 기관과 개인은 각각 3,015억원, 1조6,900억원 순매수했습니다. AI 투자비용과 미국 추가 금리인상 우려가 배경으로 보도됐습니다. 외국인 현물 합계에는 헤지펀드 외 투자자가 포함되므로 이를 해외 헤지펀드 롱 청산액으로 간주하지 않습니다.",
+      "title_ko": "코스피 2.36% 하락, 외국인 2.8조원 순매도",
+      "title_original": "Seoul shares fall over 2 pct. amid AI, rate woes",
+      "url": "https://en.yna.co.kr/view/AEN20261215006400320"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "BofA 시스템 전략 모델",
+        "CTA",
+        "위험균형 전략",
+        "변동성 목표 전략",
+        "딜러"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-11",
+      "event_key": "bofa-systematic-cta-paths-note-20261211",
+      "id": "C42",
+      "mechanisms": [
+        "cta",
+        "vol_control",
+        "dealer_gamma",
+        "short_covering",
+        "gross_deleveraging"
+      ],
+      "published_at_kst": "2026-12-15T14:21:00+09:00",
+      "published_date": "2026-12-15",
+      "publisher": "Unhidea · BofA 시스템 전략 노트 재전문",
+      "source_kind": "news",
+      "summary_ko": "12월 15일 공개된 BofA 12월 11일자 시스템 전략 노트 재전문은 CTA·위험균형·변동성목표 전략의 합산 글로벌 주식 포지션이 5년 중앙값 아래로 내려갔다고 전했습니다. BofA 단일규칙 모델은 향후 1주 글로벌 주식 흐름을 하락 시 160억달러 매도, 보합 시 50억달러 매도, 상승 시 70억달러 매수로 조건부 추정했고 CTA가 매도 비대칭의 주축이라고 봤습니다. 아시아 시스템 숏은 2022년 극단을 넘어섰으나 시장 상승 시 아시아 숏커버 가능성도 제시했습니다. 12월 10일 S&P 딜러 감마 -22억달러와 최근 5일 평균 장중 감마 -32억달러도 소개했습니다. AI 보조 재전문이며 원 고객노트·모델별 실제 체결은 확인하지 못했습니다.",
+      "title_ko": "BofA 모델 재전문: 느린 CTA도 주식 숏 전환, 하락 경로 매도 비대칭",
+      "title_original": "Bank of America: Slow-moving CTAs join stock market short camp; buy triggers for yen and gold are near",
+      "url": "https://unhidea.com/en/articles/bank-of-america-slow-moving-ctas-join-stock-market-short-e7ee2950"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 참여자",
+        "AI 개인투자자"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-wsb-ai-nvda-sentiment-20261215",
+      "id": "C43",
+      "mechanisms": [
+        "crowding",
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-15",
+      "publisher": "Reddit · r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 토론에는 Nvidia 장기옵션 진입 시점, 회복 기대, 성장 둔화와 규제 위험, 시장 매도 체감에 관한 상반된 댓글이 함께 나타났습니다. 표본화되지 않은 개인 의견이며 작성자의 실제 포지션·거래 규모·손익을 검증할 수 없습니다. community/unverified로 유지하고 평가 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 일일 토론: Nvidia 회복 기대와 추가 하락 우려가 병존",
+      "title_original": "Daily Discussion Thread for December 15, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yldnac/daily_discussion_thread_for_december_15_2026/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "AI·반도체 투자자",
+        "Nvidia"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-14",
+      "event_key": "us-equities-ai-selloff-close-20261214",
+      "id": "C44",
+      "mechanisms": [
+        "crowding",
+        "long_liquidation",
+        "net_exposure",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-14T20:11:30+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 14일 미국장에서 다우 -1.01%, S&P 500 -1.15%, 나스닥 -1.18%로 마감했고 필라델피아 반도체지수는 3.1%, 기술주는 2% 하락했습니다. Nvidia는 3.1% 내렸고 NYSE·나스닥 모두 하락 종목이 상승 종목보다 약 1.9배 많았습니다. 기사에 인용된 자산운용사 관계자는 이를 집중위험 축소와 차익실현을 포함한 재포지셔닝으로 해석했지만, 전체 헤지펀드의 gross/net 또는 신규 쇼트·롱 청산 규모는 공개되지 않았습니다.",
+      "title_ko": "미국 3대 지수 1%대 하락, AI·반도체 우려가 매도 압력 주도",
+      "title_original": "Wall Street indexes fall 1% as AI concerns persist",
+      "url": "https://www.reuters.com/business/us-stock-futures-muted-ai-stocks-steady-after-selloff-2026-12-14/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 주식 외국인",
+        "한국 기관투자자",
+        "한국 개인투자자",
+        "한국 반도체 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-14",
+      "event_key": "kospi-institution-rebound-foreign-selling-20261214",
+      "id": "C45",
+      "mechanisms": [
+        "fund_flows",
+        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-14T15:44:00+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "연합뉴스",
+      "source_kind": "news",
+      "summary_ko": "12월 14일 코스피는 전 거래일 5.36% 급락 뒤 1.32% 오른 5,131.24로 마감했습니다. 기관이 4,283억원 순매수한 반면 외국인과 개인은 각각 9,643억원, 3,922억원 순매도했습니다. SK하이닉스는 2.23% 올랐지만 삼성전자는 0.23% 내렸습니다. 반등은 낙폭과대 매수와 유가 하락 기대가 배경으로 보도됐으며, 해외 헤지펀드의 신규 롱이나 숏커버로 확인된 것은 아닙니다.",
+      "title_ko": "코스피 1.32% 반등했지만 외국인은 9,643억원 순매도",
+      "title_original": "(LEAD) Seoul stocks rebound on tech gains, falling oil prices",
+      "url": "https://en.yna.co.kr/view/AEN20261214006551320?section=economy-finance%2Feconomy"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Financial Stability Board",
+        "국채시장 레버리지 헤지펀드",
+        "프라임브로커·규제당국"
+      ],
+      "claim_type": "opinion",
+      "direction": "hedge",
+      "event_date": "2026-12-14",
+      "event_key": "fsb-nbf-leverage-sovereign-bonds-consultation-20261214",
+      "id": "C46",
+      "mechanisms": [
+        "treasury_basis",
+        "repo_margin",
+        "gross_deleveraging",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-14T15:31:28+09:00",
+      "published_date": "2026-12-14",
+      "publisher": "Reuters · Financial Stability Board",
+      "source_kind": "news",
+      "summary_ko": "FSB는 국채시장에서 거시·상대가치 전략을 쓰는 레버리지 헤지펀드가 유동성을 공급하지만 스트레스를 증폭할 수 있다며, 익스포저·레버리지·차입·차환 위험·유동성·잠재 손실 등 6개 핵심 지표를 중심으로 공통 감시 체계를 제안했습니다. 당국이 2~3년 안에 펀드 공시, 거래저장소, 청산소, 거래소, 프라임브로커 등에서 자료를 모으는 방안을 협의하는 정책 제안입니다. 현재 레포 금리 급등이나 실제 베이시스 포지션 청산이 관측됐다는 보도는 아닙니다.",
+      "title_ko": "FSB, 국채시장 헤지펀드 레버리지 감시 강화를 위한 공통 지표 제안",
+      "title_original": "Global watchdog calls for more oversight of hedge funds",
+      "url": "https://www.reuters.com/business/finance/global-watchdog-calls-more-oversight-hedge-funds-2026-12-14/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 참여자",
+        "AI 개인투자자"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-wsb-ai-tech-red-discussion-20261214",
+      "id": "C47",
+      "mechanisms": [
+        "crowding",
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-14",
+      "publisher": "Reddit · r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 토론 댓글에는 AI·기술주 전반 약세와 특정 AI 종목의 시가총액 확대를 대비시키는 반응이 있었습니다. 이는 표본화되지 않은 개인 의견이며 작성자의 실제 포지션, gross/net, 거래 규모를 확인할 수 없습니다. community/unverified로 유지하고 평가 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 일일 토론: AI·기술주 약세와 개별 AI 종목 쏠림 언급",
+      "title_original": "Daily Discussion Thread for December 14, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "CME 비트코인 선물 레버리지 펀드",
+        "미국 현물 비트코인 ETF 투자자",
+        "CFTC"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "mixed",
+      "event_date": "2026-12-08",
+      "event_key": "cme-bitcoin-leveraged-funds-shorts-20261208",
+      "id": "C48",
+      "mechanisms": [
+        "net_exposure",
+        "fund_flows",
+        "treasury_basis",
+        "other"
+      ],
+      "published_at_kst": "2026-12-13T12:42:21+09:00",
+      "published_date": "2026-12-13",
+      "publisher": "NewsBTC · CFTC CME 자료 소개",
+      "source_kind": "news",
+      "summary_ko": "12월 13일 보도는 12월 8일 관측 CME 표준 비트코인 선물에서 레버리지 펀드가 롱 5,665계약·쇼트 8,353계약을 보유해 순쇼트가 전주 868계약에서 2,688계약으로 늘었다고 전했습니다. 쇼트 2,274계약과 롱 454계약을 모두 추가했지만 쇼트 증가가 더 컸습니다. 미국 현물 비트코인 ETF는 12월 11일 1억9,720만달러 유출에도 주간 5억7,130만달러 순유입이었습니다. 선물 숏은 현물 ETF 롱과 짝지은 베이시스 거래일 수 있고, 관측 종료일이 ETF 흐름보다 3일 빠르므로 이를 방향성 현물 매도나 확정된 베이시스 청산으로 해석하지 않습니다.",
+      "title_ko": "CME 비트코인 레버리지 펀드 순쇼트 확대, ETF 주간 흐름은 순유입",
+      "title_original": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets 게시자",
+        "AI 개인투자자"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-ai-financing-monday-question-20261213",
+      "id": "C49",
+      "mechanisms": [
+        "crowding",
+        "rates_credit"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-13",
+      "publisher": "Reddit · r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "게시자는 AI 기업의 자금수요, 데이터센터 프로젝트 조달 지연, Nvidia 파트너 보증 노출 등을 열거하며 월요일 AI 주식 상승 기대의 근거를 질문했습니다. 글은 투자 판단을 제시한 분석이 아니며 수치의 원출처·작성자 포지션·게시시각을 확인하지 못했습니다. community/unverified로 유지하고 판단 근거에서 제외합니다.",
+      "title_ko": "커뮤니티 질문: AI 자금수요와 조달 지연 속 월요일 상승 기대의 근거",
+      "title_original": "AI Needs More Money Than Ever… So Why Are We Bullish Monday?",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yk1cxf/ai_needs_more_money_than_ever_so_why_are_we/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Goldman Sachs Prime Services",
+        "글로벌 주식 헤지펀드",
+        "미국 TMT 헤지펀드"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "short_cover",
+      "event_date": "2026-12-03",
+      "event_key": "goldman-prime-short-covering-week-ended-20261203",
+      "id": "C50",
+      "mechanisms": [
+        "short_covering",
+        "net_exposure",
+        "gross_deleveraging",
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-12T20:59:00+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "Yahoo Finance · Goldman Sachs Prime Services 소개",
+      "source_kind": "news",
+      "summary_ko": "12월 12일 보도는 Goldman Sachs Prime Services의 12월 3일 종료 주간 자료를 인용해 헤지펀드가 5주 만에 글로벌 주식 순매수로 전환했다고 전했습니다. 숏커버가 롱 매도의 2.7배였고 gross 거래활동은 3주 만에 감소했습니다. net leverage는 1.6%p 상승한 71.4%였으나 최근 1년 8백분위에 머물렀습니다. 미국 TMT는 약 3개월 중 최대 순매수였지만 금융주는 4주 연속 순매도였고 신규 쇼트가 대부분이었습니다. 발표는 새롭지만 관측 종료일이 9일 지연돼 현재 포지션으로 간주하지 않습니다.",
+      "title_ko": "헤지펀드 5주 만에 글로벌 주식 순매수, 주된 동력은 신규 롱 아닌 숏커버",
+      "title_original": "Hedge Funds Resume Global Equity Buying After Five Weeks as Short Covering Drives Inflows",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-resume-global-equity-115900419.html"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Goldman Sachs Prime Services",
+        "글로벌 주식 롱숏 헤지펀드",
+        "아시아 주식 롱숏 헤지펀드",
+        "HFR",
+        "HSBC"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": "2026-11-30",
+      "event_key": "hedge-fund-industry-scorecard-gs-prime-20261212",
+      "id": "C51",
+      "mechanisms": [
+        "gross_deleveraging",
+        "net_exposure",
+        "crowding",
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-12T19:30:45+09:00",
+      "published_date": "2026-12-12",
+      "publisher": "The Dark Side of the Boom · Goldman Sachs/HFR/HSBC 자료 종합",
+      "source_kind": "news",
+      "summary_ko": "12월 12일 공개된 분석은 Goldman Sachs Prime Services 자료를 인용해 11월 글로벌 fundamental long/short 순레버리지가 5.2%p 하락한 44%로 3년·5년 분포의 1백분위, 아시아 전략 순노출은 한 달 새 33.9%p 하락한 약 7%로 각 기간 최저라고 전했습니다. 반면 더 넓은 prime book의 gross leverage는 315.8%로 5년 98백분위였습니다. 글로벌 prime book 순매도는 3개월 연속이며 신규 쇼트가 주도했고 신흥아시아 순매도는 10여년 중 최대였다고 보도했습니다. 서로 다른 표본을 기계적으로 합칠 수 없고 관측은 11월 말 이전이라 현재 장부가 아닙니다.",
+      "title_ko": "헤지펀드 점검: 저순노출·고총레버리지와 아시아 순매도 병존",
+      "title_original": "The Hedge Fund Industry Scorecard",
+      "url": "https://thedarksideoftheboom.substack.com/p/the-hedge-fund-industry-scorecard"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식 투자자",
+        "반도체 투자자",
+        "Nvidia"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-11",
+      "event_key": "reuters-us-stocks-rebound-20261211",
+      "id": "C52",
+      "mechanisms": [
+        "short_covering",
+        "crowding",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-11T19:46:37+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 11일 S&P 500은 0.28%, Nasdaq은 1.09%, 필라델피아 반도체지수는 4.2% 상승해 전일 급락을 일부 되돌렸습니다. 그러나 S&P 500은 주간 3.2%, Nasdaq은 2.5% 하락했고 Nvidia는 주간 8% 넘게 내렸습니다. 거래량은 196.6억주로 20일 평균 211.9억주보다 적었고 NYSE 하락 종목이 상승 종목보다 1.05배 많아 광범위한 위험선호 복귀로 보기는 어렵습니다. 이는 가격·시장폭 관측으로 롱 청산과 숏커버를 직접 분해하지 못합니다.",
+      "title_ko": "미국 기술주 매도 일시 정지: 반도체 4.2% 반등, 주간 낙폭은 지속",
+      "title_original": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "hartnett",
+        "Michael Hartnett",
+        "BofA Global Research",
+        "글로벌 펀드 투자자"
+      ],
+      "claim_type": "opinion",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-11",
+      "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
+      "id": "C53",
+      "mechanisms": [
+        "fund_flows",
+        "crowding",
+        "rates_credit",
+        "net_exposure"
+      ],
+      "published_at_kst": "2026-12-11T18:14:24+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Investing.com · BofA Global Research 소개",
+      "source_kind": "news",
+      "summary_ko": "12월 11일 Michael Hartnett 팀은 주식 하락 추세에도 채권 매수가 약하다며 포지션·이익 전망·정책당국이 모두 약세 신호로 바뀔 때까지 위험축소를 유지한다고 밝혔습니다. 12월 9일까지 표본 흐름은 머니마켓 +193억달러, 글로벌 주식 +99억달러, 채권 +8억달러였지만 액티브 주식펀드는 380억달러가 유출됐습니다. BofA Bull & Bear 지표는 6.5에서 6.1로 하락했고 글로벌 주가지수의 64%가 과매도였으나 역발상 매수 기준 88%에는 못 미쳤습니다. BofA 고객노트 원문이 아닌 전문 보도이며, 실제 헤지펀드 gross/net 장부는 아닙니다.",
+      "title_ko": "Hartnett: 정책당국이 금리인하로 돌아설 때까지 위험축소",
+      "title_original": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "url": "https://www.investing.com/news/stock-market-news/these-9-crowded-quality-havens-are-exposed-to-a-bond-rotation-bofas-hartnett-5081365"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 외국인 투자자",
+        "한국 기관 투자자",
+        "개인 투자자",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-11",
+      "event_key": "yonhap-kospi-ai-funding-crash-20261211",
+      "id": "C54",
+      "mechanisms": [
+        "long_liquidation",
+        "fund_flows",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-11T16:34:00+09:00",
+      "published_date": "2026-12-11",
+      "publisher": "Yonhap News Agency",
+      "source_kind": "news",
+      "summary_ko": "12월 11일 KOSPI는 5,064.32로 5.36% 하락했고 장 초반 프로그램매매가 5분 중단됐습니다. 외국인과 기관은 합계 3.2조원을 순매도하고 개인은 2.4조원을 순매수했습니다. 삼성전자 -5.89%, SK하이닉스 -8.12%로 AI 조달 우려의 한국 반도체 전달이 확인됐습니다. 현물 주체별 합산이며 해외 헤지펀드만의 몫이나 선물·옵션 헤지를 분리하지 못합니다.",
+      "title_ko": "KOSPI 5.36% 급락, 외국인·기관 3.2조원 동반 순매도",
+      "title_original": "(2nd LD) Seoul stocks crash over 5 pct on AI funding fears, Fed rates",
+      "url": "https://en.yna.co.kr/view/AEN20261211005852320?section=k-biz%2Fstocks"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "pimco",
+        "PIMCO",
+        "Tiffany Wilding"
+      ],
+      "claim_type": "opinion",
+      "direction": "hedge",
+      "event_date": "2026-12-09",
+      "event_key": "pimco-wilding-hawkish-fed-peaking-economy-20261209",
+      "id": "C55",
+      "mechanisms": [
+        "rates_credit",
+        "fund_flows",
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-09",
+      "publisher": "PIMCO",
+      "source_kind": "primary",
+      "summary_ko": "이전 자료·게시시각 미확인. Tiffany Wilding은 12월 9일자 공식 글에서 1월 25bp 인상과 3월 추가 인상 위험 뒤 장기 동결을 예상했습니다. AI 인프라 투자는 계속 늘더라도 증가 속도는 둔화되고, 정치·인프라 제약과 금융시장 규율로 2027년 하반기 실제 지출 전환이 늦어질 수 있다고 봤습니다. 이를 인플레이션 압력 완화와 향후 채권금리 하락 가능성으로 연결했습니다. 원문 날짜만 확인되어 현재 24시간 신규 근거가 아닌 문맥으로 분리했습니다.",
+      "title_ko": "PIMCO Wilding: 연준은 더 올릴 수 있지만 AI 성장·인플레이션은 정점 접근",
+      "title_original": "A Hawkish Fed Meets a Peaking Economy?",
+      "url": "https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Citi 포지셔닝 모델",
+        "미국 주식 투자자",
+        "아시아 주식 투자자",
+        "KOSPI 쇼트 투자자"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "short_cover",
+      "event_date": null,
+      "event_key": "citi-global-equity-positioning-short-covering-week-20261208",
+      "id": "C56",
+      "mechanisms": [
+        "short_covering",
+        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-08",
+      "publisher": "Investing.com · Citi 포지셔닝 모델 소개",
+      "source_kind": "news",
+      "summary_ko": "12월 8일 보도에 따르면 Citi 모델은 전주 미국과 아시아의 포지션 개선이 주로 숏커버에서 나왔고 신규 롱 축적은 제한적이었다고 봤습니다. S&P 500 숏커버 약 139억달러, 나스닥 약 100억달러, Russell 2000 약 10억달러로 추정했으며 KOSPI도 상당한 숏커버가 있었지만 약 55억달러의 손실 중인 쇼트북이 남았다고 전했습니다. 이는 Citi 모델 표본의 지연 관측이며 현재 전체 펀드 장부나 12월 14일 체결을 뜻하지 않습니다.",
+      "title_ko": "Citi: 미국·아시아 포지션 개선은 신규 매수보다 숏커버 중심",
+      "title_original": "Stock positioning improves on short covering, but conviction stays weak: Citi",
+      "url": "https://www.investing.com/news/stock-market-news/stock-positioning-improves-on-short-covering-but-conviction-stays-weak-citi-5073157"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "Sophos Alpha",
+        "CTA",
+        "변동성 목표 전략",
+        "주식 롱숏 헤지펀드"
+      ],
+      "claim_type": "opinion",
+      "direction": "risk_add",
+      "event_date": "2026-12-07",
+      "event_key": "sophos-systematic-buying-squeeze-20261207",
+      "id": "C57",
+      "mechanisms": [
+        "net_exposure",
+        "cta",
+        "vol_control",
+        "short_covering",
+        "dealer_gamma"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-07",
+      "publisher": "Sophos Alpha",
+      "source_kind": "news",
+      "summary_ko": "12월 7일 독립 퀀트 리서치 Sophos Alpha는 CTA가 S&P 순쇼트이고 최근 3개월 2,000억달러 이상을 매도한 뒤, 향후 한 달 약 1,000억달러의 시스템 매수 여지가 있다고 추정했습니다. 미국 주식 롱숏 펀드 순노출은 8월 중순 약 58%에서 11월 20일 39%로 낮아졌고, gross는 여전히 높고 롱/숏 비율은 5년 저점이라고 설명했습니다. 이는 자체 모델과 2차 프라임브로커 자료에 기반한 조건부 전망이며 실제 체결 예정액이나 전체 펀드 장부가 아닙니다. 게시시각은 확보하지 못해 경계일 신규 판단 근거로 사용하지 않았습니다.",
+      "title_ko": "독립 모델: CTA·변동성목표 재매수가 저노출 헤지펀드를 압박할 수 있음",
+      "title_original": "How Systematic Buying Could Squeeze Hedge Funds",
+      "url": "https://sophosalpha.substack.com/p/how-systematic-buying-could-squeeze"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "tuteja",
+        "Shawn Tuteja",
+        "Goldman Sachs",
+        "Bloomberg Intelligence"
+      ],
+      "claim_type": "opinion",
+      "direction": "unknown",
+      "event_date": "2026-11-10",
+      "event_key": "bloomberg-volatility-forum-tuteja-20261110",
+      "id": "C58",
+      "mechanisms": [
+        "crowding",
+        "dealer_gamma",
+        "rates_credit",
+        "other"
+      ],
+      "published_at_kst": "2026-12-04T20:45:00+09:00",
+      "published_date": "2026-12-04",
+      "publisher": "Bloomberg FICC Focus · Apple Podcasts",
+      "source_kind": "news",
+      "summary_ko": "이전 자료입니다. 11월 10일 열린 Bloomberg Volatility Forum의 1부가 12월 4일 20:45 KST 공개됐습니다. Shawn Tuteja는 Parallax의 Will Bartlett, UBS의 Maxwell Grinacoff와 함께 AI 투자 테마·주식 분산·정책 불확실성이 자산별 변동성에 미치는 영향을 논의한 패널에 참여했습니다. 공개 페이지에는 패널 주제와 참석자만 있고 Tuteja의 개별 발언 전문·정확한 방향성은 없어 관점 변화는 판단하지 않았습니다.",
+      "title_ko": "이전 자료: Tuteja가 참여한 Bloomberg 변동성 포럼 패널 공개",
+      "title_original": "All Options Considered: Bloomberg Volatility Forum 2026, Part 1",
+      "url": "https://podcasts.apple.com/us/podcast/all-options-considered-bloomberg-volatility-forum-2026/id1589459799?i=1000805690005"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "CEPR",
+        "ECB 연구자",
+        "역외 헤지펀드",
+        "독일 국채 repo 딜러"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-04",
+      "event_key": "cepr-euro-sovereign-repo-hf-20261204",
+      "id": "C59",
+      "mechanisms": [
+        "treasury_basis",
+        "repo_margin",
+        "gross_deleveraging",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-04T09:23:03+09:00",
+      "published_date": "2026-12-04",
+      "publisher": "CEPR · VoxEU",
+      "source_kind": "primary",
+      "summary_ko": "2021~2024 규제자료 연구는 역외 헤지펀드가 독일 국채 repo 수요의 약 80%를 직·간접적으로 차지하며, 현물-선물 상대가치 포지션 때문에 repo 차입비용 변화에 거의 반응하지 않는다고 추정했습니다. 특별성(specialness)이 1% 높아질 때 공공부문은 담보대여를 늘렸고, 2022년에는 현물-선물 베이시스 확대와 헤지펀드 차입이 repo 금리를 ECB 정책금리에서 최대 60bp 벌렸습니다. 이는 12월 4일 공개된 구조 연구이지 2026년 12월의 실시간 레버리지 관측은 아닙니다.",
+      "title_ko": "CEPR: 유럽 국채 현물에는 탄력적, repo 차입에는 비탄력적인 역외 헤지펀드",
+      "title_original": "Elastic in cash, inelastic in repo: Hedge funds in Europe’s sovereign bond and repo markets",
+      "url": "https://cepr.org/voxeu/columns/elastic-cash-inelastic-repo-hedge-funds-europes-sovereign-bond-and-repo-markets"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Citadel Securities",
+        "CTA",
+        "딜러",
+        "변동성 목표 전략"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "short_cover",
+      "event_date": "2026-12-01",
+      "event_key": "citadel-technicals-healing-20261202",
+      "id": "C60",
+      "mechanisms": [
+        "short_covering",
+        "cta",
+        "vol_control",
+        "dealer_gamma"
+      ],
+      "published_at_kst": "2026-12-02T09:00:00+09:00",
+      "published_date": "2026-12-02",
+      "publisher": "Citadel Securities Global Market Intelligence",
+      "source_kind": "primary",
+      "summary_ko": "이전 자료입니다. 12월 2일 Citadel Securities는 자사 모델 기준 CTA가 11월 20일 이후 181억달러를 커버했지만 포지션은 여전히 -2.9표준편차였고, SPX 딜러 감마가 11월 30일 순롱으로 전환했다고 밝혔습니다. 10% 변동성목표 모델의 주식 배분은 10월 15일 96%에서 12월 1일 35%로 줄어 있었으며 변동성 하락 시 재확대 여지가 있다고 봤습니다. 이는 모델·자사 플랫폼 표본이며 전체 펀드의 실재 장부가 아닙니다.",
+      "title_ko": "이전 자료: Citadel Securities는 CTA 쇼트커버와 딜러 롱감마 전환을 관측",
+      "title_original": "December: Technicals are Healing",
+      "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Bank of England",
+        "헤지펀드",
+        "gilt repo 시장 참여자",
+        "프랑스 국채 투자자"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-11-12",
+      "event_key": "boe-fsr-gilt-repo-leverage-20261127",
+      "id": "C61",
+      "mechanisms": [
+        "treasury_basis",
+        "repo_margin",
+        "gross_deleveraging",
+        "rates_credit"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-11-27",
+      "publisher": "Bank of England",
+      "source_kind": "primary",
+      "summary_ko": "이전 자료입니다. Bank of England는 11월 금융안정보고서에서 헤지펀드의 gilt repo 순차입과 선물 포지션이 7월 이후 일부 축소됐지만 역사적으로 높은 수준이라고 평가했습니다. repo 조달은 익일물·1주물에 집중돼 rollover 위험이 있고, 프랑스 국채 충격 때 일부 펀드가 gilt repo도 축소했지만 영국 시장은 질서 있게 작동했습니다. AI 주식 손실의 gilt 시장 전염 가능성도 점검했으나 방향성 AI 노출이 큰 펀드와 큰 gilt repo 포지션의 중첩은 현재 제한적이라고 봤습니다. 관측자료는 주로 10월 30일·11월 12일 기준이며 현재 창의 실시간 포지션이 아닙니다.",
+      "title_ko": "BoE: 헤지펀드 gilt repo 차입은 줄었지만 역사적으로 높고 단기 만기에 집중",
+      "title_original": "Financial Stability Report - November 2026",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "pimco",
+        "PIMCO",
+        "Daniel Ivascyn",
+        "Bloomberg News"
+      ],
+      "claim_type": "opinion",
+      "direction": "hedge",
+      "event_date": "2026-11-24",
+      "event_key": "pimco-ivascyn-ai-disruption-bonds-20261124",
+      "id": "C62",
+      "mechanisms": [
+        "rates_credit",
+        "fund_flows",
+        "other"
+      ],
+      "published_at_kst": "2026-11-24T23:42:53+09:00",
+      "published_date": "2026-11-24",
+      "publisher": "Bloomberg News · Advisor Perspectives 재전문",
+      "source_kind": "news",
+      "summary_ko": "이전 취합 구간의 뒤늦게 검증된 자료입니다. Dan Ivascyn은 AI 자본지출·수익성·산업 교란이 금융경제와 실물경제의 연결을 강화해 성장 충격과 금융사고 위험을 높인다고 말했습니다. PIMCO는 약한 저품질 채권 보유를 2008년 이후 최저로 낮췄고 주요 펀드는 미 국채 5~10년 구간을 소폭 비중확대했습니다. 고품질 채권과 MBS를 유동성 원천으로 삼아 기업·ABS·CMBS 기회를 선별한다는 설명입니다. Bloomberg 인터뷰 재전문이며 게시시각은 후보 RSS에서 11월 24일 23:42:53 KST로 확인됐습니다.",
+      "title_ko": "Ivascyn: AI 금융충격 위험이 국채·고품질 채권의 분산가치를 강화",
+      "title_original": "Pimco’s Ivascyn Says AI Disruption Risk Boosts Bonds’ Appeal",
+      "url": "https://www.advisorperspectives.com/articles/2026/11/24/pimcos-ivascyn-ai-risk-boosts-bonds?topic=income"
+    }
+  ],
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [
+        "C58"
+      ],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "12월 23일 실제 재검색: 최근 24시간 Shawn Tuteja의 AI/M7·옵션·변동성 새 독립 발언 0건. 마지막 확인은 12월 4일 공개된 11월 10일 Bloomberg 변동성 포럼이며 이전 관점입니다."
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [
+        "C16",
+        "C40",
+        "C53"
+      ],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "12월 23일 실제 재검색: 최근 24시간 Michael Hartnett/BofA Flow Show의 새 독립 발언 0건. 12월 18일 마지막 Flow Show와 12월 20일 재해설은 이전 사건이며 새 변화 증거가 아닙니다."
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [
+        "C22",
+        "C34",
+        "C55"
+      ],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "12월 23일 PIMCO 공식·언론을 실제 재검색했으며 Ivascyn/Balls/Wilding 등의 최근 24시간 새 독립 발언 0건. 마지막 검증 관점은 12월 18일 Ivascyn 공식 영상의 우량채 듀레이션·현금 재투자 위험이며 이전 자료입니다."
+    }
+  ],
+  "coverage": [
+    {
+      "name": "Shawn Tuteja",
+      "note": "Goldman·Bloomberg·언론·공개 웹 재검색. 최근 24시간 새 독립 발언 0건.",
+      "status": "checked",
+      "url": "https://www.goldmansachs.com/insights/the-markets/shawn-tuteja-on-bubble-concerns-and-the-ai-trade"
+    },
+    {
+      "name": "Michael Hartnett · BofA Flow Show/FMS",
+      "note": "마지막 Flow Show와 후속 재전송을 분리. 최근 24시간 새 독립 발언 0건.",
+      "status": "checked",
+      "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147"
+    },
+    {
+      "name": "PIMCO · Ivascyn/Balls/Wilding 등",
+      "note": "PIMCO 공식·언론 재검색. 12월 18일 Ivascyn 영상 이후 새 독립 발언 0건.",
+      "status": "checked",
+      "url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027"
+    },
+    {
+      "name": "글로벌 헤지펀드·프라임브로커 gross/net·롱/숏",
+      "note": "Citi 추세추종·퀀트 최대 쇼트와 커버 트리거 보도 확인. 전체 프라임 장부·명목 gross/net은 없음.",
+      "status": "partial",
+      "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461"
+    },
+    {
+      "name": "CTA·변동성 목표·딜러 감마",
+      "note": "Citi CTA 조건부 커버 트리거 확인. 새 딜러 감마·변동성목표 원자료는 미확인; 이전 SpotGamma 모델을 새 관측으로 재사용하지 않음.",
+      "status": "partial",
+      "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461"
+    },
+    {
+      "name": "펀드·ETF 자금흐름",
+      "note": "한국 금융투자·ETF LP와 외국인 7거래일 수급, ETF 순자산 변화를 원문 확인.",
+      "status": "checked",
+      "url": "https://www.mt.co.kr/en/stock/2026/12/22/2026122216091425758"
+    },
+    {
+      "name": "국채 베이시스·레포·마진·엔 캐리",
+      "note": "Reuters·공식·공개 웹 재검색. 새 직접 레포 경색·마진콜·베이시스/엔 캐리 청산 0건.",
+      "status": "checked",
+      "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
+    },
+    {
+      "name": "13F·CFTC 공시",
+      "note": "새 공시를 실시간 포지션처럼 사용하지 않음. 13F 쇼트·현금·대부분 파생 미포함과 COT 관측일·공시 지연 한계 유지.",
+      "status": "checked",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+    },
+    {
+      "name": "한국 직접 전달 경로",
+      "note": "KRX 외국인·금융투자 수급, 반도체 종목, ETF LP 기초자산 거래를 구분해 확인.",
+      "status": "checked",
+      "url": "https://m.ajupress.com/view/20261222170538342"
+    },
+    {
+      "name": "언론·공식 원문",
+      "note": "Reuters·MoneyToday·Aju Press 전문과 MarketWatch 부분 본문 확인. Citi 원 고객 노트는 비공개.",
+      "status": "partial",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+    },
+    {
+      "name": "공개 커뮤니티",
+      "note": "Reddit WSB에서 손실·청산 공포와 반등 베팅 혼재. community/unverified로 분리하고 판단 근거 제외.",
+      "status": "checked",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yqxm7d/daily_discussion_thread_for_december_22_2026/"
+    },
+    {
+      "name": "기사 후보 수집",
+      "note": "원격 discovery/latest.json은 12월 22일 12:50 KST 생성, 후보 9건. CTA 동명이인·주식티커·암호화폐 잡음을 제외했으며 수집 완료와 분석 발행을 분리.",
+      "status": "checked",
+      "url": "https://github.com/33hankei-afk/radar-telegram-reports/blob/main/global-position/discovery/latest.json"
+    }
+  ],
+  "coverage_note": "최근 24시간 게시시각이 확인된 신규 원문 5건을 검증했습니다. 미국·한국 반도체 매도와 한국 외국인 순매도는 실제 관측, Citi CTA 최대 쇼트·커버 트리거는 모델 전망, ETF 금융투자 매수는 LP 기초자산 거래로 분리했습니다. 핵심 3대상의 새 독립 발언은 0건이며 레포·베이시스·마진·엔 캐리의 새 직접 관측도 0건입니다. 원격 후보 9건 수집은 완료됐지만 분석 보고서 발행과는 별개입니다.",
+  "date_kst": "2026-12-23",
+  "entries": [
+    {
+      "access": "full_text",
+      "actors": [
+        "US Congress",
+        "Nvidia",
+        "AMD",
+        "ASML",
+        "Samsung Electronics",
+        "SK hynix"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-22",
+      "event_key": "reuters-chip-bill-supply-chain-20261222",
+      "id": "E01",
+      "mechanisms": [
+        "crowding",
+        "rates_credit",
+        "other"
+      ],
+      "published_at_kst": "2026-12-23T08:04:13+09:00",
+      "published_date": "2026-12-23",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "미 의회가 AI 칩·추적·장비 판매 규제를 광범위하게 강화했고 법안은 대통령 서명을 기다리고 있습니다. Reuters는 장비업체의 중국 서비스 수익과 한국 업체의 중국 공장 라이선스 위험을 짚었습니다. SOX는 5.6%, Nvidia·AMD는 약 5%, KOSPI는 2% 넘게 하락했습니다. 이는 정책·가격 관측이며 헤지펀드의 실제 신규 쇼트 규모는 아닙니다.",
+      "title_ko": "미국 반도체 수출통제 법안이 장비·동맹국 공급망으로 위험을 확장",
+      "title_original": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "url": "https://www.reuters.com/world/china/new-us-chip-bill-threatens-widen-tech-war-pain-suppliers-allies-2026-12-22/"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "Citi equity trading strategy",
+        "Stuart Kaiser",
+        "CTA",
+        "quantitative strategies",
+        "hedge funds"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "mixed",
+      "event_date": "2026-12-22",
+      "event_key": "citi-max-short-cover-triggers-20261222",
+      "id": "E02",
+      "mechanisms": [
+        "cta",
+        "short_covering",
+        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-22T19:13:00+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "MarketWatch",
+      "source_kind": "news",
+      "summary_ko": "공개 본문과 검색 노출 문구에서 Citi 주식 트레이딩 전략은 정돈된 포지셔닝과 낮아진 밸류에이션을 단기 우호 요인으로 봤습니다. 추세추종·퀀트 전략은 미국 주식 ‘max short’로 설명됐고 본격 커버 트리거는 S&P 500 약 2%, Nasdaq 100 약 2.5% 위로 제시됐습니다. 이는 Citi 모델·트레이딩 데스크 판단이며 전체 CTA 실재 장부나 확정 매수액이 아닙니다.",
+      "title_ko": "Citi: 추세추종·퀀트는 미국 주식 최대 쇼트, 커버 트리거는 지수 위쪽",
+      "title_original": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+      "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "US equities",
+        "Nvidia",
+        "AMD",
+        "Broadcom",
+        "semiconductor investors"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-22",
+      "event_key": "reuters-us-chips-selloff-20261222",
+      "id": "E03",
+      "mechanisms": [
+        "crowding",
+        "long_liquidation",
+        "rates_credit"
+      ],
+      "published_at_kst": "2026-12-22T19:12:59+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "S&P 500 -0.42%, Nasdaq -1.08%, SOX -4.6%, Nvidia -4.6%, AMD -5.8%로 마감했습니다. 미국 거래소 거래량은 140.9억주로 20일 평균 195억주보다 적었습니다. 수출통제와 Nvidia 등급 하향이 AI 집중위험을 압박했지만, 낮은 거래량의 가격 반응을 전체 펀드의 포지션 청산으로 등치하지 않습니다.",
+      "title_ko": "미 반도체 매도로 4일 랠리 종료—SOX 4.6%, Nvidia 4.6% 하락",
+      "title_original": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "foreign investors",
+        "Samsung Electronics",
+        "SK hynix",
+        "Korea Exchange"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-22",
+      "event_key": "korea-foreign-semiconductor-selling-20261222",
+      "id": "E04",
+      "mechanisms": [
+        "fund_flows",
+        "long_liquidation",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-22T17:35:00+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "Aju Press",
+      "source_kind": "news",
+      "summary_ko": "KOSPI는 5,173.41로 2.21% 내렸고 외국인은 1조2,200억원을 순매도해 13거래일 연속 매도를 이어갔습니다. SK하이닉스 -5.2%, 삼성전자 -3.6%였습니다. 12월 4~18일 외국인 순매도 12.23조원 중 두 종목이 8.74조원을 차지했고, EWY 분배 추정분을 제외해도 7.85조원으로 보도됐습니다. 외국인 전체를 헤지펀드로 간주하지 않습니다.",
+      "title_ko": "KOSPI 2.21% 하락—외국인 1.22조원 매도와 반도체 집중위험",
+      "title_original": "Seoul's year-end menu widens, chips still the main course",
+      "url": "https://m.ajupress.com/view/20261222170538342"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Korean financial investment firms",
+        "foreign investors",
+        "ETF liquidity providers",
+        "retail ETF investors"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-22",
+      "event_key": "korea-etf-lp-cushion-foreign-selling-20261222",
+      "id": "E05",
+      "mechanisms": [
+        "fund_flows",
+        "vol_control"
+      ],
+      "published_at_kst": "2026-12-22T16:47:00+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "MoneyToday",
+      "source_kind": "news",
+      "summary_ko": "최근 7거래일 금융투자는 3조5,600억원 순매수해 같은 기간 외국인 6조9,740억원 순매도의 약 절반을 흡수했습니다. 국내 주식형 ETF 순자산은 12월 21일 133.15조원으로 일주일간 7.7조원 증가했습니다. 금융투자 매수는 증권사 ETF 유동성공급자의 기초자산 거래가 대부분이므로 독립적인 기관 방향성 매수나 헤지펀드 롱으로 해석하지 않습니다.",
+      "title_ko": "국내 ETF 유입이 외국인 6.97조원 매도의 절반을 완충",
+      "title_original": "'Too cheap' retail investors bet on year-end rebound as ETFs absorb half of foreigners' 7 trillion won sell-off",
+      "url": "https://www.mt.co.kr/en/stock/2026/12/22/2026122216091425758"
+    }
+  ],
+  "generated_at_kst": "2026-12-23T08:19:59+09:00",
+  "producer": "gpt_verified",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-23T08:19:59+09:00",
+  "window_start_kst": "2026-12-22T08:19:59+09:00",
+  "content_sha256": "1f78b232342fbeb76d2bcf81da2e8a80dcc14e833a5761b8aeb7dce82d15a644"
+}
