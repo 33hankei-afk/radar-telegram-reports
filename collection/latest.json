@@ -1,27 +1,24 @@
 {
   "schema": "telegram_collection_status_v1",
-  "request_id": "20261222T215347p0900-daily22",
-  "date_kst": "2026-12-22",
-  "execution_date_kst": "2026-12-22",
-  "status": "partial",
-  "stage": "finished",
-  "started_at_kst": "2026-12-22T21:54:10.228040+09:00",
-  "updated_at_kst": "2026-12-22T21:55:38.754059+09:00",
-  "ended_at_kst": "2026-12-22T21:55:38.754090+09:00",
-  "checked_channels": 59,
-  "verified_full_channels": 57,
-  "verified_posts": 882,
+  "request_id": "20261223T212517p0900-daily23",
+  "date_kst": "2026-12-23",
+  "execution_date_kst": "2026-12-23",
+  "status": "running",
+  "stage": "collecting",
+  "started_at_kst": "2026-12-23T21:25:52.729836+09:00",
+  "updated_at_kst": "2026-12-23T21:26:04.980968+09:00",
+  "ended_at_kst": null,
+  "checked_channels": 4,
+  "verified_full_channels": 4,
+  "verified_posts": 181,
   "searfin_status": "failed",
   "failed_channels": [
-    "searfin",
-    "aetherjapanresearch"
+    "searfin"
   ],
   "errors": [
-    "searfin: public read failed: ValueError: not an approved public channel preview",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "pharmbiohana: #12419: view counter missing/invalid"
+    "searfin: public read failed: ValueError: not an approved public channel preview"
   ],
-  "evidence_path": "collection/snapshots/20261222T215347p0900-daily22.json",
+  "evidence_path": "collection/snapshots/20261223T212517p0900-daily23.json",
   "report_published": false,
-  "status_path": "collection/status/20261222T215347p0900-daily22.json"
+  "status_path": "collection/status/20261223T212517p0900-daily23.json"
 }
