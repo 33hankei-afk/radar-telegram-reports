@@ -1,0 +1,343 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 3,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 6,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2026-12-23",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:9bc4605f791310440fc9ccb9",
+      "id": "D21a6d06143839423",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-23T09:50:17+09:00",
+      "published_date": "2026-12-23",
+      "publisher": "Investing.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Saba Capital sells $281,587 in PIMCO Dynamic Income shares - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHlJSHp4NmZXTWF6aDlYM0VDUC1MYi10VXoxblcwMm8yd0oxamVxejhHVmFWNFo0Z09LTllMbk05MW40WjhfN1A3VnE0NFphWlFwS29MQThWSExUV0treEwwTzZhTTZqbFR0N1Nrcm03ZkdFNVJsSkg1R29TX2RlcnpaRmhpNlNWTEUyOHl4cWlWRTVSVFUyN1VDMjRnVDFKVm1HTWQ4WkRPaFFWZW1zUFZuWmJOLXhqMHdubkFB?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:87a3ccc4d0bc148fe109ab47",
+      "id": "D69d8e89d67aed868",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-23T05:10:01+09:00",
+      "published_date": "2026-12-23",
+      "publisher": "Business Insider",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "PIMCO RAFI Dynamic Multi-Factor Emerging Markets Equity ETF (MFEM) ETF Price and Holdings - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcm1ackh5ZWlhOVlYNVJtR0xYdTAyLWpWREJvM2s1MVB1a2owdVBkb0dJT2JFQmxEbkprZVhyYm1rMGJGSEZPeHVZdThXQmJVdXp1WWpjT2tOV3dvQ1RlRnNYVUlGZVhxVW5uYjFvOHp3SE9zVG0yR1YybjcwTno4Z05FV1VjYWNJTEVmbGpPcFpfQVBMRVJwYi12VDdhMTljc09EQjVvZEFYbW1BbzZiOFpIVzJ2ZmRW?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:91954d13ac03dbb4f9d7ecc9",
+      "id": "Dccb1a9fd887b42f3",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-23T05:01:43+09:00",
+      "published_date": "2026-12-23",
+      "publisher": "Hedge Fund Alpha",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "This Billion-Dollar Hedge Fund Manager Produces Alpha By Trading Just Indices - Hedge Fund Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZW5LemZTTDdtdjBQTVczUUR5bjl1ZFhrTFZVY2FhM2U1Q2hDdkpSeVJpc1pnRFQ4VW15Q0RlZEY4QktkOU5aRGxzNzM2WkZGd2FBUTlBUEdEZnB3ZlAwQ20wdm5MZVlYTGFVLVNvbUY0MHQxVEMtcWpudkVzOUpRWnUwLVdWX2lkRXc?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:f43d7d456d317e7e723f34a8",
+      "id": "D9360c34d4fcda2b6",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-22T21:10:31+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "Billionaires.Africa",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "American hedge fund billionaire Dan Loeb lifts SpaceX stake fivefold to $149 million - Billionaires.Africa",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdlFMeWQwVHlkemZVcWxrc19JOUlFQ0RBU1ZrTXUwMzdCdFlranRKdGx1bW5BaWZQRmFIQnFuTkEtclNDSW43VUpURXJFRVZ0XzhlM3lPSkp5Z29fX1pzc0hkVV8tV2VsTWNrYlhNengwOXhTVmNJUzAtUVZIeTJyX1dmanZfX3BaMy1HQTFlaGwwSnFmdGdyZHZkWC1JcFpoY01GdVBrUkZ1YnZKWlV5cmliX3N4bVFXQmpfSENGdUdCQUNjTlE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:44e345eebcb5f52758ccb57e",
+      "id": "D04b7dafc77f56df6",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-22T17:26:46+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "Billionaires.Africa",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge fund billionaire John Paulson sells Manhattan's Princeton Club building for $29.5 million - Billionaires.Africa",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUHc2VWw2d1Jid1k2blBWWWhCdFlHaGkzVnpWbkxLeUtGRGxoQ1JIWkp1MjNMQ1FzUU9jQTZyQ1p0R0pXbGJqQ1JkUzVNcXRmZHpTTXpOVFZ5WklqRUFaX29qNDZTcE9xRUh4MUYxVVVqS0VfQTM0RjFqNlhhTjBpM00xd0cwUmRvckJnd19hdXZyY0FzZXRyUU0zaTR3SHJqa3U3STRWamVCN0VzOXVhei1mT1VfNXVJUEpCbkEySktLUDNpY1c2b1IydXpyc3FuNGRR?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:5c2af683bc158cf7715ed032",
+      "id": "Db46fbd37ce7cf70a",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-23T10:19:00+09:00",
+      "published_date": "2026-12-23",
+      "publisher": "Yahoo Finance",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWGJIcTM3blpLN3pUaUtCTU5qTlN6ZFdrYWhiLXEtelE2U095a1ZHLVFIZmhMUGIwcjMxdEZoU2l4QVpTVmQ3LWFhQ2JHNElfSmc4QVlja1lraDFBMnNNblNEc2NGUVBYUFJ1QUkyd1dSVl9QR0x0aHI3VlJTU0tLSXNvRVY3aXhGeFhZZw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:cac41c18c48914e919f7a177",
+      "id": "D8f43671ea45cb1c9",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-22T22:37:20+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "Freedom Broker",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Freedom is counting on a Christmas rally driven by short covering - Freedom Broker",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWczbGNFUDhOTTNYSk1XdjZFZy1Mb0Y3X2VpSUFhMTZUdEhGZ0pJZzBTY3k0YUlYZmJtRkdmNHlPOXBNVmRQQ3o4UVdWX3BickVCRHdnWWVhcWc3Znl3dHVqXzFoU1pSX2p5NjhJM0R6NllVaGJKbGE0RlZDSTQteVdlcGNULUFORWZPVjJDZVI2TmxPd1ZqTkE2MkVxZUlYMnk3Qi13?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:fdf3f234789d650fd7314441",
+      "id": "D0e6ce4df2a5ba924",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-23T02:40:30+09:00",
+      "published_date": "2026-12-23",
+      "publisher": "TradingView",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Centaurus Energy Inc. Market Cap – TSXV:CTA - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42YUx0UWxOanQ5ZDc1WDN0QW1CQWlVdGJBNjI3UlRBTGpiVTFjOHI2THBwLVpfWEJER3RDcV9XVUpYQzhQRlBrcDJCeGlSc0JtTzFaeXhBbEVYTmZzdHlLS1lZRjh6WUJWdEJxVGdxR1E2bnc2TlE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:3185f5390cf8e7a54fcf796a",
+      "id": "Da46b02da1c59f6b5",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-23T02:42:00+09:00",
+      "published_date": "2026-12-23",
+      "publisher": "Kalkine",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Could Short Covering Keep Xerox (NASDAQ:XRX) Above USD 1 After Its 8.88% Gain? - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS3U4SUFWekY1c1cxdWpCSUk0b1N3RXNIdEowVHg5eTlBQWc5RUR2TnQzYWxEQW5xcFlOSW9BYnFYb2l2UW1kaWlPNHpkNEdwRzYzQUxha2dPVmtBVXhoVG9mSjB6WVRmWl9VdkJ1M0Z4elNYZ0VVX0pzNkZGTGZzNWVva3hZQjNWMG1RR0VzVmJDeFhTTm5PQkxqMTZnRzUyTTB4bVdUU1p1LU1GODFBeg?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:1db270bd70e67beb0305e8c0",
+      "id": "D50a790ff5d446e68",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-22T20:15:50+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "Investing.com India",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Citi’s Chew says bearish exposure remains elevated despite short covering By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc19qdXI3eEpXenhGTU94cFZ6V29FTGZfX1hVSWdaSDNGOGIzbXRZd184YTVjb3BZdUxpVzFJSy1LTERSUmZUQ3FoWFYyVHkxUUpEY192QlBvbTZQbEhDUUhNOFlNTzZZZEJ3UVZtY0pwdzBfQWlBY3diWVIxcEpGM21obEJZTjR5dlM4LXpLY0hDd2pLNV9tVnc2Nzk4WjdmcERna1BCLXNVVHlseElidG1pM1UxVU1aS1JMem01bUxOOTF2SFpr?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:c483634b333926fc9d9832c2",
+      "id": "D733ef6330be559e9",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-22T12:57:00+09:00",
+      "published_date": "2026-12-22",
+      "publisher": "Kalkine Media",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "ASX 200 PLS Group Rebounds on Short Covering and Futures (ASX:PLS) - Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlhrR3FDWEJfQk5COFN1MVQzcjlTSUxpR29qWU11c1dKeDFIb1A1SUh0T1F4Q0RwaXBjTWx2R2tYR05Td2ZIUjJNMkdYWTJTaUZmMnhtN1JUSkJRSUc0WWo3VHJwR1hDY19jOFBOTXVRbEhaZF9rOXN0Sk1JWEtmc05TT1VLeTIta3hxOWppUXdOaDVRR1YyanhKVV9uRDNnNVR3NVpkelVWdw?oc=5"
+    }
+  ],
+  "generated_at_kst": "2026-12-23T12:16:06.362603+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2026-12-23T12:16:06.362603+09:00",
+  "window_start_kst": "2026-12-22T12:16:06.362603+09:00",
+  "content_sha256": "c446c410bd134b65bf6878d38206ed9cccdf3ca6844ed1c9a41382a98b53e9ae"
+}
