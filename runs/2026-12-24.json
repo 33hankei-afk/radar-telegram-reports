@@ -1,18 +1,25 @@
 {
   "date_kst": "2026-12-24",
   "status": "running",
-  "stage": "started",
+  "stage": "collecting",
   "attempt": 1,
   "started_at_kst": "2026-12-24T21:13:17+09:00",
-  "updated_at_kst": "2026-12-24T21:13:36+09:00",
+  "updated_at_kst": "2026-12-24T21:14:14+09:00",
   "ended_at_kst": null,
-  "verified_posts": 0,
-  "checked_channels": 0,
-  "verified_full_channels": 0,
-  "failed_channels": [],
+  "verified_posts": 188,
+  "checked_channels": 4,
+  "verified_full_channels": 4,
+  "failed_channels": [
+    "searfin"
+  ],
   "published_paths": [],
-  "errors": [],
+  "errors": [
+    "searfin: public read failed: ValueError: not an approved public channel preview"
+  ],
   "history": [],
   "collection_request_id": "20261224T211334p0900-daily24",
-  "collection_request_commit": "33fe93540a2125eea264a16cb1e47bbeacc75e4d"
+  "collection_request_commit": "33fe93540a2125eea264a16cb1e47bbeacc75e4d",
+  "searfin_status": "failed",
+  "collection_source_status": "running",
+  "collection_workflow_run_id": 51582644278
 }
