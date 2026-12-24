@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-24",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "attempt": 1,
   "started_at_kst": "2026-12-24T21:13:17+09:00",
-  "updated_at_kst": "2026-12-24T21:15:27+09:00",
+  "updated_at_kst": "2026-12-24T21:17:01+09:00",
   "ended_at_kst": null,
   "verified_posts": 744,
   "checked_channels": 59,
@@ -16,12 +16,42 @@
   "published_paths": [],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "249 image or attachment posts not reviewed"
   ],
   "history": [],
   "collection_request_id": "20261224T211334p0900-daily24",
   "collection_request_commit": "33fe93540a2125eea264a16cb1e47bbeacc75e4d",
   "searfin_status": "failed",
   "collection_source_status": "partial",
-  "collection_workflow_run_id": 51582644278
+  "collection_workflow_run_id": 51582644278,
+  "collection_artifact": {
+    "id": 17766117665,
+    "name": "telegram-public-originals-51582644278",
+    "digest": "sha256:e1870367f9d2a1917d8232b6edd372f1db5808767747a75aa8fbc83f9ffdff1f"
+  },
+  "report_summary": {
+    "posts": 744,
+    "entries": 264,
+    "top20": 20,
+    "related": 251,
+    "themes": {
+      "T1": 7,
+      "T2": 0,
+      "T3": 0,
+      "T4": 22,
+      "T5": 19,
+      "OTHER": 203
+    },
+    "full": 58,
+    "failed": [
+      "aetherjapanresearch"
+    ],
+    "unprocessed": 0,
+    "media_review": 249,
+    "json_bytes": 280355,
+    "md_bytes": 144076
+  },
+  "early_report_note": "Early snapshot existed, but full source and report validation completed after collection.",
+  "publication_results": {}
 }
