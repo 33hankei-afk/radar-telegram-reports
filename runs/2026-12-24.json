@@ -4,7 +4,7 @@
   "stage": "publishing",
   "attempt": 1,
   "started_at_kst": "2026-12-24T21:13:17+09:00",
-  "updated_at_kst": "2026-12-24T21:17:01+09:00",
+  "updated_at_kst": "2026-12-24T21:17:06+09:00",
   "ended_at_kst": null,
   "verified_posts": 744,
   "checked_channels": 59,
@@ -13,7 +13,9 @@
     "searfin",
     "aetherjapanresearch"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-24.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
@@ -53,5 +55,10 @@
     "md_bytes": 144076
   },
   "early_report_note": "Early snapshot existed, but full source and report validation completed after collection.",
-  "publication_results": {}
+  "publication_results": {
+    "reports/2026-12-24.json": {
+      "success": true,
+      "commit_sha": "8a99e261b835447d311cf82ca1dd17d297f753c6"
+    }
+  }
 }
