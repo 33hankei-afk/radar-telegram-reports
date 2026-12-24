@@ -4,11 +4,11 @@
   "stage": "collecting",
   "attempt": 1,
   "started_at_kst": "2026-12-24T21:13:17+09:00",
-  "updated_at_kst": "2026-12-24T21:15:03+09:00",
+  "updated_at_kst": "2026-12-24T21:15:15+09:00",
   "ended_at_kst": null,
-  "verified_posts": 586,
-  "checked_channels": 44,
-  "verified_full_channels": 43,
+  "verified_posts": 681,
+  "checked_channels": 54,
+  "verified_full_channels": 53,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
