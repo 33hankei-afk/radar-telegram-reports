@@ -4,7 +4,7 @@
   "stage": "started",
   "attempt": 1,
   "started_at_kst": "2026-12-24T21:13:17+09:00",
-  "updated_at_kst": "2026-12-24T21:13:17+09:00",
+  "updated_at_kst": "2026-12-24T21:13:36+09:00",
   "ended_at_kst": null,
   "verified_posts": 0,
   "checked_channels": 0,
@@ -12,5 +12,7 @@
   "failed_channels": [],
   "published_paths": [],
   "errors": [],
-  "history": []
+  "history": [],
+  "collection_request_id": "20261224T211334p0900-daily24",
+  "collection_request_commit": "33fe93540a2125eea264a16cb1e47bbeacc75e4d"
 }
