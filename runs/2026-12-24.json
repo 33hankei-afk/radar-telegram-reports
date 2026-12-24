@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-24",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "attempt": 1,
   "started_at_kst": "2026-12-24T21:13:17+09:00",
-  "updated_at_kst": "2026-12-24T21:17:18+09:00",
+  "updated_at_kst": "2026-12-24T21:17:20+09:00",
   "ended_at_kst": null,
   "verified_posts": 744,
   "checked_channels": 59,
@@ -75,5 +75,8 @@
       "success": true,
       "commit_sha": "591b40f09274a6bac9ee6ef5a5d4b52cae09d9d2"
     }
+  },
+  "verification": {
+    "remote_reread_started_at_kst": "2026-12-24T21:17:20+09:00"
   }
 }
