@@ -4,7 +4,7 @@
   "stage": "publishing",
   "attempt": 1,
   "started_at_kst": "2026-12-25T21:50:52+09:00",
-  "updated_at_kst": "2026-12-25T21:55:19+09:00",
+  "updated_at_kst": "2026-12-25T21:55:23+09:00",
   "ended_at_kst": null,
   "verified_posts": 182,
   "checked_channels": 34,
@@ -146,6 +146,10 @@
     "reports/2026-12-25.md": {
       "success": true,
       "commit_sha": "da7d81ca6777013cfbe1b96c8843e2968faf0236"
+    },
+    "latest.md": {
+      "success": true,
+      "commit_sha": "6072b2af679c922e1b6fb335a22f5cfc59200ecc"
     }
   }
 }
