@@ -4,7 +4,7 @@
   "stage": "collecting",
   "attempt": 1,
   "started_at_kst": "2026-12-25T21:50:52+09:00",
-  "updated_at_kst": "2026-12-25T21:52:41+09:00",
+  "updated_at_kst": "2026-12-25T21:53:04+09:00",
   "ended_at_kst": null,
   "verified_posts": 182,
   "checked_channels": 34,
@@ -56,7 +56,12 @@
   "collection_retry": {
     "id": "20261225T215240p0900-retry25",
     "commit": "e8e9fa8eb56d23cb6c327d1ef722611a5fc3187b",
-    "requested_at_kst": "2026-12-25T21:52:40+09:00"
+    "requested_at_kst": "2026-12-25T21:52:40+09:00",
+    "checked_channels": 4,
+    "verified_full_channels": 4,
+    "verified_posts": 42,
+    "status": "running",
+    "workflow_run_id": 51788043375
   },
   "initial_collection": {
     "schema": "telegram_collection_status_v1",
