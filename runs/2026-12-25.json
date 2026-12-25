@@ -1,11 +1,11 @@
 {
   "date_kst": "2026-12-25",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "attempt": 1,
   "started_at_kst": "2026-12-25T21:50:52+09:00",
-  "updated_at_kst": "2026-12-25T21:55:29+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-25T21:55:50+09:00",
+  "ended_at_kst": "2026-12-25T21:55:50+09:00",
   "verified_posts": 182,
   "checked_channels": 34,
   "verified_full_channels": 33,
@@ -167,6 +167,9 @@
       "reports/2026-12-25.md": "c7dd9022e2fbae9f2a64d8831e303e4c1c56e250",
       "latest.md": "c7dd9022e2fbae9f2a64d8831e303e4c1c56e250",
       "latest.json": "56f2152fa2da18a9a94d0e61b837c7f36e3dc478"
-    }
-  }
+    },
+    "ci_status": "success",
+    "ci_run_id": 51788366939
+  },
+  "completion_note": "Published validated partial coverage: 34 fixed channels checked, 33 fully verified, 25 unprocessed, 182 verified posts. Initial collector stopped with checkpoint HTTPError; one retry stopped with checkpoint ValueError after 4 fixed channels. Selected broader initial artifact. SEARFin and aetherjapanresearch public previews unavailable in collector and public web. Missing revisions not confirmed absent."
 }
