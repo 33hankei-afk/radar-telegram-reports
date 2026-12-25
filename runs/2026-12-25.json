@@ -4,7 +4,7 @@
   "stage": "publishing",
   "attempt": 1,
   "started_at_kst": "2026-12-25T21:50:52+09:00",
-  "updated_at_kst": "2026-12-25T21:51:58+09:00",
+  "updated_at_kst": "2026-12-25T21:52:01+09:00",
   "ended_at_kst": null,
   "verified_posts": 135,
   "checked_channels": 24,
@@ -14,7 +14,8 @@
     "aetherjapanresearch"
   ],
   "published_paths": [
-    "reports/2026-12-25.json"
+    "reports/2026-12-25.json",
+    "reports/2026-12-25.md"
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
@@ -33,6 +34,10 @@
       "reports/2026-12-25.json": {
         "success": true,
         "commit_sha": "0e8052d020763179852ee90e7de43e4229fa9bb0"
+      },
+      "reports/2026-12-25.md": {
+        "success": true,
+        "commit_sha": "ac6570df88e8a99331ae2a38ec6c2ca0bdffc591"
       }
     }
   }
