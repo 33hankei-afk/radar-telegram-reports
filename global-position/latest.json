@@ -6,64 +6,252 @@
         "C01"
       ],
       "evidence_ids": [
-        "E01",
-        "E03"
-      ],
-      "label": "대형 AI 혼조, 펀드 노출 재확대는 미확인",
-      "limitations": [
-        "모건스탠리 인용은 과거 비교 표본으로 은행 원노트·게시 시간대 미확인, 판단 근거 미사용.",
-        "주가 움직임과 헤지펀드 순·총노출을 구분합니다."
-      ],
-      "summary": "전일의 미국 반도체 반등 이후 엔비디아는 올랐지만 마벨은 하락했고 SOX는 주간 하락했습니다. 장초 메모리 약세 해설도 있었으며 당일 포지션 회복을 증명하지 못합니다."
-    },
-    "korea_path": {
-      "confidence": "중간",
-      "counter_ids": [
         "E01"
       ],
-      "evidence_ids": [
-        "E04"
-      ],
-      "label": "기관 방어 지속, 외국인 추격 매수는 미확인",
+      "label": "일본 반도체주 약세, 펀드 AI 노출 변화 미확인",
       "limitations": [
-        "한국장 마감 뒤 미국 단축장 마감은 이미 끝난 한국장 수급의 원인으로 삼지 않았습니다.",
-        "국내 외국인 계정은 글로벌 헤지펀드만을 가리키지 않습니다."
+        "주가 약세를 신규 쇼트나 롱 청산으로 분류하지 않습니다.",
+        "당일 프라임 계정과 옵션 헤지 분해가 없습니다."
       ],
-      "summary": "코스피는 소폭 상승했지만 외국인·개인은 순매도였고 하락 종목 수가 더 많았습니다. 기관 매수가 받쳤으나 삼성전자와 SK하이닉스 수익률도 엇갈렸습니다. 미국 휴전 거래와 지수 강세의 후속 전달은 다음 개장 시 조건부입니다."
+      "summary": "도쿄일렉트론·어드반테스트의 약세는 관측됐으나 전일 미국 AI 종목은 혼조였습니다. 이전 모건스탠리 재인용만으로 오늘의 순·총노출이나 매도 방식을 판정하지 않습니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [
+        "C04"
+      ],
+      "evidence_ids": [
+        "E01"
+      ],
+      "label": "한국 휴장, 다음 개장에 반도체·환율 조건부",
+      "limitations": [
+        "한국장 현물·선물 및 외국인 계정별 신규 수급이 없습니다.",
+        "전일 기관 순매수를 다음 개장으로 외삽하지 않습니다."
+      ],
+      "summary": "새 한국 현물 수급은 없습니다. 일본 장비주 약세가 이어지고 환율이 불리하게 움직이면 국내 반도체에 부담이 될 수 있으나, 전일 국내 기관 순매수는 반대 맥락입니다."
     },
     "liquidity": {
-      "confidence": "중간",
+      "confidence": "낮음",
       "counter_ids": [
-        "C03"
+        "C02"
       ],
       "evidence_ids": [
+        "E03",
         "E02"
       ],
-      "label": "익일물 레포 소폭 상승, 조달 경색은 미확인",
+      "label": "일본 물가가 금리 변수, 실제 조달 경색 미확인",
       "limitations": [
-        "관측일은 12월 23일이고 공개 갱신일은 24일입니다.",
-        "국채 베이시스와 펀드별 차입 조건은 관측하지 못했습니다."
+        "SOFR 4.19%는 직전 공개된 23일 관측치입니다.",
+        "도쿄 CPI와 단일 환율 수준은 조달 스트레스의 직접 증거가 아닙니다."
       ],
-      "summary": "SOFR이 전일 4.17%에서 4.19%로 2bp 상승했습니다. 연말 기일물·개별 펀드 헤어컷과 별개여서 익일물 한 점으로 결제 스트레스·마진콜·엔 캐리 청산을 판단하지 않습니다."
+      "summary": "도쿄 근원 CPI는 3.1%이나 시장 예상보다 낮았습니다. 달러·엔 161.96엔 부근은 가격 관측입니다. 연말 레포·마진·국채 베이시스나 캐리 거래 실제 청산은 확인되지 않았습니다."
     },
     "pressure": {
       "confidence": "낮음",
       "counter_ids": [
-        "E04"
+        "C01"
       ],
       "evidence_ids": [
         "E01"
       ],
-      "label": "단축장 지수 상승, 포지션성 매수 우세는 미확인",
+      "label": "일본은 약세, 글로벌 펀드 방향 미확인",
       "limitations": [
-        "총거래량과 통상 거래일 평균은 세션 길이가 다릅니다.",
-        "현물 가격만으로 롱과 쇼트커버의 거래 기여를 나눌 수 없습니다."
+        "일본 가격은 글로벌 롱·숏 장부가 아닙니다.",
+        "반대 근거의 미국 성탄절 전 단축장은 이전 거래일입니다."
       ],
-      "summary": "미국 지수 상승이 이어졌고 한국 기관 역시 순매수했지만, 단축 거래로 거래량 해석에 한계가 있고 한국의 하락 종목이 더 많았습니다. 새 펀드 매수 압력이나 실제 쇼트커버는 확인되지 않았습니다."
+      "summary": "미국·한국 휴장으로 전일 강세를 오늘 신규 매수로 볼 수 없습니다. 개장한 일본 현물은 하락했으나, 글로벌 압력이나 펀드 실재 매매 방향을 단정할 자료는 없습니다."
     }
   },
   "complete": true,
   "context_entries": [
+    {
+      "access": "full_text",
+      "actors": [
+        "미국 주식시장",
+        "Nvidia",
+        "Marvell Technology"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "risk_add",
+      "event_date": "2026-12-24",
+      "event_key": "us-market-close-20261224",
+      "id": "C01",
+      "mechanisms": [
+        "crowding",
+        "other"
+      ],
+      "published_at_kst": "2026-12-25T03:02:00+09:00",
+      "published_date": "2026-12-25",
+      "publisher": "Reuters / MarketScreener",
+      "source_kind": "news",
+      "summary_ko": "미·중 휴전 연장 보도 속 S&P 500 +0.71%, 나스닥 +0.63%, 다우 +0.86%. 거래량은 104.2억주로 최근 20거래일 평균 186억주보다 적었지만 이날 거래시간도 짧았습니다. 엔비디아 +0.7%, 마벨 -2.4%, 필라델피아 반도체지수는 주간 -4.4%. 지수 상승은 롱 확대나 쇼트커버 체결을 직접 증명하지 않습니다.",
+      "title_ko": "미국 성탄절 전 단축장 상승, AI 종목은 혼조",
+      "title_original": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "url": "https://sa.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-trade-optimism-megacap-gains-ce7959dbdb8df321"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "FRED",
+        "Federal Reserve Bank of New York"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-23",
+      "event_key": "sofr-20261223",
+      "id": "C02",
+      "mechanisms": [
+        "repo_margin"
+      ],
+      "published_at_kst": "2026-12-24T22:02:00+09:00",
+      "published_date": "2026-12-24",
+      "publisher": "FRED / Federal Reserve Bank of New York",
+      "source_kind": "primary",
+      "summary_ko": "뉴욕연은 원천 자료의 FRED 갱신 기준입니다. 거래 관측일 12월 23일 SOFR은 4.19%로 22일 4.17%에서 2bp 올랐습니다. 국채 담보 익일물 중앙값 변동으로, 펀드별 조달 스트레스나 베이시스 강제청산을 보여주지 않습니다.",
+      "title_ko": "12월 23일 SOFR 4.19%, 전일 대비 2bp 상승",
+      "title_original": "Secured Overnight Financing Rate (SOFR)",
+      "url": "https://fred.stlouisfed.org/series/SOFR/query/131878292"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Charles Schwab"
+      ],
+      "claim_type": "opinion",
+      "direction": "mixed",
+      "event_date": "2026-12-24",
+      "event_key": "schwab-holiday-open-20261224",
+      "id": "C03",
+      "mechanisms": [
+        "crowding",
+        "other"
+      ],
+      "published_at_kst": "2026-12-24T23:27:00+09:00",
+      "published_date": "2026-12-24",
+      "publisher": "Charles Schwab",
+      "source_kind": "primary",
+      "summary_ko": "미 동부 오전 9:27 기준 시장 메모는 휴전 연장과 단축장 거래를 짚었습니다. 개장 초 메모리주를 포함한 다수 반도체·AI 종목이 약했고, 무역 휴전과 별개로 칩 수출 통제 불확실성이 남는다고 설명했습니다. 개장 관측 및 해설이며 마감 수치·프라임 장부가 아닙니다.",
+      "title_ko": "슈왑: 휴전 연장에도 개장 초 다수 AI·반도체주 약세",
+      "title_original": "Stocks Up in Shortened Session After Trade Truce",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open?cmp=em-YQT"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "한국 기관",
+        "외국인 및 개인 투자자",
+        "Samsung Electronics",
+        "SK hynix"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-24",
+      "event_key": "kospi-close-20261224",
+      "id": "C04",
+      "mechanisms": [
+        "fund_flows"
+      ],
+      "published_at_kst": "2026-12-24T16:28:00+09:00",
+      "published_date": "2026-12-24",
+      "publisher": "Yonhap News Agency",
+      "source_kind": "news",
+      "summary_ko": "코스피 5,246.43(+0.44%), 코스닥 약세. 연합뉴스 집계 기관 1.54조원 순매수, 외국인·개인 합산 1.59조원 순매도. 상승 368개보다 하락 488개가 많았고, 삼성전자 +1.60%, SK하이닉스 +0.08%. 원/달러 1,335.4원. 지수 상승과 종목 폭, 투자자별 수급이 달랐습니다.",
+      "title_ko": "코스피 +0.44%…기관 순매수가 외국인·개인 매도를 맞받아",
+      "title_original": "(2nd LD) Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions",
+      "url": "https://en.yna.co.kr/view/AEN20261224005652320?section=k-biz/stocks"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "헤지펀드"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "morgan-stanley-prime-year-end-2026",
+      "id": "C05",
+      "mechanisms": [
+        "net_exposure"
+      ],
+      "published_at_kst": "2026-12-24T10:01:00+09:00",
+      "published_date": "2026-12-24",
+      "publisher": "TokenPost",
+      "source_kind": "news",
+      "summary_ko": "제목 기반 요약 · 본문 미확인. 헤지펀드 메모리주 노출 축소와 연간 수익률 2.2%를 다룬 제목입니다. RSS 게시시각만 확인했고, 본문과 표본·기준일은 검증하지 못해 평가 근거로 쓰지 않습니다.",
+      "title_ko": "헤지펀드가 메모리주 노출을 줄였다는 제목의 보도",
+      "title_original": "Hedge Funds Cut Memory Chip Exposure as Annual Returns Reach 2.2%",
+      "url": "https://www.tokenpost.com/news/investing/81611"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "Morgan Stanley Prime Brokerage",
+        "헤지펀드 표본"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": null,
+      "event_key": "morgan-stanley-prime-year-end-2026",
+      "id": "C06",
+      "mechanisms": [
+        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-24",
+      "publisher": "ZeroHedge",
+      "source_kind": "news",
+      "summary_ko": "공개된 일부 본문은 모건스탠리 프라임브로커 연말 자료를 인용해 메모리 노출이 고점의 약 5분의 1로 줄었다고 전합니다. 고객 표본의 변화이며 신규 쇼트·롱 청산·가격 변화의 기여는 확인할 수 없습니다. 보도 화면 시각의 시간대와 은행 원보고서를 확인하지 못했고 TokenPost 등과 같은 사건으로 묶었습니다.",
+      "title_ko": "모건스탠리 표본의 메모리주 노출 축소를 인용한 연말 결산",
+      "title_original": "Short Nuclear, Out Of Memory, All-In Health Care: Morgan Stanley Maps How Hedge Funds Enter 2027",
+      "url": "https://www.zerohedge.com/markets/short-nuclear-out-memory-all-health-care-morgan-stanley-maps-how-hedge-funds-enter-2027"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/wallstreetbets"
+      ],
+      "claim_type": "unverified",
+      "direction": "mixed",
+      "event_date": null,
+      "event_key": "reddit-wsb-20261224",
+      "id": "C07",
+      "mechanisms": [
+        "crowding"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-24",
+      "publisher": "Reddit r/wallstreetbets",
+      "source_kind": "community",
+      "summary_ko": "공개 일일 토론에서 엔비디아의 추가 하락을 예상하는 댓글 등 종목 방향 추측을 확인했습니다. 게시시각과 작성자의 실제 보유를 확인하지 못했으며 기관 포지션 판단에는 쓰지 않았습니다.",
+      "title_ko": "성탄절 전 토론: 엔비디아 가격 전망 등 개인 의견",
+      "title_original": "Daily Discussion Thread for December 24, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ysj7qc/daily_discussion_thread_for_december_24_2026/"
+    },
+    {
+      "access": "partial_text",
+      "actors": [
+        "Morgan Stanley Prime Brokerage",
+        "The Dark Side of The Boom"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "risk_reduce",
+      "event_date": null,
+      "event_key": "morgan-stanley-prime-year-end-2026",
+      "id": "C08",
+      "mechanisms": [
+        "net_exposure",
+        "crowding"
+      ],
+      "published_at_kst": "2026-12-24T18:01:37+09:00",
+      "published_date": "2026-12-24",
+      "publisher": "The Dark Side of The Boom",
+      "source_kind": "news",
+      "summary_ko": "공개된 부분은 모건스탠리 연말 결산을 소개하며 메모리주 노출 축소, 원전주 쇼트, 헬스케어 비중을 설명합니다. RSS 게시시각은 24일이며, 은행 원본과 표본 상세는 미확인입니다. 전일 ZeroHedge·TokenPost와 같은 출처 사건으로 묶고 이번 창의 새 관측으로 쓰지 않았습니다.",
+      "title_ko": "이전 모건스탠리 표본 재인용: 메모리주 노출 감소를 다룬 글",
+      "title_original": "Morgan Stanley’s Hedge Fund Christmas Inventory: Out of Memory, Short Nuclear and Loaded Up on Healthcare",
+      "url": "https://thedarksideoftheboom.substack.com/p/morgan-stanleys-hedge-fund-christmas"
+    },
     {
       "access": "full_text",
       "actors": [
@@ -75,7 +263,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-23",
       "event_key": "us-market-close-20261223",
-      "id": "C01",
+      "id": "C09",
       "mechanisms": [
         "crowding",
         "other"
@@ -98,7 +286,7 @@
       "direction": "mixed",
       "event_date": "2026-11-30",
       "event_key": "bea-nov-2026-pce-20261223",
-      "id": "C02",
+      "id": "C10",
       "mechanisms": [
         "rates_credit"
       ],
@@ -121,7 +309,7 @@
       "direction": "mixed",
       "event_date": "2026-12-22",
       "event_key": "sofr-fred-20261223-observation-20261222",
-      "id": "C03",
+      "id": "C11",
       "mechanisms": [
         "repo_margin"
       ],
@@ -145,7 +333,7 @@
       "direction": "mixed",
       "event_date": "2026-12-23",
       "event_key": "kospi-close-20261223",
-      "id": "C04",
+      "id": "C12",
       "mechanisms": [
         "fund_flows"
       ],
@@ -168,7 +356,7 @@
       "direction": "mixed",
       "event_date": "2026-12-23",
       "event_key": "kospi-close-20261223",
-      "id": "C05",
+      "id": "C13",
       "mechanisms": [
         "fund_flows"
       ],
@@ -192,7 +380,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-21",
       "event_key": "saba-pdx-form4-20261222",
-      "id": "C06",
+      "id": "C14",
       "mechanisms": [
         "long_liquidation"
       ],
@@ -214,7 +402,7 @@
       "direction": "mixed",
       "event_date": "2026-12-16",
       "event_key": "ici-combined-flows-week-20261216",
-      "id": "C07",
+      "id": "C15",
       "mechanisms": [
         "fund_flows"
       ],
@@ -236,7 +424,7 @@
       "direction": "mixed",
       "event_date": null,
       "event_key": "reddit-wsb-discussion-20261223",
-      "id": "C08",
+      "id": "C16",
       "mechanisms": [
         "crowding"
       ],
@@ -263,7 +451,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-22",
       "event_key": "reuters-chip-bill-supply-chain-20261222",
-      "id": "C09",
+      "id": "C17",
       "mechanisms": [
         "crowding",
         "rates_credit",
@@ -291,7 +479,7 @@
       "direction": "mixed",
       "event_date": "2026-12-22",
       "event_key": "citi-max-short-cover-triggers-20261222",
-      "id": "C10",
+      "id": "C18",
       "mechanisms": [
         "cta",
         "short_covering",
@@ -320,7 +508,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-22",
       "event_key": "reuters-us-chips-selloff-20261222",
-      "id": "C11",
+      "id": "C19",
       "mechanisms": [
         "crowding",
         "long_liquidation",
@@ -347,7 +535,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-22",
       "event_key": "korea-foreign-semiconductor-selling-20261222",
-      "id": "C12",
+      "id": "C20",
       "mechanisms": [
         "fund_flows",
         "long_liquidation",
@@ -374,7 +562,7 @@
       "direction": "mixed",
       "event_date": "2026-12-22",
       "event_key": "korea-etf-lp-cushion-foreign-selling-20261222",
-      "id": "C13",
+      "id": "C21",
       "mechanisms": [
         "fund_flows",
         "vol_control"
@@ -397,7 +585,7 @@
       "direction": "mixed",
       "event_date": "2026-12-22",
       "event_key": "reddit-wsb-ai-chip-selloff-20261222",
-      "id": "C14",
+      "id": "C22",
       "mechanisms": [
         "crowding",
         "long_liquidation",
@@ -424,7 +612,7 @@
       "direction": "mixed",
       "event_date": "2026-12-21",
       "event_key": "axios-treasury-buyer-mix-hedge-funds-20261221",
-      "id": "C15",
+      "id": "C23",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -451,7 +639,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-21",
       "event_key": "goldman-year-end-cta-short-cover-20261221",
-      "id": "C16",
+      "id": "C24",
       "mechanisms": [
         "cta",
         "short_covering",
@@ -480,7 +668,7 @@
       "direction": "mixed",
       "event_date": "2026-12-21",
       "event_key": "korea-institutional-buying-foreign-selling-20261221",
-      "id": "C17",
+      "id": "C25",
       "mechanisms": [
         "fund_flows",
         "crowding"
@@ -504,7 +692,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-20",
       "event_key": "bloomberg-em-top-trades-pimco-20261220",
-      "id": "C18",
+      "id": "C26",
       "mechanisms": [
         "rates_credit",
         "carry_trade"
@@ -530,7 +718,7 @@
       "direction": "mixed",
       "event_date": "2026-12-21",
       "event_key": "reuters-global-markets-ai-rates-20261221",
-      "id": "C19",
+      "id": "C27",
       "mechanisms": [
         "crowding",
         "rates_credit",
@@ -554,7 +742,7 @@
       "direction": "mixed",
       "event_date": "2026-12-21",
       "event_key": "reddit-wsb-sentiment-flip-20261221",
-      "id": "C20",
+      "id": "C28",
       "mechanisms": [
         "crowding",
         "short_covering"
@@ -580,7 +768,7 @@
       "direction": "mixed",
       "event_date": "2026-12-11",
       "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
-      "id": "C21",
+      "id": "C29",
       "mechanisms": [
         "crowding",
         "fund_flows"
@@ -605,7 +793,7 @@
       "direction": "mixed",
       "event_date": "2026-12-18",
       "event_key": "goldman-opex-technical-buying-retransmission-20261218",
-      "id": "C22",
+      "id": "C30",
       "mechanisms": [
         "dealer_gamma",
         "short_covering",
@@ -633,7 +821,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-10",
       "event_key": "hedgeco-bofa-fms-gs-prime-liquid-risk-20261220",
-      "id": "C23",
+      "id": "C31",
       "mechanisms": [
         "net_exposure",
         "gross_deleveraging",
@@ -659,7 +847,7 @@
       "direction": "mixed",
       "event_date": "2026-12-20",
       "event_key": "spotgamma-negative-gamma-year-end-20261220",
-      "id": "C24",
+      "id": "C32",
       "mechanisms": [
         "dealer_gamma",
         "vol_control"
@@ -685,7 +873,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-19",
       "event_key": "sophos-institutional-monitor-flows-over-fundamentals-20261219",
-      "id": "C25",
+      "id": "C33",
       "mechanisms": [
         "cta",
         "short_covering",
@@ -712,7 +900,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-16",
       "event_key": "cftc-tff-yen-es-leveraged-funds-20261216",
-      "id": "C26",
+      "id": "C34",
       "mechanisms": [
         "net_exposure",
         "cta",
@@ -739,7 +927,7 @@
       "direction": "mixed",
       "event_date": "2026-12-18",
       "event_key": "libella-positioning-sentiment-20261219",
-      "id": "C27",
+      "id": "C35",
       "mechanisms": [
         "dealer_gamma",
         "vol_control",
@@ -765,7 +953,7 @@
       "direction": "risk_reduce",
       "event_date": null,
       "event_key": "biggo-korea-semiconductor-hf-exposure-unverified-20261219",
-      "id": "C28",
+      "id": "C36",
       "mechanisms": [
         "net_exposure",
         "long_liquidation",
@@ -792,7 +980,7 @@
       "direction": "mixed",
       "event_date": "2026-12-18",
       "event_key": "bofa-flow-show-contrarian-buy-signal-20261218",
-      "id": "C29",
+      "id": "C37",
       "mechanisms": [
         "crowding",
         "short_covering",
@@ -819,7 +1007,7 @@
       "direction": "mixed",
       "event_date": "2026-12-18",
       "event_key": "reuters-us-year-end-repo-stress-20261218",
-      "id": "C30",
+      "id": "C38",
       "mechanisms": [
         "repo_margin",
         "treasury_basis",
@@ -846,7 +1034,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-18",
       "event_key": "us-equities-third-day-rally-record-options-expiry-20261218",
-      "id": "C31",
+      "id": "C39",
       "mechanisms": [
         "dealer_gamma",
         "short_covering",
@@ -873,7 +1061,7 @@
       "direction": "mixed",
       "event_date": "2026-12-16",
       "event_key": "lseg-lipper-us-fund-flows-week-20261216",
-      "id": "C32",
+      "id": "C40",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -899,7 +1087,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-18",
       "event_key": "kospi-flat-foreign-selling-micron-warning-20261218",
-      "id": "C33",
+      "id": "C41",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -925,7 +1113,7 @@
       "direction": "mixed",
       "event_date": "2026-12-17",
       "event_key": "spx-triple-witching-negative-dealer-gamma-20261217",
-      "id": "C34",
+      "id": "C42",
       "mechanisms": [
         "dealer_gamma",
         "vol_control",
@@ -952,7 +1140,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-18",
       "event_key": "pimco-ivascyn-high-yields-high-quality-20261218",
-      "id": "C35",
+      "id": "C43",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -979,7 +1167,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-18",
       "event_key": "spx-record-expiry-gamma-vanna-charm-20261218",
-      "id": "C36",
+      "id": "C44",
       "mechanisms": [
         "dealer_gamma",
         "short_covering",
@@ -1004,7 +1192,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-ai-options-expiry-sentiment-20261218",
-      "id": "C37",
+      "id": "C45",
       "mechanisms": [
         "crowding",
         "dealer_gamma",
@@ -1030,7 +1218,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-11-30",
       "event_key": "hazeltree-mag7-short-participation-november-2026",
-      "id": "C38",
+      "id": "C46",
       "mechanisms": [
         "crowding",
         "net_exposure",
@@ -1056,7 +1244,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-08",
       "event_key": "graham-tropin-macro-ai-duration-interview-20261208",
-      "id": "C39",
+      "id": "C47",
       "mechanisms": [
         "rates_credit",
         "fund_flows"
@@ -1082,7 +1270,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-17",
       "event_key": "us-equities-broad-tech-rally-close-20261217",
-      "id": "C40",
+      "id": "C48",
       "mechanisms": [
         "short_covering",
         "crowding",
@@ -1110,7 +1298,7 @@
       "direction": "mixed",
       "event_date": "2026-12-17",
       "event_key": "kospi-ai-rebound-institutional-buying-20261217",
-      "id": "C41",
+      "id": "C49",
       "mechanisms": [
         "fund_flows",
         "short_covering",
@@ -1136,7 +1324,7 @@
       "direction": "mixed",
       "event_date": "2026-12-16",
       "event_key": "ici-money-market-assets-week-20261216",
-      "id": "C42",
+      "id": "C50",
       "mechanisms": [
         "fund_flows",
         "repo_margin",
@@ -1161,7 +1349,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-ai-options-rally-sentiment-20261217",
-      "id": "C43",
+      "id": "C51",
       "mechanisms": [
         "crowding",
         "other"
@@ -1185,7 +1373,7 @@
       "direction": "mixed",
       "event_date": "2026-12-14",
       "event_key": "cftc-jpy-noncommercial-futures-20261214",
-      "id": "C44",
+      "id": "C52",
       "mechanisms": [
         "carry_trade",
         "net_exposure"
@@ -1210,7 +1398,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-08",
       "event_key": "graham-tropin-macro-ai-duration-interview-20261208",
-      "id": "C45",
+      "id": "C53",
       "mechanisms": [
         "rates_credit",
         "fund_flows"
@@ -1236,7 +1424,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-16",
       "event_key": "us-equities-tech-semiconductor-rebound-close-20261216",
-      "id": "C46",
+      "id": "C54",
       "mechanisms": [
         "crowding",
         "short_covering",
@@ -1263,7 +1451,7 @@
       "direction": "hedge",
       "event_date": "2026-12-16",
       "event_key": "pimco-stracke-fed-credibility-bond-signals-20261216",
-      "id": "C47",
+      "id": "C55",
       "mechanisms": [
         "rates_credit"
       ],
@@ -1288,7 +1476,7 @@
       "direction": "mixed",
       "event_date": "2026-12-16",
       "event_key": "kospi-tech-rebound-foreign-selling-close-20261216",
-      "id": "C48",
+      "id": "C56",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -1314,7 +1502,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-12",
       "event_key": "goldman-prime-gross-leverage-tech-selling-week-20261212",
-      "id": "C49",
+      "id": "C57",
       "mechanisms": [
         "gross_deleveraging",
         "net_exposure",
@@ -1340,7 +1528,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-daily-options-sentiment-20261216",
-      "id": "C50",
+      "id": "C58",
       "mechanisms": [
         "crowding",
         "other"
@@ -1365,7 +1553,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-11-30",
       "event_key": "hazeltree-mag7-short-participation-november-2026",
-      "id": "C51",
+      "id": "C59",
       "mechanisms": [
         "crowding",
         "net_exposure",
@@ -1392,7 +1580,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-15",
       "event_key": "us-equities-broad-selloff-close-20261215",
-      "id": "C52",
+      "id": "C60",
       "mechanisms": [
         "crowding",
         "long_liquidation",
@@ -1421,7 +1609,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-15",
       "event_key": "bofa-december-fms-hartnett-riskoff-20261215",
-      "id": "C53",
+      "id": "C61",
       "mechanisms": [
         "net_exposure",
         "fund_flows",
@@ -1449,7 +1637,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-15",
       "event_key": "kospi-foreign-selling-ai-rates-20261215",
-      "id": "C54",
+      "id": "C62",
       "mechanisms": [
         "fund_flows",
         "long_liquidation",
@@ -1478,7 +1666,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "bofa-systematic-cta-paths-note-20261211",
-      "id": "C55",
+      "id": "C63",
       "mechanisms": [
         "cta",
         "vol_control",
@@ -1505,7 +1693,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-ai-nvda-sentiment-20261215",
-      "id": "C56",
+      "id": "C64",
       "mechanisms": [
         "crowding",
         "other"
@@ -1530,7 +1718,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-14",
       "event_key": "us-equities-ai-selloff-close-20261214",
-      "id": "C57",
+      "id": "C65",
       "mechanisms": [
         "crowding",
         "long_liquidation",
@@ -1558,7 +1746,7 @@
       "direction": "mixed",
       "event_date": "2026-12-14",
       "event_key": "kospi-institution-rebound-foreign-selling-20261214",
-      "id": "C58",
+      "id": "C66",
       "mechanisms": [
         "fund_flows",
         "net_exposure",
@@ -1584,7 +1772,7 @@
       "direction": "hedge",
       "event_date": "2026-12-14",
       "event_key": "fsb-nbf-leverage-sovereign-bonds-consultation-20261214",
-      "id": "C59",
+      "id": "C67",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -1610,7 +1798,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-ai-tech-red-discussion-20261214",
-      "id": "C60",
+      "id": "C68",
       "mechanisms": [
         "crowding",
         "other"
@@ -1635,7 +1823,7 @@
       "direction": "mixed",
       "event_date": "2026-12-08",
       "event_key": "cme-bitcoin-leveraged-funds-shorts-20261208",
-      "id": "C61",
+      "id": "C69",
       "mechanisms": [
         "net_exposure",
         "fund_flows",
@@ -1661,7 +1849,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-ai-financing-monday-question-20261213",
-      "id": "C62",
+      "id": "C70",
       "mechanisms": [
         "crowding",
         "rates_credit"
@@ -1686,7 +1874,7 @@
       "direction": "short_cover",
       "event_date": "2026-12-03",
       "event_key": "goldman-prime-short-covering-week-ended-20261203",
-      "id": "C63",
+      "id": "C71",
       "mechanisms": [
         "short_covering",
         "net_exposure",
@@ -1715,7 +1903,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-11-30",
       "event_key": "hedge-fund-industry-scorecard-gs-prime-20261212",
-      "id": "C64",
+      "id": "C72",
       "mechanisms": [
         "gross_deleveraging",
         "net_exposure",
@@ -1742,7 +1930,7 @@
       "direction": "mixed",
       "event_date": "2026-12-11",
       "event_key": "reuters-us-stocks-rebound-20261211",
-      "id": "C65",
+      "id": "C73",
       "mechanisms": [
         "short_covering",
         "crowding",
@@ -1769,7 +1957,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
-      "id": "C66",
+      "id": "C74",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -1798,7 +1986,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "yonhap-kospi-ai-funding-crash-20261211",
-      "id": "C67",
+      "id": "C75",
       "mechanisms": [
         "long_liquidation",
         "fund_flows",
@@ -1824,7 +2012,7 @@
       "direction": "hedge",
       "event_date": "2026-12-09",
       "event_key": "pimco-wilding-hawkish-fed-peaking-economy-20261209",
-      "id": "C68",
+      "id": "C76",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -1851,7 +2039,7 @@
       "direction": "short_cover",
       "event_date": null,
       "event_key": "citi-global-equity-positioning-short-covering-week-20261208",
-      "id": "C69",
+      "id": "C77",
       "mechanisms": [
         "short_covering",
         "net_exposure",
@@ -1878,7 +2066,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-07",
       "event_key": "sophos-systematic-buying-squeeze-20261207",
-      "id": "C70",
+      "id": "C78",
       "mechanisms": [
         "net_exposure",
         "cta",
@@ -1907,7 +2095,7 @@
       "direction": "unknown",
       "event_date": "2026-11-10",
       "event_key": "bloomberg-volatility-forum-tuteja-20261110",
-      "id": "C71",
+      "id": "C79",
       "mechanisms": [
         "crowding",
         "dealer_gamma",
@@ -1935,7 +2123,7 @@
       "direction": "mixed",
       "event_date": "2026-12-04",
       "event_key": "cepr-euro-sovereign-repo-hf-20261204",
-      "id": "C72",
+      "id": "C80",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -1963,7 +2151,7 @@
       "direction": "short_cover",
       "event_date": "2026-12-01",
       "event_key": "citadel-technicals-healing-20261202",
-      "id": "C73",
+      "id": "C81",
       "mechanisms": [
         "short_covering",
         "cta",
@@ -1991,7 +2179,7 @@
       "direction": "mixed",
       "event_date": "2026-11-12",
       "event_key": "boe-fsr-gilt-repo-leverage-20261127",
-      "id": "C74",
+      "id": "C82",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -2012,262 +2200,195 @@
     {
       "change": "미확인",
       "evidence_ids": [
-        "C71"
+        "C79"
       ],
       "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
       "id": "tuteja",
       "institution": "Goldman Sachs",
       "name": "Shawn Tuteja",
       "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
-      "summary_ko": "12월 25일 Goldman·Bloomberg·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 4일 공개된 11월 10일 Bloomberg 패널의 AI 투자와 변동성 관점(이전 자료)."
+      "summary_ko": "12월 26일 Goldman·Bloomberg·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 4일 공개된 11월 10일 Bloomberg 포럼의 AI 투자와 변동성 관점(이전 자료)."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C29",
-        "C53",
-        "C66"
+        "C37",
+        "C61",
+        "C74"
       ],
       "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
       "id": "hartnett",
       "institution": "BofA Global Research",
       "name": "Michael Hartnett",
       "role": "최고 투자전략가 · Flow Show",
-      "summary_ko": "12월 25일 BofA Flow Show·펀드 흐름·언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 18일 보도된 과매도 신호와 반등 지속성 경계(이전 자료). 기존 월간 설문·재전송은 새 발언이 아닙니다."
+      "summary_ko": "12월 26일 BofA Flow Show·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 18일 보도된 과매도 신호와 반등 지속성 경계(이전 관점). 후속 인용은 새 발언으로 집계하지 않았습니다."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C35",
-        "C47",
-        "C68"
+        "C43",
+        "C55",
+        "C76"
       ],
       "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
       "id": "pimco",
       "institution": "PIMCO",
       "name": "PIMCO",
       "role": "기관 · Ivascyn / Balls / Wilding 등",
-      "summary_ko": "12월 25일 PIMCO 공식·언론에서 Ivascyn/Balls/Wilding 등을 검색한 범위에서 새 발언 없음. 마지막 확인: 12월 18일 Ivascyn 공식 영상의 우량채·현금 재투자 위험(이전 관점). 펀드 추천·외부 거래 후보는 PIMCO의 새 금리 전망이 아닙니다."
+      "summary_ko": "12월 26일 PIMCO 공식·언론에서 Ivascyn/Balls/Wilding 등을 재검색한 범위에서 새 발언 없음. 마지막 확인: 12월 18일 Ivascyn 공식 영상의 우량채·현금 재투자 위험(이전 관점)."
     }
   ],
   "coverage": [
     {
       "name": "Shawn Tuteja",
-      "note": "12월 25일 Goldman·Bloomberg·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 4일 공개된 11월 10일 Bloomberg 패널의 AI 투자와 변동성 관점(이전 자료).",
+      "note": "12월 26일 Goldman·Bloomberg·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 4일 공개된 11월 10일 Bloomberg 포럼의 AI 투자와 변동성 관점(이전 자료).",
       "status": "checked",
       "url": "https://www.goldmansachs.com/insights/the-markets/shawn-tuteja-on-bubble-concerns-and-the-ai-trade"
     },
     {
       "name": "Michael Hartnett / BofA Flow Show",
-      "note": "12월 25일 BofA Flow Show·펀드 흐름·언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 18일 보도된 과매도 신호와 반등 지속성 경계(이전 자료). 기존 월간 설문·재전송은 새 발언이 아닙니다.",
+      "note": "12월 26일 BofA Flow Show·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 18일 보도된 과매도 신호와 반등 지속성 경계(이전 관점). 후속 인용은 새 발언으로 집계하지 않았습니다.",
       "status": "checked",
-      "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/"
+      "url": "https://thedarksideoftheboom.substack.com/p/bofas-global-breadth-buy-signal-fires"
     },
     {
       "name": "PIMCO / Ivascyn·Balls·Wilding",
-      "note": "12월 25일 PIMCO 공식·언론에서 Ivascyn/Balls/Wilding 등을 검색한 범위에서 새 발언 없음. 마지막 확인: 12월 18일 Ivascyn 공식 영상의 우량채·현금 재투자 위험(이전 관점). 펀드 추천·외부 거래 후보는 PIMCO의 새 금리 전망이 아닙니다.",
+      "note": "12월 26일 PIMCO 공식·언론에서 Ivascyn/Balls/Wilding 등을 재검색한 범위에서 새 발언 없음. 마지막 확인: 12월 18일 Ivascyn 공식 영상의 우량채·현금 재투자 위험(이전 관점).",
       "status": "checked",
       "url": "https://www.pimco.com/us/en/resources/video-library/media/high-yields-high-quality-positioning-for-2027"
     },
     {
-      "name": "헤지펀드·프라임브로커 롱/숏·gross/net·디레버리징",
-      "note": "모건스탠리 연말 표본 인용이 복수 매체에 돌지만 같은 사건입니다. TokenPost 본문 미접근 및 다른 인용 원자료 유료·미접근. 당일 총·순노출과 신규 쇼트·롱 청산·쇼트커버 분해 불가.",
+      "name": "헤지펀드·프라임브로커·롱/숏·gross/net",
+      "note": "후보는 24일 모건스탠리 표본 재인용으로 원본 미확보. 새 계정별 관측과 롱 청산·신규 쇼트·숏커버 구분 미확인.",
       "status": "partial",
-      "url": "https://www.zerohedge.com/markets/short-nuclear-out-memory-all-health-care-morgan-stanley-maps-how-hedge-funds-enter-2027"
+      "url": "https://thedarksideoftheboom.substack.com/p/morgan-stanleys-hedge-fund-christmas"
     },
     {
       "name": "CTA·변동성 목표·딜러 감마",
-      "note": "공개 모델과 뉴스 재검색. 후보 UBS CTA는 12월 23일 게시, 기존 SpotGamma 모델도 창 밖. 새 모델 원문·체결 미확인.",
+      "note": "Goldman·Citadel·공개 모델 검색. 창 내 새 모델·체결은 확인되지 않았고 앞선 모델·시나리오는 재집계하지 않음.",
       "status": "partial",
-      "url": "https://spotgamma.com/why-spx-7250-matters-into-year-end/"
+      "url": "https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/december-technicals-are-healing/"
     },
     {
       "name": "펀드·ETF 자금흐름",
-      "note": "ICI 12월 16일 종료 주간은 이전 자료. LSEG·ICI 등 공개 검색에서 해당 창에 시각까지 검증된 새 글로벌 펀드 흐름 미확인. ETF 분배금은 순유입이 아님.",
+      "note": "Reuters·LSEG·ICI 관련 검색에서 창 내 시각과 관측기간이 검증된 새 집계 미확인. 기존 ICI 12월 16일 종료 주간 자료는 이전 자료.",
       "status": "partial",
       "url": "https://www.ici.org/research/stats/combined_flows"
     },
     {
       "name": "국채 베이시스·레포·마진·엔 캐리",
-      "note": "23일 관측 SOFR의 24일 갱신 확인. 베이시스·기말물 레포·마진콜·엔 캐리 청산 규모 미확인. 환율은 포지션의 대용으로 쓰지 않음.",
+      "note": "FRED의 최신 화면은 23일 관측 4.19%와 다음 공개일 28일 표기. 새 조달 수치, 베이시스·헤어컷·마진콜 실측 미확인. 달러·엔과 도쿄 CPI만 새로 확인.",
       "status": "partial",
-      "url": "https://fred.stlouisfed.org/series/SOFR/query/131878292"
+      "url": "https://zai.diamond.jp/articles/-/501434"
     },
     {
       "name": "CFTC COT·13F",
-      "note": "CFTC 공개 일정·관련 검색 확인. 이번 창 신규 관측을 채택하지 않음. COT 관측일과 발표일은 다르고 계정군 합산이며 13F는 쇼트·현금·대부분 파생 미포함.",
+      "note": "CFTC의 주 2회 공표 전환·휴일 일정과 본문 확인. 이번 창 신규 포지션 수치는 채택하지 않음. 관측·공시 시차와 보고군 합산에 유의. 13F는 쇼트·현금·대부분 파생 미포함.",
       "status": "partial",
-      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm"
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9336-26"
     },
     {
-      "name": "한국장 전달",
-      "note": "연합뉴스 마감과 조선비즈 수급 방향 교차 확인. 보도별 금액 차이로 다른 단위 합산 안 함; 원화·기관/외국인 방향과 종목 폭 구분.",
+      "name": "미국·한국장 및 전달 경로",
+      "note": "NYSE 성탄절 휴장 및 연합인포맥스의 한국 휴장 확인. 새 한국장 현물 수급 없음; 일본 관측만 차기 개장 조건부로 사용.",
       "status": "checked",
-      "url": "https://en.yna.co.kr/view/AEN20261224005652320?section=k-biz/stocks"
+      "url": "https://www.nyse.com/trade/hours-calendars?ecid=EMOWNAEOFIENA709"
     },
     {
       "name": "언론·공식 원문",
-      "note": "Reuters 신디케이션의 마감 게시시각, Schwab 원문, FRED와 연합뉴스 확인. TokenPost 차단, ZeroHedge 부분 본문 및 원래 은행 노트 접근 실패 분리.",
+      "note": "Reuters·연합인포맥스·FISCO 본문 확인, 일본 통계국 발표 목록 대조. 프라임 원노트 미접근 및 재인용 범위 명시.",
       "status": "partial",
-      "url": "https://sa.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-trade-optimism-megacap-gains-ce7959dbdb8df321"
+      "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
     },
     {
-      "name": "공개 커뮤니티",
-      "note": "Reddit 원문 공개 댓글 확인. 정확한 게시시각과 실제 포지션은 검증하지 못해 판단 제외.",
+      "name": "커뮤니티",
+      "note": "Reddit 공개 토론 열람. 날짜만 확인, 개인 주장으로 분리하여 평가 제외.",
       "status": "checked",
-      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ysj7qc/daily_discussion_thread_for_december_24_2026/"
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yt8kc1/daily_discussion_thread_for_christmas_day/"
     },
     {
       "name": "RSS 후보 수집",
-      "note": "12월 24일 12:10 KST 원격 후보 13건 수집 완료. 메모리 기사 후보 추적; 창 밖·분배금·동음이의 CTA는 제외. 수집과 분석 보고서 발행은 별개.",
+      "note": "12월 25일 11:59 KST 원격 후보 1건 확인. 후보는 24일 기사이자 기존 모건스탠리 사건의 재인용이어서 이전 자료로 분류.",
       "status": "checked",
       "url": "https://github.com/33hankei-afk/radar-telegram-reports/blob/main/global-position/discovery/latest.json"
     }
   ],
-  "coverage_note": "신규 창 게시시각 확인 5건(RSS 제목 전용 1건 포함), 게시일만 확인한 부분 보도·커뮤니티 2건(판단 제외), 이전 자료 74건. 공개 검색 범위에서 핵심 3대상 새 독립 발언 없음. 모건스탠리 원노트, 새 CTA·감마/변동성 목표·당일 프라임 장부와 조달 세부 미확인. 후보 수집 13건 완료는 분석 발행과 별개입니다.",
-  "date_kst": "2026-12-25",
+  "coverage_note": "성탄절 휴장 구간. 신규 시각 확인 보도 3건(일본 마감 재전송 포함), 게시일만 확인한 커뮤니티 1건(판단 제외), 이전 자료 82건. 공개 검색에서 핵심 3대상 새 발언 없음. 새 프라임·CTA·조달 수치는 미확인. RSS 후보 1건 수집 완료, 창 밖 재인용으로 분류. 분석 발행과 별개입니다.",
+  "date_kst": "2026-12-26",
   "entries": [
     {
       "access": "full_text",
       "actors": [
-        "미국 주식시장",
-        "Nvidia",
-        "Marvell Technology"
+        "일본 주식시장",
+        "Advantest",
+        "Tokyo Electron"
       ],
       "claim_type": "observed_metric",
-      "direction": "risk_add",
-      "event_date": "2026-12-24",
-      "event_key": "us-market-close-20261224",
+      "direction": "risk_reduce",
+      "event_date": "2026-12-25",
+      "event_key": "japan-equities-close-20261225",
       "id": "E01",
       "mechanisms": [
         "crowding",
         "other"
       ],
-      "published_at_kst": "2026-12-25T03:02:00+09:00",
+      "published_at_kst": "2026-12-25T17:42:00+09:00",
       "published_date": "2026-12-25",
-      "publisher": "Reuters / MarketScreener",
+      "publisher": "Yonhap Infomax",
       "source_kind": "news",
-      "summary_ko": "미·중 휴전 연장 보도 속 S&P 500 +0.71%, 나스닥 +0.63%, 다우 +0.86%. 거래량은 104.2억주로 최근 20거래일 평균 186억주보다 적었지만 이날 거래시간도 짧았습니다. 엔비디아 +0.7%, 마벨 -2.4%, 필라델피아 반도체지수는 주간 -4.4%. 지수 상승은 롱 확대나 쇼트커버 체결을 직접 증명하지 않습니다.",
-      "title_ko": "미국 성탄절 전 단축장 상승, AI 종목은 혼조",
-      "title_original": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-      "url": "https://sa.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-trade-optimism-megacap-gains-ce7959dbdb8df321"
+      "summary_ko": "닛케이 225는 60,245.04(-0.61%), TOPIX는 3,910.96(-0.37%)로 마감했습니다. 미국의 대중 AI 반도체 수출통제 불확실성이 이어진 가운데 어드반테스트와 도쿄일렉트론이 장중 낙폭을 확대했습니다. 한국과 홍콩은 휴장했습니다. 일본 가격·시장 관측으로 펀드 계정별 수급이 아닙니다.",
+      "title_ko": "일본 닛케이 0.61% 하락, 반도체 장비주 약세",
+      "title_original": "[Tokyo Stock Market Closing]Amid Concerns Over Strengthened US Semiconductor Export Controls, Japanese Stocks Close Slightly Lower",
+      "url": "https://en.infomaxai.com/news/articleView.html?idxno=154713"
     },
     {
       "access": "full_text",
       "actors": [
-        "FRED",
-        "Federal Reserve Bank of New York"
+        "FISCO",
+        "일본 주식시장",
+        "도쿄 외환시장"
       ],
       "claim_type": "observed_metric",
       "direction": "mixed",
-      "event_date": "2026-12-23",
-      "event_key": "sofr-20261223",
+      "event_date": "2026-12-25",
+      "event_key": "japan-equities-close-20261225",
       "id": "E02",
       "mechanisms": [
-        "repo_margin"
-      ],
-      "published_at_kst": "2026-12-24T22:02:00+09:00",
-      "published_date": "2026-12-24",
-      "publisher": "FRED / Federal Reserve Bank of New York",
-      "source_kind": "primary",
-      "summary_ko": "뉴욕연은 원천 자료의 FRED 갱신 기준입니다. 거래 관측일 12월 23일 SOFR은 4.19%로 22일 4.17%에서 2bp 올랐습니다. 국채 담보 익일물 중앙값 변동으로, 펀드별 조달 스트레스나 베이시스 강제청산을 보여주지 않습니다.",
-      "title_ko": "12월 23일 SOFR 4.19%, 전일 대비 2bp 상승",
-      "title_original": "Secured Overnight Financing Rate (SOFR)",
-      "url": "https://fred.stlouisfed.org/series/SOFR/query/131878292"
-    },
-    {
-      "access": "full_text",
-      "actors": [
-        "Charles Schwab"
-      ],
-      "claim_type": "opinion",
-      "direction": "mixed",
-      "event_date": "2026-12-24",
-      "event_key": "schwab-holiday-open-20261224",
-      "id": "E03",
-      "mechanisms": [
-        "crowding",
+        "carry_trade",
         "other"
       ],
-      "published_at_kst": "2026-12-24T23:27:00+09:00",
-      "published_date": "2026-12-24",
-      "publisher": "Charles Schwab",
-      "source_kind": "primary",
-      "summary_ko": "미 동부 오전 9:27 기준 시장 메모는 휴전 연장과 단축장 거래를 짚었습니다. 개장 초 메모리주를 포함한 다수 반도체·AI 종목이 약했고, 무역 휴전과 별개로 칩 수출 통제 불확실성이 남는다고 설명했습니다. 개장 관측 및 해설이며 마감 수치·프라임 장부가 아닙니다.",
-      "title_ko": "슈왑: 휴전 연장에도 개장 초 다수 AI·반도체주 약세",
-      "title_original": "Stocks Up in Shortened Session After Trade Truce",
-      "url": "https://www.schwab.com/learn/story/stock-market-update-open?cmp=em-YQT"
+      "published_at_kst": "2026-12-25T15:31:00+09:00",
+      "published_date": "2026-12-25",
+      "publisher": "FISCO / ザイFX！",
+      "source_kind": "news",
+      "summary_ko": "닛케이 60,245.04 마감과 도쿄 15시 달러·엔 161.96엔 부근을 전했습니다. 닛케이 마감은 연합인포맥스와 동일 사건이며 독립 수급 신호로 합산하지 않습니다. 환율은 가격 스냅샷으로 엔 차입·레버리지 청산 규모가 아닙니다.",
+      "title_ko": "닛케이 마감 재확인, 도쿄 15시 달러·엔 161.96엔 부근",
+      "title_original": "日経平均大引け：前日比370.35円安の60245.04円",
+      "url": "https://zai.diamond.jp/articles/-/501434"
     },
     {
       "access": "full_text",
       "actors": [
-        "한국 기관",
-        "외국인 및 개인 투자자",
-        "Samsung Electronics",
-        "SK hynix"
+        "일본 총무성 통계국",
+        "Reuters",
+        "Sompo Institute Plus"
       ],
       "claim_type": "observed_metric",
       "direction": "mixed",
-      "event_date": "2026-12-24",
-      "event_key": "kospi-close-20261224",
-      "id": "E04",
+      "event_date": "2026-12-25",
+      "event_key": "tokyo-cpi-dec-2026-20261225",
+      "id": "E03",
       "mechanisms": [
-        "fund_flows"
+        "rates_credit",
+        "carry_trade"
       ],
-      "published_at_kst": "2026-12-24T16:28:00+09:00",
-      "published_date": "2026-12-24",
-      "publisher": "Yonhap News Agency",
+      "published_at_kst": "2026-12-25T08:40:10+09:00",
+      "published_date": "2026-12-25",
+      "publisher": "Reuters",
       "source_kind": "news",
-      "summary_ko": "코스피 5,246.43(+0.44%), 코스닥 약세. 연합뉴스 집계 기관 1.54조원 순매수, 외국인·개인 합산 1.59조원 순매도. 상승 368개보다 하락 488개가 많았고, 삼성전자 +1.60%, SK하이닉스 +0.08%. 원/달러 1,335.4원. 지수 상승과 종목 폭, 투자자별 수급이 달랐습니다.",
-      "title_ko": "코스피 +0.44%…기관 순매수가 외국인·개인 매도를 맞받아",
-      "title_original": "(2nd LD) Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions",
-      "url": "https://en.yna.co.kr/view/AEN20261224005652320?section=k-biz/stocks"
-    },
-    {
-      "access": "headline_only",
-      "actors": [
-        "헤지펀드"
-      ],
-      "claim_type": "unverified",
-      "direction": "unknown",
-      "event_date": null,
-      "event_key": "morgan-stanley-prime-year-end-2026",
-      "id": "E05",
-      "mechanisms": [
-        "net_exposure"
-      ],
-      "published_at_kst": "2026-12-24T10:01:00+09:00",
-      "published_date": "2026-12-24",
-      "publisher": "TokenPost",
-      "source_kind": "news",
-      "summary_ko": "제목 기반 요약 · 본문 미확인. 헤지펀드 메모리주 노출 축소와 연간 수익률 2.2%를 다룬 제목입니다. RSS 게시시각만 확인했고, 본문과 표본·기준일은 검증하지 못해 평가 근거로 쓰지 않습니다.",
-      "title_ko": "헤지펀드가 메모리주 노출을 줄였다는 제목의 보도",
-      "title_original": "Hedge Funds Cut Memory Chip Exposure as Annual Returns Reach 2.2%",
-      "url": "https://www.tokenpost.com/news/investing/81611"
-    },
-    {
-      "access": "partial_text",
-      "actors": [
-        "Morgan Stanley Prime Brokerage",
-        "헤지펀드 표본"
-      ],
-      "claim_type": "reported_flow",
-      "direction": "risk_reduce",
-      "event_date": null,
-      "event_key": "morgan-stanley-prime-year-end-2026",
-      "id": "E06",
-      "mechanisms": [
-        "net_exposure",
-        "crowding"
-      ],
-      "published_at_kst": null,
-      "published_date": "2026-12-24",
-      "publisher": "ZeroHedge",
-      "source_kind": "news",
-      "summary_ko": "공개된 일부 본문은 모건스탠리 프라임브로커 연말 자료를 인용해 메모리 노출이 고점의 약 5분의 1로 줄었다고 전합니다. 고객 표본의 변화이며 신규 쇼트·롱 청산·가격 변화의 기여는 확인할 수 없습니다. 보도 화면 시각의 시간대와 은행 원보고서를 확인하지 못했고 TokenPost 등과 같은 사건으로 묶었습니다.",
-      "title_ko": "모건스탠리 표본의 메모리주 노출 축소를 인용한 연말 결산",
-      "title_original": "Short Nuclear, Out Of Memory, All-In Health Care: Morgan Stanley Maps How Hedge Funds Enter 2027",
-      "url": "https://www.zerohedge.com/markets/short-nuclear-out-memory-all-health-care-morgan-stanley-maps-how-hedge-funds-enter-2027"
+      "summary_ko": "도쿄 신선식품 제외 CPI는 전년비 3.1%, 신선식품·에너지 제외 지수는 2.6%였습니다. 3.1%가 시장 예상 3.2%보다 낮았고, 보도에 등장한 이코노미스트는 1월 연속 인상이 임박했다고 보지 않았습니다. 물가 관측과 정책 전망을 구분합니다. 도쿄 지표는 일본 전국 수치나 펀드 조달비용이 아닙니다.",
+      "title_ko": "도쿄 12월 근원 CPI 3.1%, 시장 예상 3.2% 하회",
+      "title_original": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
     },
     {
       "access": "full_text",
@@ -2275,27 +2396,27 @@
         "Reddit r/wallstreetbets"
       ],
       "claim_type": "unverified",
-      "direction": "mixed",
+      "direction": "unknown",
       "event_date": null,
-      "event_key": "reddit-wsb-20261224",
-      "id": "E07",
+      "event_key": "reddit-wsb-20261225",
+      "id": "E04",
       "mechanisms": [
-        "crowding"
+        "other"
       ],
       "published_at_kst": null,
-      "published_date": "2026-12-24",
+      "published_date": "2026-12-25",
       "publisher": "Reddit r/wallstreetbets",
       "source_kind": "community",
-      "summary_ko": "공개 일일 토론에서 엔비디아의 추가 하락을 예상하는 댓글 등 종목 방향 추측을 확인했습니다. 게시시각과 작성자의 실제 보유를 확인하지 못했으며 기관 포지션 판단에는 쓰지 않았습니다.",
-      "title_ko": "성탄절 전 토론: 엔비디아 가격 전망 등 개인 의견",
-      "title_original": "Daily Discussion Thread for December 24, 2026",
-      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ysj7qc/daily_discussion_thread_for_december_24_2026/"
+      "summary_ko": "공개 일일 토론에 휴장과 개별 가격 움직임에 관한 의견이 올라왔습니다. 게시시각과 실제 보유 포지션은 확인되지 않았고, 언급을 기관 거래나 시장 판단 근거로 사용하지 않습니다.",
+      "title_ko": "성탄절 토론: 휴장을 언급하고 개별 가격을 추측",
+      "title_original": "Daily Discussion Thread for Christmas Day December 25, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yt8kc1/daily_discussion_thread_for_christmas_day/"
     }
   ],
-  "generated_at_kst": "2026-12-25T08:10:02+09:00",
+  "generated_at_kst": "2026-12-26T08:31:48+09:00",
   "producer": "gpt_verified",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-25T08:09:44+09:00",
-  "window_start_kst": "2026-12-24T08:09:44+09:00",
-  "content_sha256": "c49089b7cbf38f04424a25205bc27430a8b3bc5d0ccd9b3efdc807508b9d3323"
+  "window_end_kst": "2026-12-26T08:31:32+09:00",
+  "window_start_kst": "2026-12-25T08:31:32+09:00",
+  "content_sha256": "bc09be48e3c3b4e3bf8a65dc849a96884a23097c305ae0a7252cc9244ef92ff0"
 }
