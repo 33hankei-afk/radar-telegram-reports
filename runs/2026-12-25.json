@@ -4,7 +4,7 @@
   "stage": "collecting",
   "attempt": 1,
   "started_at_kst": "2026-12-25T21:50:52+09:00",
-  "updated_at_kst": "2026-12-25T21:52:10+09:00",
+  "updated_at_kst": "2026-12-25T21:52:41+09:00",
   "ended_at_kst": null,
   "verified_posts": 182,
   "checked_channels": 34,
@@ -52,5 +52,36 @@
       }
     },
     "verified_at_kst": "2026-12-25T21:52:10+09:00"
+  },
+  "collection_retry": {
+    "id": "20261225T215240p0900-retry25",
+    "commit": "e8e9fa8eb56d23cb6c327d1ef722611a5fc3187b",
+    "requested_at_kst": "2026-12-25T21:52:40+09:00"
+  },
+  "initial_collection": {
+    "schema": "telegram_collection_status_v1",
+    "request_id": "20261225T215059p0900-daily25",
+    "date_kst": "2026-12-25",
+    "execution_date_kst": "2026-12-25",
+    "status": "failed",
+    "stage": "collecting",
+    "started_at_kst": "2026-12-25T21:51:14.896780+09:00",
+    "updated_at_kst": "2026-12-25T21:51:56.660263+09:00",
+    "ended_at_kst": "2026-12-25T21:51:56.660283+09:00",
+    "checked_channels": 34,
+    "verified_full_channels": 33,
+    "verified_posts": 182,
+    "searfin_status": "failed",
+    "failed_channels": [
+      "searfin",
+      "aetherjapanresearch"
+    ],
+    "errors": [
+      "searfin: public read failed: ValueError: not an approved public channel preview",
+      "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+      "collector/checkpoint failed: HTTPError"
+    ],
+    "evidence_path": "collection/snapshots/20261225T215059p0900-daily25.json",
+    "report_published": false
   }
 }
