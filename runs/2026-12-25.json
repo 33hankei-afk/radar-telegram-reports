@@ -4,7 +4,7 @@
   "stage": "collecting",
   "attempt": 1,
   "started_at_kst": "2026-12-25T21:50:52+09:00",
-  "updated_at_kst": "2026-12-25T21:53:04+09:00",
+  "updated_at_kst": "2026-12-25T21:53:16+09:00",
   "ended_at_kst": null,
   "verified_posts": 182,
   "checked_channels": 34,
@@ -22,7 +22,8 @@
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "collector/checkpoint failed: HTTPError"
+    "collector/checkpoint failed: HTTPError",
+    "collector/checkpoint failed: ValueError"
   ],
   "history": [],
   "collection_request_id": "20261225T215059p0900-daily25",
@@ -60,7 +61,7 @@
     "checked_channels": 4,
     "verified_full_channels": 4,
     "verified_posts": 42,
-    "status": "running",
+    "status": "failed",
     "workflow_run_id": 51788043375
   },
   "initial_collection": {
