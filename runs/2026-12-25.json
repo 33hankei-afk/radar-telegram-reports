@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-25",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "attempt": 1,
   "started_at_kst": "2026-12-25T21:50:52+09:00",
-  "updated_at_kst": "2026-12-25T21:53:16+09:00",
+  "updated_at_kst": "2026-12-25T21:55:14+09:00",
   "ended_at_kst": null,
   "verified_posts": 182,
   "checked_channels": 34,
@@ -23,7 +23,8 @@
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
     "collector/checkpoint failed: HTTPError",
-    "collector/checkpoint failed: ValueError"
+    "collector/checkpoint failed: ValueError",
+    "79 image/attachment posts not reviewed"
   ],
   "history": [],
   "collection_request_id": "20261225T215059p0900-daily25",
@@ -89,5 +90,53 @@
     ],
     "evidence_path": "collection/snapshots/20261225T215059p0900-daily25.json",
     "report_published": false
-  }
+  },
+  "collection_artifact": {
+    "id": 17849027426,
+    "name": "telegram-public-originals-51787843535",
+    "digest": "sha256:add9d046d614d2bcd93871c264e36c28f1ff6c814f543015efa7e08c0685997b"
+  },
+  "partial_channels": [],
+  "unprocessed_channels": [
+    "kimcharger",
+    "TNBfolio",
+    "earlystock1",
+    "huhpharm",
+    "meritz_tech",
+    "easobi",
+    "daegurr",
+    "macrojunglemicrolens",
+    "sejongdata2013",
+    "smallcap",
+    "tlsrltnf",
+    "awake_realtimecheck",
+    "egzion",
+    "cahier_de_market",
+    "eqmirae",
+    "survival_DoPB",
+    "report_figure_by_offset",
+    "yieldnspread",
+    "shinhanresearch",
+    "athletes_village",
+    "bio_shinhan",
+    "goupstock",
+    "rafikiresearch",
+    "maddingStock",
+    "globaletfi"
+  ],
+  "report_summary": {
+    "entries": 97,
+    "top20": 20,
+    "related": 81,
+    "theme_counts": {
+      "T1": 0,
+      "T2": 1,
+      "T3": 0,
+      "T4": 9,
+      "T5": 7,
+      "OTHER": 64
+    },
+    "media_review": 79
+  },
+  "publication_results": {}
 }
