@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-25",
   "status": "running",
-  "stage": "publishing",
+  "stage": "collecting",
   "attempt": 1,
   "started_at_kst": "2026-12-25T21:50:52+09:00",
-  "updated_at_kst": "2026-12-25T21:52:09+09:00",
+  "updated_at_kst": "2026-12-25T21:52:10+09:00",
   "ended_at_kst": null,
   "verified_posts": 182,
   "checked_channels": 34,
@@ -50,6 +50,7 @@
         "success": true,
         "commit_sha": "34e9f0f7e4e96406560b6dbbf3a006cfb067f253"
       }
-    }
+    },
+    "verified_at_kst": "2026-12-25T21:52:10+09:00"
   }
 }
