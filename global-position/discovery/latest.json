@@ -97,7 +97,7 @@
       "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
     },
     {
-      "items": 1,
+      "items": 0,
       "name": "글로벌 포지션·프라임브로커",
       "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
       "status": "checked",
@@ -140,30 +140,12 @@
     }
   ],
   "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
-  "date_kst": "2026-12-25",
-  "entries": [
-    {
-      "access": "headline_only",
-      "actors": [],
-      "claim_type": "unverified",
-      "direction": "unknown",
-      "event_date": null,
-      "event_key": "headline:0ba9119caf81626f30d899cc",
-      "id": "Dc44102f10138b760",
-      "mechanisms": [],
-      "published_at_kst": "2026-12-24T18:01:37+09:00",
-      "published_date": "2026-12-24",
-      "publisher": "The Dark Side Of The Boom",
-      "source_kind": "candidate",
-      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "Morgan Stanley’s Hedge Fund Christmas Inventory: Out of Memory, Short Nuclear and Loaded Up on Healthcare - The Dark Side Of The Boom",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTm5sT0JrZDJpSmFzMDNmRW10UW9OQlNPZ1RhbEJhYnN4bFNaa0NZZ0p4XzAxM2ZLU3pfOGFhZEZFX3lVWDVTdkE0cEF2ZUdaZHAtaHhIM0dBTDEwbFZPS2pabzRXWWhDVW1DaHNxTVRtNjhoRXlmVHpaYkJCeVlYRm1PZlN3ZUE?oc=5"
-    }
-  ],
-  "generated_at_kst": "2026-12-25T11:59:40.660760+09:00",
+  "date_kst": "2026-12-26",
+  "entries": [],
+  "generated_at_kst": "2026-12-26T11:54:30.603998+09:00",
   "producer": "rss_discovery",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-25T11:59:40.660760+09:00",
-  "window_start_kst": "2026-12-24T11:59:40.660760+09:00",
-  "content_sha256": "718a939fe518c8dae99c4fc029fd7c3f7694f40da0a0184f750d6e05583c92c3"
+  "window_end_kst": "2026-12-26T11:54:30.603998+09:00",
+  "window_start_kst": "2026-12-25T11:54:30.603998+09:00",
+  "content_sha256": "def1e30e2c8d257935f22eca2b72aca19a977e4b0dca15d8349e99eb733fb0e4"
 }

@@ -1,8 +1,8 @@
-# 글로벌 포지션 일보 · 2026-12-25
+# 글로벌 포지션 일보 · 2026-12-26
 
-취합 구간: 2026-12-24T11:59:40.660760+09:00 ~ 2026-12-25T11:59:40.660760+09:00
+취합 구간: 2026-12-25T11:54:30.603998+09:00 ~ 2026-12-26T11:54:30.603998+09:00
 
-발행: 2026-12-25T11:59:40.660760+09:00 · rss_discovery
+발행: 2026-12-26T11:54:30.603998+09:00 · rss_discovery
 
 자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.
 
@@ -73,8 +73,6 @@
 |ID|게시일|발언일|대상|구분|한국어 요약|원문|
 
 |---|---|---|---|---|---|---|
-
-|Dc44102f10138b760|2026-12-24T18:01:37+09:00|미확인||candidate / headline_only / unverified|Morgan Stanley’s Hedge Fund Christmas Inventory: Out of Memory, Short Nuclear and Loaded Up on Healthcare - The Dark Side Of The Boom · 공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.|[https://news.google.com/rss/articles/CBMihwFBVV95cUxPTm5sT0JrZDJpSmFzMDNmRW10UW9OQlNPZ1RhbEJhYnN4bFNaa0NZZ0p4XzAxM2ZLU3pfOGFhZEZFX3lVWDVTdkE0cEF2ZUdaZHAtaHhIM0dBTDEwbFZPS2pabzRXWWhDVW1DaHNxTVRtNjhoRXlmVHpaYkJCeVlYRm1PZlN3ZUE?oc=5](https://news.google.com/rss/articles/CBMihwFBVV95cUxPTm5sT0JrZDJpSmFzMDNmRW10UW9OQlNPZ1RhbEJhYnN4bFNaa0NZZ0p4XzAxM2ZLU3pfOGFhZEZFX3lVWDVTdkE0cEF2ZUdaZHAtaHhIM0dBTDEwbFZPS2pabzRXWWhDVW1DaHNxTVRtNjhoRXlmVHpaYkJCeVlYRm1PZlN3ZUE?oc=5)|
 
 
 ## 수집 범위
