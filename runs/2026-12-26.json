@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-26",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-26T21:14:45+09:00",
-  "updated_at_kst": "2026-12-26T21:16:11+09:00",
+  "updated_at_kst": "2026-12-26T21:17:50+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 224,
@@ -46,5 +46,38 @@
         "error": "Error: GitHub API error 409: {\"message\":\"is at 2f15d7b531a2df241cca305429bffce2b585f0b7 but expected 99eb5cbd0214ad3c73b13ace510d47cf033dca5d\",\"documentation_url\":\"https://docs.git"
       }
     }
-  }
+  },
+  "collection_artifact": {
+    "id": 17911387319,
+    "digest": "sha256:6f5543d49e3ee0a1046274403c02012e40f6131268d0bbc5d4e03a847af08ebd",
+    "posts": 224,
+    "cutoff": "2026-12-26T21:15:12.721675+09:00",
+    "observed": "2026-12-26T21:16:03.567721+09:00"
+  },
+  "partial_channels": [],
+  "unprocessed_channels": [],
+  "report_summary": {
+    "posts": 224,
+    "entries": 112,
+    "top20": 20,
+    "related": 96,
+    "themes": {
+      "T1": 0,
+      "T2": 1,
+      "T3": 0,
+      "T4": 11,
+      "T5": 7,
+      "OTHER": 77
+    },
+    "full": 57,
+    "failed": [
+      "aetherjapanresearch",
+      "bio_shinhan"
+    ],
+    "unprocessed": 0,
+    "media_review": 76,
+    "json_bytes": 112751,
+    "md_bytes": 59300
+  },
+  "publication_results": {}
 }
