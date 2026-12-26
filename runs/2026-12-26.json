@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-26",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-26T21:14:45+09:00",
-  "updated_at_kst": "2026-12-26T21:18:12+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-26T21:18:45+09:00",
+  "ended_at_kst": "2026-12-26T21:18:45+09:00",
   "attempt": 1,
   "verified_posts": 224,
   "checked_channels": 59,
@@ -24,7 +24,8 @@
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "Early report failed: latest.md",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "bio_shinhan: public read failed: ValueError: not an approved public channel preview"
+    "bio_shinhan: public read failed: ValueError: not an approved public channel preview",
+    "76 posts have unreviewed images/attachments"
   ],
   "history": [],
   "collection_request_id": "20261226T211455p0900-daily26",
@@ -110,6 +111,9 @@
       "reports/2026-12-26.md": "5ff4ea4dba2c52632c640e8c43a6ac3673d3ee0f",
       "latest.md": "5ff4ea4dba2c52632c640e8c43a6ac3673d3ee0f",
       "latest.json": "83c808d31d240e991838f70c6661ca49aa332d6d"
-    }
-  }
+    },
+    "ci_status": "success",
+    "ci_run_id": 51946592792
+  },
+  "completion_note": "59 fixed channels processed; 57 fully verified; 224 posts verified. aetherjapanresearch, bio_shinhan and separate SEARFin unavailable on both public preview paths. SEARFin revisions not verified, not confirmed absent. Dated early reports saved; early latest.md had a concurrent commit conflict, and latest.json was deliberately not attempted for the early version. Final four files were published and reread."
 }
