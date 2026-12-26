@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-26",
   "status": "running",
-  "stage": "publishing",
+  "stage": "collecting",
   "started_at_kst": "2026-12-26T21:14:45+09:00",
-  "updated_at_kst": "2026-12-26T21:15:37+09:00",
+  "updated_at_kst": "2026-12-26T21:15:45+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 63,
@@ -12,9 +12,13 @@
   "failed_channels": [
     "searfin"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-26.json",
+    "reports/2026-12-26.md"
+  ],
   "errors": [
-    "searfin: public read failed: ValueError: not an approved public channel preview"
+    "searfin: public read failed: ValueError: not an approved public channel preview",
+    "Early report failed: latest.md"
   ],
   "history": [],
   "collection_request_id": "20261226T211455p0900-daily26",
@@ -24,6 +28,19 @@
   "collection_workflow_run_id": 51946225544,
   "early_report": {
     "checked_channels": 24,
-    "results": {}
+    "results": {
+      "reports/2026-12-26.json": {
+        "success": true,
+        "commit_sha": "f2f55796d340a92c24885900bea86d569e238d63"
+      },
+      "reports/2026-12-26.md": {
+        "success": true,
+        "commit_sha": "99eb5cbd0214ad3c73b13ace510d47cf033dca5d"
+      },
+      "latest.md": {
+        "success": false,
+        "error": "Error: GitHub API error 409: {\"message\":\"is at 2f15d7b531a2df241cca305429bffce2b585f0b7 but expected 99eb5cbd0214ad3c73b13ace510d47cf033dca5d\",\"documentation_url\":\"https://docs.git"
+      }
+    }
   }
 }
