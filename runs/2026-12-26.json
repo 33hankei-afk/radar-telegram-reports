@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2026-12-26T21:14:45+09:00",
-  "updated_at_kst": "2026-12-26T21:17:56+09:00",
+  "updated_at_kst": "2026-12-26T21:18:00+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 224,
@@ -83,6 +83,10 @@
     "reports/2026-12-26.json": {
       "success": true,
       "commit_sha": "d3fe2a1bc40862758050355bfa34ca4edc56348e"
+    },
+    "reports/2026-12-26.md": {
+      "success": true,
+      "commit_sha": "2653829b43d0f2ec338af9e70e851f00a332908a"
     }
   }
 }
