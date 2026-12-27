@@ -2,31 +2,32 @@
   "assessments": {
     "ai_positioning": {
       "confidence": "낮음",
-      "counter_ids": [],
+      "counter_ids": [
+        "E03"
+      ],
       "evidence_ids": [
         "E01"
       ],
-      "label": "한국 반도체 주간 가격 엇갈림, 펀드 노출 미확인",
+      "label": "HBM4E 생산 확인, AI 포지션 전환 미확인",
       "limitations": [
-        "12월 24일 마감까지의 주간 관측입니다.",
-        "당일 gross·net, 신규 쇼트, 롱 청산 및 쇼트커버 분해 자료 없음."
+        "수율·공급 일정·확정 주문 및 글로벌 펀드 장부 미확인."
       ],
-      "summary": "삼성전자는 올랐지만 SK하이닉스와 일부 소부장주는 하락했습니다. 지난 주간 현물 수익률은 종목 차이를 보여줄 뿐, 글로벌 AI 포지션 변화로 볼 수 없습니다."
+      "summary": "HBM4E 양산은 공급 측 새 재료이나 직접 신규 매수 근거는 아닙니다. 직전 주 국내 메모리 대형주의 외국인 순매도와 시점·성격이 다릅니다."
     },
     "korea_path": {
       "confidence": "낮음",
       "counter_ids": [
-        "C01"
+        "E03"
       ],
       "evidence_ids": [
         "E01"
       ],
-      "label": "다음 개장 조건부: 반도체 종목별 수급 확인",
+      "label": "HBM 발표와 외국인 매도 이력 공존, 개장 확인 필요",
       "limitations": [
-        "지난주 가격과 수급 재정리이며 주말 신규 한국 거래가 아닙니다.",
-        "수출통제 논의가 다음 개장 수급에 미칠 영향은 조건부입니다."
+        "주말 산업 뉴스와 직전 주 수급은 28일 개장 매매를 보장하지 않습니다.",
+        "외국인 전체를 헤지펀드로 보지 않습니다."
       ],
-      "summary": "코스피 주간 상승과 반도체 종목별 엇갈림이 공존했습니다. 직전 기관 순매수에도 외국인은 순매도였으므로 다음 개장에는 현물과 지수선물 수급이 함께 개선되는지 확인할 필요가 있습니다."
+      "summary": "HBM4E 발표가 개별 종목에 재료가 될 수 있지만 직전 주 삼성전자·우선주와 SK하이닉스에는 외국인 순매도가 집중됐습니다. 국내 반도체 현물과 지수선물 수급이 함께 개선되는지 확인할 필요가 있습니다."
     },
     "liquidity": {
       "confidence": "낮음",
@@ -34,10 +35,10 @@
       "evidence_ids": [],
       "label": "판단 자료 부족",
       "limitations": [
-        "익일물 지표의 최근 관측일은 12월 23일입니다.",
-        "위안화 관련 기존 표본·옵션 전략은 엔 캐리 실측이 아닙니다."
+        "BOJ 일정만 확인되고 새 회의 의견 본문은 미확보.",
+        "기존 조달·COT 관측은 이번 창의 신규 흐름이 아닙니다."
       ],
-      "summary": "새 레포·마진·베이시스·엔 캐리 청산 관측이 없습니다. 기존 SOFR 4.19%와 일본 물가를 주말 조달 변동으로 재사용하지 않았습니다."
+      "summary": "국채 베이시스·레포·마진이나 엔 캐리 청산의 신규 직접 관측을 확보하지 못했습니다."
     },
     "pressure": {
       "confidence": "낮음",
@@ -45,13 +46,110 @@
       "evidence_ids": [],
       "label": "판단 자료 부족",
       "limitations": [
-        "Goldman 인용 쇼트 비율의 원자료·정의·시각 미확인."
+        "리밸런싱 예상은 체결이 아니고 한국 외국인 수급은 글로벌 장부가 아닙니다."
       ],
-      "summary": "주말 새 글로벌 포지션 관측이 없습니다. 과거 고객 표본 순매도와 연말 리밸런싱 예상은 같은 시점의 반대 체결 자료가 아니므로 우열을 판단하지 않습니다."
+      "summary": "새 프라임브로커 또는 CTA 체결·포지션 근거가 없어 매수·매도 압력 우열을 보류합니다."
     }
   },
   "complete": true,
   "context_entries": [
+    {
+      "access": "full_text",
+      "actors": [
+        "KRX",
+        "Samsung Electronics",
+        "SK hynix",
+        "Hanmi Semiconductor"
+      ],
+      "claim_type": "observed_metric",
+      "direction": "mixed",
+      "event_date": "2026-12-24",
+      "event_key": "krx-weekly-dec21-24-2026",
+      "id": "C01",
+      "mechanisms": [
+        "crowding",
+        "other"
+      ],
+      "published_at_kst": "2026-12-26T09:30:00+09:00",
+      "published_date": "2026-12-26",
+      "publisher": "MoneyToday",
+      "source_kind": "news",
+      "summary_ko": "12월 26일에 나온 주간 리뷰입니다. 코스피 +1.86%, 삼성전자 +3.14%였지만 SK하이닉스 -3.84%, 한미반도체 -7.14%, 대덕전자 -6.24%였습니다. 자동차·방산 일부 종목은 강세를 보였습니다. 집계는 24일 종가까지이며 주말 거래나 헤지펀드 포지션 수치는 아닙니다. 차익실현 해석은 기사 의견입니다.",
+      "title_ko": "12월 21~24일 코스피 상승 속 반도체 종목별 엇갈림",
+      "title_original": "Santa rally sends auto stocks soaring nearly 20% as semiconductor shares retreat",
+      "url": "https://www.mt.co.kr/en/stock/2026/12/26/2026122416554450661"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Unhidea",
+        "BofA 고객 표본",
+        "JPMorgan",
+        "Goldman Sachs"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "mixed",
+      "event_date": null,
+      "event_key": "flow-review-bofa-jpm-goldman-dec26-2026",
+      "id": "C02",
+      "mechanisms": [
+        "fund_flows",
+        "other"
+      ],
+      "published_at_kst": "2026-12-26T09:47:00+09:00",
+      "published_date": "2026-12-26",
+      "publisher": "Unhidea",
+      "source_kind": "news",
+      "summary_ko": "12월 26일 공개 종합은 BofA의 14~18일 고객 주식·ETF 순매도 보도와 다른 집계의 글로벌 펀드 순유입, JPMorgan의 연말 리밸런싱 예상치를 구분합니다. 원 은행 보고서·표본은 독립 검증되지 않았으며, 주말 신규 거래와 확정 매수액으로 채택하지 않았습니다. BofA 고객 집계는 Hartnett의 새 발언이 아닙니다.",
+      "title_ko": "기존 은행 표본·연말 리밸런싱 전망을 비교한 자금흐름 리뷰",
+      "title_original": "Fund Flows: A Phase Review (2026-12-26): U.S. Equities Sell Stocks, Buy ETFs; RMB Shorts Are in Place",
+      "url": "https://unhidea.com/en/articles/topic-brief-t-76404c58c6-2026-12-26-en"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "BlockBeats",
+        "Goldman Sachs Prime Brokerage"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "goldman-prime-shorts-retelling-dec26-2026",
+      "id": "C03",
+      "mechanisms": [
+        "net_exposure"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-26",
+      "publisher": "BlockBeats",
+      "source_kind": "news",
+      "summary_ko": "제목 기반 요약 · 본문 미확인. 제목은 S&P 반등과 Goldman 인용 쇼트 우위를 함께 언급합니다. 공개 기사와 은행 원보고서에 접근하지 못했으며, 비율이 거래량·명목 잔액·신규 주문 중 무엇인지 검증되지 않았습니다. 같은 수치의 재전송은 독립 근거로 집계하지 않았습니다.",
+      "title_ko": "미 주식 반등 중 헤지펀드 쇼트 우위라는 제목",
+      "title_original": "S&P rebounds about 8% in seven trading days; Goldman Sachs data shows hedge fund short positions are 1.8 times long positions",
+      "url": "https://en.theblockbeats.news/flash/384798"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "Reddit r/stocks"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "reddit-stocks-weekend-20261226",
+      "id": "C04",
+      "mechanisms": [
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-26",
+      "publisher": "Reddit r/stocks",
+      "source_kind": "community",
+      "summary_ko": "공개 글은 지난주 거래와 다음 주 계획을 토론하도록 안내했습니다. 게시시각과 참여자 계정 거래를 확인하지 못했으며 기관·CTA·외국인 수급 판단에서 제외했습니다.",
+      "title_ko": "주말 공개 투자 토론: 지난 거래와 다음 주 계획",
+      "title_original": "/r/Stocks Weekend Discussion Saturday - Dec 26, 2026",
+      "url": "https://www.reddit.com/r/stocks/comments/1ytxkow/rstocks_weekend_discussion_saturday_dec_26_2026/"
+    },
     {
       "access": "full_text",
       "actors": [
@@ -63,7 +161,7 @@
       "direction": "mixed",
       "event_date": "2026-12-24",
       "event_key": "krx-weekly-dec21-24-2026",
-      "id": "C01",
+      "id": "C05",
       "mechanisms": [
         "fund_flows"
       ],
@@ -87,7 +185,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-25",
       "event_key": "japan-equities-close-20261225",
-      "id": "C02",
+      "id": "C06",
       "mechanisms": [
         "crowding",
         "other"
@@ -112,7 +210,7 @@
       "direction": "mixed",
       "event_date": "2026-12-25",
       "event_key": "japan-equities-close-20261225",
-      "id": "C03",
+      "id": "C07",
       "mechanisms": [
         "carry_trade",
         "other"
@@ -137,7 +235,7 @@
       "direction": "mixed",
       "event_date": "2026-12-25",
       "event_key": "tokyo-cpi-dec-2026-20261225",
-      "id": "C04",
+      "id": "C08",
       "mechanisms": [
         "rates_credit",
         "carry_trade"
@@ -160,7 +258,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-20261225",
-      "id": "C05",
+      "id": "C09",
       "mechanisms": [
         "other"
       ],
@@ -184,7 +282,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-24",
       "event_key": "us-market-close-20261224",
-      "id": "C06",
+      "id": "C10",
       "mechanisms": [
         "crowding",
         "other"
@@ -208,7 +306,7 @@
       "direction": "mixed",
       "event_date": "2026-12-23",
       "event_key": "sofr-20261223",
-      "id": "C07",
+      "id": "C11",
       "mechanisms": [
         "repo_margin"
       ],
@@ -230,7 +328,7 @@
       "direction": "mixed",
       "event_date": "2026-12-24",
       "event_key": "schwab-holiday-open-20261224",
-      "id": "C08",
+      "id": "C12",
       "mechanisms": [
         "crowding",
         "other"
@@ -256,7 +354,7 @@
       "direction": "mixed",
       "event_date": "2026-12-24",
       "event_key": "kospi-close-20261224",
-      "id": "C09",
+      "id": "C13",
       "mechanisms": [
         "fund_flows"
       ],
@@ -278,7 +376,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "morgan-stanley-prime-year-end-2026",
-      "id": "C10",
+      "id": "C14",
       "mechanisms": [
         "net_exposure"
       ],
@@ -301,7 +399,7 @@
       "direction": "risk_reduce",
       "event_date": null,
       "event_key": "morgan-stanley-prime-year-end-2026",
-      "id": "C11",
+      "id": "C15",
       "mechanisms": [
         "net_exposure",
         "crowding"
@@ -324,7 +422,7 @@
       "direction": "mixed",
       "event_date": null,
       "event_key": "reddit-wsb-20261224",
-      "id": "C12",
+      "id": "C16",
       "mechanisms": [
         "crowding"
       ],
@@ -347,7 +445,7 @@
       "direction": "risk_reduce",
       "event_date": null,
       "event_key": "morgan-stanley-prime-year-end-2026",
-      "id": "C13",
+      "id": "C17",
       "mechanisms": [
         "net_exposure",
         "crowding"
@@ -372,7 +470,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-23",
       "event_key": "us-market-close-20261223",
-      "id": "C14",
+      "id": "C18",
       "mechanisms": [
         "crowding",
         "other"
@@ -395,7 +493,7 @@
       "direction": "mixed",
       "event_date": "2026-11-30",
       "event_key": "bea-nov-2026-pce-20261223",
-      "id": "C15",
+      "id": "C19",
       "mechanisms": [
         "rates_credit"
       ],
@@ -418,7 +516,7 @@
       "direction": "mixed",
       "event_date": "2026-12-22",
       "event_key": "sofr-fred-20261223-observation-20261222",
-      "id": "C16",
+      "id": "C20",
       "mechanisms": [
         "repo_margin"
       ],
@@ -442,7 +540,7 @@
       "direction": "mixed",
       "event_date": "2026-12-23",
       "event_key": "kospi-close-20261223",
-      "id": "C17",
+      "id": "C21",
       "mechanisms": [
         "fund_flows"
       ],
@@ -465,7 +563,7 @@
       "direction": "mixed",
       "event_date": "2026-12-23",
       "event_key": "kospi-close-20261223",
-      "id": "C18",
+      "id": "C22",
       "mechanisms": [
         "fund_flows"
       ],
@@ -489,7 +587,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-21",
       "event_key": "saba-pdx-form4-20261222",
-      "id": "C19",
+      "id": "C23",
       "mechanisms": [
         "long_liquidation"
       ],
@@ -511,7 +609,7 @@
       "direction": "mixed",
       "event_date": "2026-12-16",
       "event_key": "ici-combined-flows-week-20261216",
-      "id": "C20",
+      "id": "C24",
       "mechanisms": [
         "fund_flows"
       ],
@@ -533,7 +631,7 @@
       "direction": "mixed",
       "event_date": null,
       "event_key": "reddit-wsb-discussion-20261223",
-      "id": "C21",
+      "id": "C25",
       "mechanisms": [
         "crowding"
       ],
@@ -560,7 +658,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-22",
       "event_key": "reuters-chip-bill-supply-chain-20261222",
-      "id": "C22",
+      "id": "C26",
       "mechanisms": [
         "crowding",
         "rates_credit",
@@ -588,7 +686,7 @@
       "direction": "mixed",
       "event_date": "2026-12-22",
       "event_key": "citi-max-short-cover-triggers-20261222",
-      "id": "C23",
+      "id": "C27",
       "mechanisms": [
         "cta",
         "short_covering",
@@ -617,7 +715,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-22",
       "event_key": "reuters-us-chips-selloff-20261222",
-      "id": "C24",
+      "id": "C28",
       "mechanisms": [
         "crowding",
         "long_liquidation",
@@ -644,7 +742,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-22",
       "event_key": "korea-foreign-semiconductor-selling-20261222",
-      "id": "C25",
+      "id": "C29",
       "mechanisms": [
         "fund_flows",
         "long_liquidation",
@@ -671,7 +769,7 @@
       "direction": "mixed",
       "event_date": "2026-12-22",
       "event_key": "korea-etf-lp-cushion-foreign-selling-20261222",
-      "id": "C26",
+      "id": "C30",
       "mechanisms": [
         "fund_flows",
         "vol_control"
@@ -694,7 +792,7 @@
       "direction": "mixed",
       "event_date": "2026-12-22",
       "event_key": "reddit-wsb-ai-chip-selloff-20261222",
-      "id": "C27",
+      "id": "C31",
       "mechanisms": [
         "crowding",
         "long_liquidation",
@@ -721,7 +819,7 @@
       "direction": "mixed",
       "event_date": "2026-12-21",
       "event_key": "axios-treasury-buyer-mix-hedge-funds-20261221",
-      "id": "C28",
+      "id": "C32",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -748,7 +846,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-21",
       "event_key": "goldman-year-end-cta-short-cover-20261221",
-      "id": "C29",
+      "id": "C33",
       "mechanisms": [
         "cta",
         "short_covering",
@@ -777,7 +875,7 @@
       "direction": "mixed",
       "event_date": "2026-12-21",
       "event_key": "korea-institutional-buying-foreign-selling-20261221",
-      "id": "C30",
+      "id": "C34",
       "mechanisms": [
         "fund_flows",
         "crowding"
@@ -801,7 +899,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-20",
       "event_key": "bloomberg-em-top-trades-pimco-20261220",
-      "id": "C31",
+      "id": "C35",
       "mechanisms": [
         "rates_credit",
         "carry_trade"
@@ -827,7 +925,7 @@
       "direction": "mixed",
       "event_date": "2026-12-21",
       "event_key": "reuters-global-markets-ai-rates-20261221",
-      "id": "C32",
+      "id": "C36",
       "mechanisms": [
         "crowding",
         "rates_credit",
@@ -851,7 +949,7 @@
       "direction": "mixed",
       "event_date": "2026-12-21",
       "event_key": "reddit-wsb-sentiment-flip-20261221",
-      "id": "C33",
+      "id": "C37",
       "mechanisms": [
         "crowding",
         "short_covering"
@@ -877,7 +975,7 @@
       "direction": "mixed",
       "event_date": "2026-12-11",
       "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
-      "id": "C34",
+      "id": "C38",
       "mechanisms": [
         "crowding",
         "fund_flows"
@@ -902,7 +1000,7 @@
       "direction": "mixed",
       "event_date": "2026-12-18",
       "event_key": "goldman-opex-technical-buying-retransmission-20261218",
-      "id": "C35",
+      "id": "C39",
       "mechanisms": [
         "dealer_gamma",
         "short_covering",
@@ -930,7 +1028,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-10",
       "event_key": "hedgeco-bofa-fms-gs-prime-liquid-risk-20261220",
-      "id": "C36",
+      "id": "C40",
       "mechanisms": [
         "net_exposure",
         "gross_deleveraging",
@@ -956,7 +1054,7 @@
       "direction": "mixed",
       "event_date": "2026-12-20",
       "event_key": "spotgamma-negative-gamma-year-end-20261220",
-      "id": "C37",
+      "id": "C41",
       "mechanisms": [
         "dealer_gamma",
         "vol_control"
@@ -982,7 +1080,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-19",
       "event_key": "sophos-institutional-monitor-flows-over-fundamentals-20261219",
-      "id": "C38",
+      "id": "C42",
       "mechanisms": [
         "cta",
         "short_covering",
@@ -1009,7 +1107,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-16",
       "event_key": "cftc-tff-yen-es-leveraged-funds-20261216",
-      "id": "C39",
+      "id": "C43",
       "mechanisms": [
         "net_exposure",
         "cta",
@@ -1036,7 +1134,7 @@
       "direction": "mixed",
       "event_date": "2026-12-18",
       "event_key": "libella-positioning-sentiment-20261219",
-      "id": "C40",
+      "id": "C44",
       "mechanisms": [
         "dealer_gamma",
         "vol_control",
@@ -1062,7 +1160,7 @@
       "direction": "risk_reduce",
       "event_date": null,
       "event_key": "biggo-korea-semiconductor-hf-exposure-unverified-20261219",
-      "id": "C41",
+      "id": "C45",
       "mechanisms": [
         "net_exposure",
         "long_liquidation",
@@ -1089,7 +1187,7 @@
       "direction": "mixed",
       "event_date": "2026-12-18",
       "event_key": "bofa-flow-show-contrarian-buy-signal-20261218",
-      "id": "C42",
+      "id": "C46",
       "mechanisms": [
         "crowding",
         "short_covering",
@@ -1116,7 +1214,7 @@
       "direction": "mixed",
       "event_date": "2026-12-18",
       "event_key": "reuters-us-year-end-repo-stress-20261218",
-      "id": "C43",
+      "id": "C47",
       "mechanisms": [
         "repo_margin",
         "treasury_basis",
@@ -1143,7 +1241,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-18",
       "event_key": "us-equities-third-day-rally-record-options-expiry-20261218",
-      "id": "C44",
+      "id": "C48",
       "mechanisms": [
         "dealer_gamma",
         "short_covering",
@@ -1170,7 +1268,7 @@
       "direction": "mixed",
       "event_date": "2026-12-16",
       "event_key": "lseg-lipper-us-fund-flows-week-20261216",
-      "id": "C45",
+      "id": "C49",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -1196,7 +1294,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-18",
       "event_key": "kospi-flat-foreign-selling-micron-warning-20261218",
-      "id": "C46",
+      "id": "C50",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -1222,7 +1320,7 @@
       "direction": "mixed",
       "event_date": "2026-12-17",
       "event_key": "spx-triple-witching-negative-dealer-gamma-20261217",
-      "id": "C47",
+      "id": "C51",
       "mechanisms": [
         "dealer_gamma",
         "vol_control",
@@ -1249,7 +1347,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-18",
       "event_key": "pimco-ivascyn-high-yields-high-quality-20261218",
-      "id": "C48",
+      "id": "C52",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -1276,7 +1374,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-18",
       "event_key": "spx-record-expiry-gamma-vanna-charm-20261218",
-      "id": "C49",
+      "id": "C53",
       "mechanisms": [
         "dealer_gamma",
         "short_covering",
@@ -1301,7 +1399,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-ai-options-expiry-sentiment-20261218",
-      "id": "C50",
+      "id": "C54",
       "mechanisms": [
         "crowding",
         "dealer_gamma",
@@ -1327,7 +1425,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-11-30",
       "event_key": "hazeltree-mag7-short-participation-november-2026",
-      "id": "C51",
+      "id": "C55",
       "mechanisms": [
         "crowding",
         "net_exposure",
@@ -1353,7 +1451,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-08",
       "event_key": "graham-tropin-macro-ai-duration-interview-20261208",
-      "id": "C52",
+      "id": "C56",
       "mechanisms": [
         "rates_credit",
         "fund_flows"
@@ -1379,7 +1477,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-17",
       "event_key": "us-equities-broad-tech-rally-close-20261217",
-      "id": "C53",
+      "id": "C57",
       "mechanisms": [
         "short_covering",
         "crowding",
@@ -1407,7 +1505,7 @@
       "direction": "mixed",
       "event_date": "2026-12-17",
       "event_key": "kospi-ai-rebound-institutional-buying-20261217",
-      "id": "C54",
+      "id": "C58",
       "mechanisms": [
         "fund_flows",
         "short_covering",
@@ -1433,7 +1531,7 @@
       "direction": "mixed",
       "event_date": "2026-12-16",
       "event_key": "ici-money-market-assets-week-20261216",
-      "id": "C55",
+      "id": "C59",
       "mechanisms": [
         "fund_flows",
         "repo_margin",
@@ -1458,7 +1556,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-ai-options-rally-sentiment-20261217",
-      "id": "C56",
+      "id": "C60",
       "mechanisms": [
         "crowding",
         "other"
@@ -1482,7 +1580,7 @@
       "direction": "mixed",
       "event_date": "2026-12-14",
       "event_key": "cftc-jpy-noncommercial-futures-20261214",
-      "id": "C57",
+      "id": "C61",
       "mechanisms": [
         "carry_trade",
         "net_exposure"
@@ -1507,7 +1605,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-08",
       "event_key": "graham-tropin-macro-ai-duration-interview-20261208",
-      "id": "C58",
+      "id": "C62",
       "mechanisms": [
         "rates_credit",
         "fund_flows"
@@ -1533,7 +1631,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-16",
       "event_key": "us-equities-tech-semiconductor-rebound-close-20261216",
-      "id": "C59",
+      "id": "C63",
       "mechanisms": [
         "crowding",
         "short_covering",
@@ -1560,7 +1658,7 @@
       "direction": "hedge",
       "event_date": "2026-12-16",
       "event_key": "pimco-stracke-fed-credibility-bond-signals-20261216",
-      "id": "C60",
+      "id": "C64",
       "mechanisms": [
         "rates_credit"
       ],
@@ -1585,7 +1683,7 @@
       "direction": "mixed",
       "event_date": "2026-12-16",
       "event_key": "kospi-tech-rebound-foreign-selling-close-20261216",
-      "id": "C61",
+      "id": "C65",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -1611,7 +1709,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-12",
       "event_key": "goldman-prime-gross-leverage-tech-selling-week-20261212",
-      "id": "C62",
+      "id": "C66",
       "mechanisms": [
         "gross_deleveraging",
         "net_exposure",
@@ -1637,7 +1735,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-daily-options-sentiment-20261216",
-      "id": "C63",
+      "id": "C67",
       "mechanisms": [
         "crowding",
         "other"
@@ -1662,7 +1760,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-11-30",
       "event_key": "hazeltree-mag7-short-participation-november-2026",
-      "id": "C64",
+      "id": "C68",
       "mechanisms": [
         "crowding",
         "net_exposure",
@@ -1689,7 +1787,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-15",
       "event_key": "us-equities-broad-selloff-close-20261215",
-      "id": "C65",
+      "id": "C69",
       "mechanisms": [
         "crowding",
         "long_liquidation",
@@ -1718,7 +1816,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-15",
       "event_key": "bofa-december-fms-hartnett-riskoff-20261215",
-      "id": "C66",
+      "id": "C70",
       "mechanisms": [
         "net_exposure",
         "fund_flows",
@@ -1746,7 +1844,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-15",
       "event_key": "kospi-foreign-selling-ai-rates-20261215",
-      "id": "C67",
+      "id": "C71",
       "mechanisms": [
         "fund_flows",
         "long_liquidation",
@@ -1775,7 +1873,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "bofa-systematic-cta-paths-note-20261211",
-      "id": "C68",
+      "id": "C72",
       "mechanisms": [
         "cta",
         "vol_control",
@@ -1802,7 +1900,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-ai-nvda-sentiment-20261215",
-      "id": "C69",
+      "id": "C73",
       "mechanisms": [
         "crowding",
         "other"
@@ -1827,7 +1925,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-14",
       "event_key": "us-equities-ai-selloff-close-20261214",
-      "id": "C70",
+      "id": "C74",
       "mechanisms": [
         "crowding",
         "long_liquidation",
@@ -1855,7 +1953,7 @@
       "direction": "mixed",
       "event_date": "2026-12-14",
       "event_key": "kospi-institution-rebound-foreign-selling-20261214",
-      "id": "C71",
+      "id": "C75",
       "mechanisms": [
         "fund_flows",
         "net_exposure",
@@ -1881,7 +1979,7 @@
       "direction": "hedge",
       "event_date": "2026-12-14",
       "event_key": "fsb-nbf-leverage-sovereign-bonds-consultation-20261214",
-      "id": "C72",
+      "id": "C76",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -1907,7 +2005,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-wsb-ai-tech-red-discussion-20261214",
-      "id": "C73",
+      "id": "C77",
       "mechanisms": [
         "crowding",
         "other"
@@ -1932,7 +2030,7 @@
       "direction": "mixed",
       "event_date": "2026-12-08",
       "event_key": "cme-bitcoin-leveraged-funds-shorts-20261208",
-      "id": "C74",
+      "id": "C78",
       "mechanisms": [
         "net_exposure",
         "fund_flows",
@@ -1958,7 +2056,7 @@
       "direction": "unknown",
       "event_date": null,
       "event_key": "reddit-ai-financing-monday-question-20261213",
-      "id": "C75",
+      "id": "C79",
       "mechanisms": [
         "crowding",
         "rates_credit"
@@ -1983,7 +2081,7 @@
       "direction": "short_cover",
       "event_date": "2026-12-03",
       "event_key": "goldman-prime-short-covering-week-ended-20261203",
-      "id": "C76",
+      "id": "C80",
       "mechanisms": [
         "short_covering",
         "net_exposure",
@@ -2012,7 +2110,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-11-30",
       "event_key": "hedge-fund-industry-scorecard-gs-prime-20261212",
-      "id": "C77",
+      "id": "C81",
       "mechanisms": [
         "gross_deleveraging",
         "net_exposure",
@@ -2039,7 +2137,7 @@
       "direction": "mixed",
       "event_date": "2026-12-11",
       "event_key": "reuters-us-stocks-rebound-20261211",
-      "id": "C78",
+      "id": "C82",
       "mechanisms": [
         "short_covering",
         "crowding",
@@ -2066,7 +2164,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "bofa-flow-show-cloud9-riskoff-20261211",
-      "id": "C79",
+      "id": "C83",
       "mechanisms": [
         "fund_flows",
         "crowding",
@@ -2095,7 +2193,7 @@
       "direction": "risk_reduce",
       "event_date": "2026-12-11",
       "event_key": "yonhap-kospi-ai-funding-crash-20261211",
-      "id": "C80",
+      "id": "C84",
       "mechanisms": [
         "long_liquidation",
         "fund_flows",
@@ -2121,7 +2219,7 @@
       "direction": "hedge",
       "event_date": "2026-12-09",
       "event_key": "pimco-wilding-hawkish-fed-peaking-economy-20261209",
-      "id": "C81",
+      "id": "C85",
       "mechanisms": [
         "rates_credit",
         "fund_flows",
@@ -2148,7 +2246,7 @@
       "direction": "short_cover",
       "event_date": null,
       "event_key": "citi-global-equity-positioning-short-covering-week-20261208",
-      "id": "C82",
+      "id": "C86",
       "mechanisms": [
         "short_covering",
         "net_exposure",
@@ -2175,7 +2273,7 @@
       "direction": "risk_add",
       "event_date": "2026-12-07",
       "event_key": "sophos-systematic-buying-squeeze-20261207",
-      "id": "C83",
+      "id": "C87",
       "mechanisms": [
         "net_exposure",
         "cta",
@@ -2204,7 +2302,7 @@
       "direction": "unknown",
       "event_date": "2026-11-10",
       "event_key": "bloomberg-volatility-forum-tuteja-20261110",
-      "id": "C84",
+      "id": "C88",
       "mechanisms": [
         "crowding",
         "dealer_gamma",
@@ -2232,7 +2330,7 @@
       "direction": "mixed",
       "event_date": "2026-12-04",
       "event_key": "cepr-euro-sovereign-repo-hf-20261204",
-      "id": "C85",
+      "id": "C89",
       "mechanisms": [
         "treasury_basis",
         "repo_margin",
@@ -2260,7 +2358,7 @@
       "direction": "short_cover",
       "event_date": "2026-12-01",
       "event_key": "citadel-technicals-healing-20261202",
-      "id": "C86",
+      "id": "C90",
       "mechanisms": [
         "short_covering",
         "cta",
@@ -2281,223 +2379,219 @@
     {
       "change": "미확인",
       "evidence_ids": [
-        "C84"
+        "C88"
       ],
       "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
       "id": "tuteja",
       "institution": "Goldman Sachs",
       "name": "Shawn Tuteja",
       "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
-      "summary_ko": "12월 27일 Goldman·Bloomberg·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 4일 공개된 11월 10일 Bloomberg 포럼의 AI 투자와 변동성 관점(이전 자료)."
+      "summary_ko": "12월 28일 Goldman·Bloomberg·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 4일 공개된 11월 10일 Bloomberg 포럼의 AI 투자와 변동성 관점(이전 자료)."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C42",
-        "C66",
-        "C79"
+        "C46",
+        "C70",
+        "C83"
       ],
       "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
       "id": "hartnett",
       "institution": "BofA Global Research",
       "name": "Michael Hartnett",
       "role": "최고 투자전략가 · Flow Show",
-      "summary_ko": "12월 27일 Flow Show·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 18일 공개 보도의 과매도 신호와 반등 지속성 경계(이전 관점). 고객 거래 표본 리뷰는 해당 인물의 새 발언이 아닙니다."
+      "summary_ko": "12월 28일 BofA Flow Show·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 18일 보도된 과매도 신호와 반등 지속성 경계(이전 자료). 연말 고객 흐름의 재인용은 별개입니다."
     },
     {
       "change": "미확인",
       "evidence_ids": [
-        "C48",
-        "C60",
-        "C81"
+        "C52",
+        "C64",
+        "C85"
       ],
       "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
       "id": "pimco",
       "institution": "PIMCO",
       "name": "PIMCO",
       "role": "기관 · Ivascyn / Balls / Wilding 등",
-      "summary_ko": "12월 27일 PIMCO 공식·언론에서 Ivascyn/Balls/Wilding 등을 재검색한 범위에서 새 발언 없음. 마지막 확인: 12월 18일 Ivascyn 공식 영상의 우량채·현금 재투자 위험(이전 관점)."
+      "summary_ko": "12월 28일 PIMCO 공식·언론에서 Ivascyn/Balls/Wilding 등을 재검색한 범위에서 새 발언 없음. 마지막 확인: 12월 18일 Ivascyn 공식 영상의 우량채·현금 재투자 위험(이전 자료). 후보 2건은 펀드 배당·재무 지표 화면이지 새 전망이 아닙니다."
     }
   ],
   "coverage": [
     {
       "name": "Shawn Tuteja",
-      "note": "12월 27일 Goldman·Bloomberg·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 4일 공개된 11월 10일 Bloomberg 포럼의 AI 투자와 변동성 관점(이전 자료).",
+      "note": "12월 28일 Goldman·Bloomberg·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 4일 공개된 11월 10일 Bloomberg 포럼의 AI 투자와 변동성 관점(이전 자료).",
       "status": "checked",
       "url": "https://www.goldmansachs.com/insights/the-markets/shawn-tuteja-on-bubble-concerns-and-the-ai-trade"
     },
     {
       "name": "Michael Hartnett / BofA Flow Show",
-      "note": "12월 27일 Flow Show·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 18일 공개 보도의 과매도 신호와 반등 지속성 경계(이전 관점). 고객 거래 표본 리뷰는 해당 인물의 새 발언이 아닙니다.",
+      "note": "12월 28일 BofA Flow Show·공개 언론 검색 범위에서 새 발언 없음. 마지막 확인: 12월 18일 보도된 과매도 신호와 반등 지속성 경계(이전 자료). 연말 고객 흐름의 재인용은 별개입니다.",
       "status": "checked",
-      "url": "https://thedarksideoftheboom.substack.com/p/bofas-global-breadth-buy-signal-fires"
+      "url": "https://www.investing.com/news/stock-market-news/these-9-crowded-quality-havens-are-exposed-to-a-bond-rotation-bofas-hartnett-5081365"
     },
     {
       "name": "PIMCO / Ivascyn·Balls·Wilding",
-      "note": "12월 27일 PIMCO 공식·언론에서 Ivascyn/Balls/Wilding 등을 재검색한 범위에서 새 발언 없음. 마지막 확인: 12월 18일 Ivascyn 공식 영상의 우량채·현금 재투자 위험(이전 관점).",
+      "note": "12월 28일 PIMCO 공식·언론에서 Ivascyn/Balls/Wilding 등을 재검색한 범위에서 새 발언 없음. 마지막 확인: 12월 18일 Ivascyn 공식 영상의 우량채·현금 재투자 위험(이전 자료). 후보 2건은 펀드 배당·재무 지표 화면이지 새 전망이 아닙니다.",
       "status": "checked",
-      "url": "https://www.pimco.com/gbl/en/insights/a-hawkish-fed-meets-a-peaking-economy"
+      "url": "https://www.pimco.com/gb/en"
     },
     {
-      "name": "헤지펀드·프라임브로커·롱/숏·gross/net",
-      "note": "Goldman 재인용 제목 다수 확인. BlockBeats·GMT EIGHT·Substack 일부 원문 미접근. 원보고서와 비율 정의 미확인, 신규 쇼트·롱 청산·숏커버 분해 불가.",
+      "name": "프라임브로커 gross/net·롱/숏·디레버리징",
+      "note": "공개 언론과 기존 Goldman 주말 해설 재검색. 새 고객 원장이나 순·총노출, 롱 청산·신규 쇼트·숏커버 분해 미확인.",
       "status": "partial",
-      "url": "https://en.theblockbeats.news/flash/384798"
+      "url": null
     },
     {
       "name": "CTA·변동성 목표·딜러 감마",
-      "note": "SpotGamma·Goldman·공개 시장 모델 및 보도 검색. 기존 감마 분석·연말 시나리오 외 새 직접 관측 미확인.",
+      "note": "Goldman 연말 리밸런싱 및 SpotGamma 등 검색. 종전 시나리오를 체결이나 새 관측으로 채택하지 않음.",
       "status": "partial",
       "url": "https://spotgamma.com/why-spx-7250-matters-into-year-end/"
     },
     {
       "name": "펀드·ETF 자금흐름",
-      "note": "새 리뷰는 기존 BofA 고객 표본과 기간이 다른 추산 재조합. ICI·LSEG·Reuters 검색에서 해당 창의 원천 신규 집계는 확인 못함.",
+      "note": "공개 ICI 원문과 주말 ETF 집계 리뷰 확인. ICI 신규 관측은 이 창에 없고 24일 공개 머니마켓 자산은 이전 자료. 주말 요약을 글로벌 펀드 장부로 보지 않음.",
       "status": "partial",
-      "url": "https://unhidea.com/en/articles/topic-brief-t-76404c58c6-2026-12-26-en"
+      "url": "https://www.ici.org/research/stats/mmf?form=MG0AV3"
     },
     {
       "name": "국채 베이시스·레포·마진·엔 캐리",
-      "note": "FRED 최신 공개는 23일 SOFR 4.19%, 다음 공개 예정일 28일 표기. Reuters·공개 검색에서 기말물 조달·헤어컷·마진콜·엔 캐리 청산 규모 신규 실측 미확인.",
+      "note": "새 직접 실측 미확인. BOJ 일정상 28일 08:50 예정이지만 회의 의견 최신 본문은 확인 가능한 목록에서 확보 못해 정책 해석 제외. FRED 기존 SOFR 수치는 재집계하지 않음.",
       "status": "partial",
-      "url": "https://fred.stlouisfed.org/series/SOFR/query/131878292"
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
     },
     {
       "name": "CFTC COT·13F",
-      "note": "CFTC 공개 일정 확인, 이번 창에 검증된 새 공시 수치 미채택. COT는 관측일과 공시 시각이 다르고 보고군 합산; 13F는 쇼트·현금·대부분 파생 미포함.",
+      "note": "열람한 CFTC TFF 선물 단독 원문 최신 관측 표기는 12월 21일. 후속 포지션 수치 미확보, 일정만으로 공표 성공을 간주하지 않음. COT는 시차가 있는 보고군 합산이고 13F는 쇼트·현금·대부분 파생 미포함.",
       "status": "partial",
-      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm?page=1"
+      "url": "https://www.cftc.gov/dea/futures/financial_lf.htm"
     },
     {
-      "name": "한국 전달 경로",
-      "note": "26일 공개 주간 리뷰와 26일 오전 창 이전 수급 보도 확인. 24일 최종 종가와 주간 종목 비교이며 새 현물·선물 수급이 아님.",
+      "name": "한국장 전달",
+      "note": "회사 발표와 직전 주 거래소 인용 수급을 구분. 취합 시점 월요일 정규장 신규 수급은 확보하지 않았고 전망은 조건부.",
       "status": "checked",
-      "url": "https://www.mt.co.kr/en/stock/2026/12/26/2026122416554450661"
+      "url": "https://www.etoday.co.kr/news/view/2665439?trc=right_hot_news"
     },
     {
       "name": "언론·공식 원문",
-      "note": "MoneyToday·Financial News·FRED·Unhidea 본문 확인. BlockBeats·GMT EIGHT·Substack 인용 원문과 News1 원문 일부 접근 실패를 별도 기록.",
+      "note": "Reuters·SK하이닉스·이투데이 본문 확인. 일부 주말 전망 본문 미접근·BOJ 의견 미확보는 시장 판단에서 제외.",
       "status": "partial",
-      "url": "https://www.mt.co.kr/en/stock/2026/12/26/2026122416554450661"
+      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
     },
     {
       "name": "공개 커뮤니티",
-      "note": "Reddit r/stocks 및 r/wallstreetbets 주말 글 열람. 날짜만 확인한 스레드는 미검증 의견으로만 분리.",
+      "note": "Reddit 원문 열람. 자기보고 의견은 판단 제외.",
       "status": "checked",
-      "url": "https://www.reddit.com/r/stocks/comments/1ytxkow/rstocks_weekend_discussion_saturday_dec_26_2026/"
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yv2u47/what_are_your_moves_tomorrow_december_28_2026/"
     },
     {
       "name": "RSS 후보 수집",
-      "note": "12월 26일 11:54 KST에 생성된 원격 후보 수집 완료본은 0건. 수집 실패가 아니며 공개 웹에서 별도 검색·검증했습니다.",
+      "note": "12월 27일 11:27 KST 생성 수집 완료본 2건. PIMCO 배당·수익성 화면으로 창 외 게시이며 포지션 또는 전망 자료 아님. 공개 웹 검증·발행과 별개.",
       "status": "checked",
       "url": "https://github.com/33hankei-afk/radar-telegram-reports/blob/main/global-position/discovery/latest.json"
     }
   ],
-  "coverage_note": "신규 게시시각 확인 2건(과거 거래 주간 리뷰·기존 표본 종합), 날짜만 확인한 제목·커뮤니티 2건(판단 제외), 이전 자료 86건. 원격 RSS 후보 수집 완료 0건이며 공개 웹 검증과 별개입니다. 핵심 대상 새 발언은 검색 범위에서 0건. 새 글로벌 헤지펀드 장부와 조달·캐리 실측은 확인 못했습니다.",
-  "date_kst": "2026-12-27",
+  "coverage_note": "신규 게시 목록 4건(시각 확인 2건, 날짜만 확인한 자료는 판단 제외), 이전 자료 90건. HBM4E 발표·보도는 같은 사건. 새 핵심 발언 0건은 검색 범위에 한정. RSS 후보 2건 수집 완료, 분석은 공개 웹 별도 검증. 새 펀드 장부와 조달 실측 미확인.",
+  "date_kst": "2026-12-28",
   "entries": [
     {
       "access": "full_text",
       "actors": [
-        "KRX",
-        "Samsung Electronics",
         "SK hynix",
-        "Hanmi Semiconductor"
+        "Reuters"
+      ],
+      "claim_type": "reported_flow",
+      "direction": "mixed",
+      "event_date": "2026-12-27",
+      "event_key": "sk-hynix-hbm4e-mass-production-20261227",
+      "id": "E01",
+      "mechanisms": [
+        "other"
+      ],
+      "published_at_kst": "2026-12-27T09:12:25+09:00",
+      "published_date": "2026-12-27",
+      "publisher": "Reuters",
+      "source_kind": "news",
+      "summary_ko": "12월 27일 SK하이닉스는 차세대 AI 메모리 8단 HBM4E 생산을 시작했다고 밝혔습니다. 로이터가 인용한 회사 측 설명은 복수 고객의 제품 검증에 양산품을 공급할 수 있다는 것이며, 고객 공급 개시 시점은 밝히지 않았습니다. 개별 기업 생산 이벤트로 헤지펀드의 신규 롱·숏커버나 확정 매출이 아닙니다.",
+      "title_ko": "SK하이닉스 8단 HBM4E 양산 개시, 고객 공급 시점 미공개",
+      "title_original": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "SK hynix"
+      ],
+      "claim_type": "opinion",
+      "direction": "mixed",
+      "event_date": "2026-12-27",
+      "event_key": "sk-hynix-hbm4e-mass-production-20261227",
+      "id": "E02",
+      "mechanisms": [
+        "other"
+      ],
+      "published_at_kst": null,
+      "published_date": "2026-12-27",
+      "publisher": "SK hynix Newsroom",
+      "source_kind": "primary",
+      "summary_ko": "회사 원문은 12월 27일자로 8단 32GB HBM4E 개발 완료와 조기 양산을 발표했습니다. 향후 수요에 맞춰 물량을 늘린다는 설명이며, 로이터 보도와 같은 사건입니다. 공식 페이지의 게시시각은 확인되지 않아 이 항목 자체는 24시간 판단 근거로 사용하지 않았습니다.",
+      "title_ko": "SK하이닉스 공식 발표: 8단 32GB HBM4E 양산",
+      "title_original": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    },
+    {
+      "access": "full_text",
+      "actors": [
+        "KRX",
+        "외국인 투자자",
+        "국내 기관",
+        "하나증권"
       ],
       "claim_type": "observed_metric",
       "direction": "mixed",
       "event_date": "2026-12-24",
       "event_key": "krx-weekly-dec21-24-2026",
-      "id": "E01",
-      "mechanisms": [
-        "crowding",
-        "other"
-      ],
-      "published_at_kst": "2026-12-26T09:30:00+09:00",
-      "published_date": "2026-12-26",
-      "publisher": "MoneyToday",
-      "source_kind": "news",
-      "summary_ko": "12월 26일에 나온 주간 리뷰입니다. 코스피 +1.86%, 삼성전자 +3.14%였지만 SK하이닉스 -3.84%, 한미반도체 -7.14%, 대덕전자 -6.24%였습니다. 자동차·방산 일부 종목은 강세를 보였습니다. 집계는 24일 종가까지이며 주말 거래나 헤지펀드 포지션 수치는 아닙니다. 차익실현 해석은 기사 의견입니다.",
-      "title_ko": "12월 21~24일 코스피 상승 속 반도체 종목별 엇갈림",
-      "title_original": "Santa rally sends auto stocks soaring nearly 20% as semiconductor shares retreat",
-      "url": "https://www.mt.co.kr/en/stock/2026/12/26/2026122416554450661"
-    },
-    {
-      "access": "full_text",
-      "actors": [
-        "Unhidea",
-        "BofA 고객 표본",
-        "JPMorgan",
-        "Goldman Sachs"
-      ],
-      "claim_type": "reported_flow",
-      "direction": "mixed",
-      "event_date": null,
-      "event_key": "flow-review-bofa-jpm-goldman-dec26-2026",
-      "id": "E02",
-      "mechanisms": [
-        "fund_flows",
-        "other"
-      ],
-      "published_at_kst": "2026-12-26T09:47:00+09:00",
-      "published_date": "2026-12-26",
-      "publisher": "Unhidea",
-      "source_kind": "news",
-      "summary_ko": "12월 26일 공개 종합은 BofA의 14~18일 고객 주식·ETF 순매도 보도와 다른 집계의 글로벌 펀드 순유입, JPMorgan의 연말 리밸런싱 예상치를 구분합니다. 원 은행 보고서·표본은 독립 검증되지 않았으며, 주말 신규 거래와 확정 매수액으로 채택하지 않았습니다. BofA 고객 집계는 Hartnett의 새 발언이 아닙니다.",
-      "title_ko": "기존 은행 표본·연말 리밸런싱 전망을 비교한 자금흐름 리뷰",
-      "title_original": "Fund Flows: A Phase Review (2026-12-26): U.S. Equities Sell Stocks, Buy ETFs; RMB Shorts Are in Place",
-      "url": "https://unhidea.com/en/articles/topic-brief-t-76404c58c6-2026-12-26-en"
-    },
-    {
-      "access": "headline_only",
-      "actors": [
-        "BlockBeats",
-        "Goldman Sachs Prime Brokerage"
-      ],
-      "claim_type": "unverified",
-      "direction": "unknown",
-      "event_date": null,
-      "event_key": "goldman-prime-shorts-retelling-dec26-2026",
       "id": "E03",
       "mechanisms": [
-        "net_exposure"
+        "fund_flows",
+        "crowding"
       ],
-      "published_at_kst": null,
-      "published_date": "2026-12-26",
-      "publisher": "BlockBeats",
+      "published_at_kst": "2026-12-27T08:55:00+09:00",
+      "published_date": "2026-12-27",
+      "publisher": "이투데이",
       "source_kind": "news",
-      "summary_ko": "제목 기반 요약 · 본문 미확인. 제목은 S&P 반등과 Goldman 인용 쇼트 우위를 함께 언급합니다. 공개 기사와 은행 원보고서에 접근하지 못했으며, 비율이 거래량·명목 잔액·신규 주문 중 무엇인지 검증되지 않았습니다. 같은 수치의 재전송은 독립 근거로 집계하지 않았습니다.",
-      "title_ko": "미 주식 반등 중 헤지펀드 쇼트 우위라는 제목",
-      "title_original": "S&P rebounds about 8% in seven trading days; Goldman Sachs data shows hedge fund short positions are 1.8 times long positions",
-      "url": "https://en.theblockbeats.news/flash/384798"
+      "summary_ko": "12월 27일 보도. 직전 주 코스피는 +1.86%, 정규장·애프터마켓 합산 기관은 3조 8,221억원 순매수, 외국인은 1조 9,529억원 순매도였습니다. 삼성전자 보통주·우선주와 SK하이닉스 합산 외국인 순매도는 1조 7,412억원. 하나증권의 반도체 이익 전망 하향은 추정치이며, 28일 실시간 수급이 아닙니다.",
+      "title_ko": "직전 주 외국인, 삼성전자·우선주와 SK하이닉스에서 1조 7,412억원 순매도",
+      "title_original": "반도체 이익 전망 3주째 하향…새해 코스피 반등 조건은",
+      "url": "https://www.etoday.co.kr/news/view/2665439?trc=right_hot_news"
     },
     {
       "access": "full_text",
       "actors": [
-        "Reddit r/stocks"
+        "Reddit r/wallstreetbets"
       ],
       "claim_type": "unverified",
       "direction": "unknown",
       "event_date": null,
-      "event_key": "reddit-stocks-weekend-20261226",
+      "event_key": "wsb-next-session-20261228",
       "id": "E04",
       "mechanisms": [
         "other"
       ],
       "published_at_kst": null,
-      "published_date": "2026-12-26",
-      "publisher": "Reddit r/stocks",
+      "published_date": "2026-12-27",
+      "publisher": "Reddit r/wallstreetbets",
       "source_kind": "community",
-      "summary_ko": "공개 글은 지난주 거래와 다음 주 계획을 토론하도록 안내했습니다. 게시시각과 참여자 계정 거래를 확인하지 못했으며 기관·CTA·외국인 수급 판단에서 제외했습니다.",
-      "title_ko": "주말 공개 투자 토론: 지난 거래와 다음 주 계획",
-      "title_original": "/r/Stocks Weekend Discussion Saturday - Dec 26, 2026",
-      "url": "https://www.reddit.com/r/stocks/comments/1ytxkow/rstocks_weekend_discussion_saturday_dec_26_2026/"
+      "summary_ko": "공개 댓글의 개별 방향·옵션 거래 계획은 자기보고 의견입니다. 정확한 게시시각과 실제 보유·체결 여부를 확인하지 못해 시장 평가에서 제외했습니다.",
+      "title_ko": "월요일 거래 계획과 옵션 방향 추측을 다룬 토론",
+      "title_original": "What Are Your Moves Tomorrow, December 28, 2026",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1yv2u47/what_are_your_moves_tomorrow_december_28_2026/"
     }
   ],
-  "generated_at_kst": "2026-12-27T08:12:21+09:00",
+  "generated_at_kst": "2026-12-28T08:54:25+09:00",
   "producer": "gpt_verified",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-27T08:12:07+09:00",
-  "window_start_kst": "2026-12-26T08:12:07+09:00",
-  "content_sha256": "d72ce9d9ed9c026dde0f248e1fe45b152736edf5674d52306b2570c2071b4012"
+  "window_end_kst": "2026-12-28T08:54:06+09:00",
+  "window_start_kst": "2026-12-27T08:54:06+09:00",
+  "content_sha256": "a09b6edd76073653856e04fd9796168d7076ed376bda78bd7d0df5e27ea16be3"
 }
