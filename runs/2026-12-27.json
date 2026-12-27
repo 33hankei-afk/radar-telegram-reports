@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2026-12-27T21:17:35+09:00",
-  "updated_at_kst": "2026-12-27T21:21:43+09:00",
+  "updated_at_kst": "2026-12-27T21:21:48+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 219,
@@ -17,7 +17,8 @@
   "published_paths": [
     "reports/2026-12-27.json",
     "reports/2026-12-27.md",
-    "latest.md"
+    "latest.md",
+    "latest.json"
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
@@ -154,6 +155,10 @@
     "latest.md": {
       "success": true,
       "commit_sha": "c3c3db77aee478d7cd45e790e44b4a61d2d5a683"
+    },
+    "latest.json": {
+      "success": true,
+      "commit_sha": "cb4915e6c6641cae1031f20eccafaf09be081292"
     }
   }
 }
