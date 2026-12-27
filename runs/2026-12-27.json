@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-27",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-27T21:17:35+09:00",
-  "updated_at_kst": "2026-12-27T21:20:38+09:00",
+  "updated_at_kst": "2026-12-27T21:21:34+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 219,
@@ -108,5 +108,39 @@
     "evidence_path": "collection/snapshots/20261227T211900p0900-retry27.json",
     "report_published": false,
     "workflow_run_id": 52107448554
-  }
+  },
+  "collection_artifact": {
+    "id": 17975820931,
+    "digest": "sha256:2d8e64f44bc9c0f94f4139b1e02bcdb55af2d1af969727e2d4b20996ff6a982c",
+    "posts": 219,
+    "snapshot_matched": 219,
+    "cutoff": "2026-12-27T21:19:13.158086+09:00",
+    "observed": "2026-12-27T21:20:15.722181+09:00"
+  },
+  "partial_channels": [],
+  "unprocessed_channels": [],
+  "report_summary": {
+    "posts": 219,
+    "entries": 98,
+    "top20": 20,
+    "related": 85,
+    "themes": {
+      "T1": 1,
+      "T2": 3,
+      "T3": 1,
+      "T4": 23,
+      "T5": 4,
+      "OTHER": 53
+    },
+    "full": 57,
+    "failed": [
+      "aetherjapanresearch",
+      "bio_shinhan"
+    ],
+    "unprocessed": 0,
+    "media_review": 68,
+    "json_bytes": 100593,
+    "md_bytes": 54903
+  },
+  "publication_results": {}
 }
