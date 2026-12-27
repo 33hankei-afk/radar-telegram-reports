@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-27",
   "status": "running",
-  "stage": "publishing",
+  "stage": "collecting",
   "started_at_kst": "2026-12-27T21:17:35+09:00",
-  "updated_at_kst": "2026-12-27T21:18:19+09:00",
+  "updated_at_kst": "2026-12-27T21:18:27+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 78,
@@ -12,9 +12,14 @@
   "failed_channels": [
     "searfin"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-27.json",
+    "reports/2026-12-27.md",
+    "latest.md"
+  ],
   "errors": [
-    "searfin: public read failed: ValueError: not an approved public channel preview"
+    "searfin: public read failed: ValueError: not an approved public channel preview",
+    "Early report failed: latest.json (Concurrent commit conflict)"
   ],
   "history": [],
   "collection_request_id": "20261227T211744p0900-daily27",
@@ -24,6 +29,23 @@
   "collection_workflow_run_id": 52107302686,
   "early_report": {
     "checked_channels": 14,
-    "results": {}
+    "results": {
+      "reports/2026-12-27.json": {
+        "success": true,
+        "commit_sha": "31af9ba9d896dee36eb7d97de9c3795d94828f73"
+      },
+      "reports/2026-12-27.md": {
+        "success": true,
+        "commit_sha": "75364624df8229ca3c763fed34af87a6a77e6d7b"
+      },
+      "latest.md": {
+        "success": true,
+        "commit_sha": "e977bd06042827750a35c59351a7c3f272f7122d"
+      },
+      "latest.json": {
+        "success": false,
+        "error": "Concurrent commit conflict"
+      }
+    }
   }
 }
