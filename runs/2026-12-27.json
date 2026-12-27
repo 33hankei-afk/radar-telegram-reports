@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-27T21:17:35+09:00",
-  "updated_at_kst": "2026-12-27T21:20:14+09:00",
+  "updated_at_kst": "2026-12-27T21:20:23+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 122,
@@ -22,7 +22,8 @@
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "Early report failed: latest.json (Concurrent commit conflict)",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "collector/checkpoint failed: HTTPError"
+    "collector/checkpoint failed: HTTPError",
+    "bio_shinhan: public read failed: ValueError: not an approved public channel preview"
   ],
   "history": [],
   "collection_request_id": "20261227T211744p0900-daily27",
@@ -80,7 +81,31 @@
   "collection_retry": {
     "id": "20261227T211900p0900-retry27",
     "commit": "eee2e0b6551a1e4df56ee6e59676e7c81b268407",
-    "checked_channels": 54,
-    "verified_posts": 199
+    "checked_channels": 59,
+    "verified_posts": 219,
+    "schema": "telegram_collection_status_v1",
+    "request_id": "20261227T211900p0900-retry27",
+    "date_kst": "2026-12-27",
+    "execution_date_kst": "2026-12-27",
+    "status": "partial",
+    "stage": "finished",
+    "started_at_kst": "2026-12-27T21:19:13.158086+09:00",
+    "updated_at_kst": "2026-12-27T21:20:15.722155+09:00",
+    "ended_at_kst": "2026-12-27T21:20:15.722174+09:00",
+    "verified_full_channels": 57,
+    "searfin_status": "failed",
+    "failed_channels": [
+      "searfin",
+      "aetherjapanresearch",
+      "bio_shinhan"
+    ],
+    "errors": [
+      "searfin: public read failed: ValueError: not an approved public channel preview",
+      "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+      "bio_shinhan: public read failed: ValueError: not an approved public channel preview"
+    ],
+    "evidence_path": "collection/snapshots/20261227T211900p0900-retry27.json",
+    "report_published": false,
+    "workflow_run_id": 52107448554
   }
 }
