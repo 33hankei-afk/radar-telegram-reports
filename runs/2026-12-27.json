@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-27",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-27T21:17:35+09:00",
-  "updated_at_kst": "2026-12-27T21:21:51+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-27T21:22:08+09:00",
+  "ended_at_kst": "2026-12-27T21:22:08+09:00",
   "attempt": 1,
   "verified_posts": 219,
   "checked_channels": 59,
@@ -25,7 +25,8 @@
     "Early report failed: latest.json (Concurrent commit conflict)",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
     "collector/checkpoint failed: HTTPError",
-    "bio_shinhan: public read failed: ValueError: not an approved public channel preview"
+    "bio_shinhan: public read failed: ValueError: not an approved public channel preview",
+    "68 posts have unreviewed images/attachments"
   ],
   "history": [],
   "collection_request_id": "20261227T211900p0900-retry27",
@@ -172,6 +173,9 @@
       "reports/2026-12-27.md": "574c51be45e61ddabe46036bfd35a759ed8553a3",
       "latest.md": "574c51be45e61ddabe46036bfd35a759ed8553a3",
       "latest.json": "14d61baf1e6b3cf68d3979995d13d1a07c56c6a1"
-    }
-  }
+    },
+    "ci_status": "success",
+    "ci_run_id": 52107782732
+  },
+  "completion_note": "Initial collection stopped at 24 fixed channels with a checkpoint HTTPError. One retry processed all 59, fully verifying 57 and providing 219 verified posts. aetherjapanresearch, bio_shinhan, and separate SEARFin were not available as public previews; absence is not established. Dated early files and latest.md saved, early latest.json hit a concurrent commit conflict. Final four files published and re-read."
 }
