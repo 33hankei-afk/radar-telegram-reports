@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-27T21:17:35+09:00",
-  "updated_at_kst": "2026-12-27T21:19:55+09:00",
+  "updated_at_kst": "2026-12-27T21:20:04+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 122,
@@ -80,7 +80,7 @@
   "collection_retry": {
     "id": "20261227T211900p0900-retry27",
     "commit": "eee2e0b6551a1e4df56ee6e59676e7c81b268407",
-    "checked_channels": 34,
-    "verified_posts": 190
+    "checked_channels": 44,
+    "verified_posts": 196
   }
 }
