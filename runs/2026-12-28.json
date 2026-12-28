@@ -3,19 +3,21 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-28T21:14:29+09:00",
-  "updated_at_kst": "2026-12-28T21:15:32+09:00",
+  "updated_at_kst": "2026-12-28T21:15:40+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 436,
-  "checked_channels": 14,
-  "verified_full_channels": 14,
+  "verified_posts": 563,
+  "checked_channels": 24,
+  "verified_full_channels": 23,
   "failed_channels": [
-    "searfin"
+    "searfin",
+    "aetherjapanresearch"
   ],
   "published_paths": [],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
-    "Early report failed: reports/2026-12-28.json (Concurrent commit conflict)"
+    "Early report failed: reports/2026-12-28.json (Concurrent commit conflict)",
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
   ],
   "history": [],
   "collection_request_id": "20261228T211439p0900-daily28",
