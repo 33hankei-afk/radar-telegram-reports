@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2026-12-28T21:14:29+09:00",
-  "updated_at_kst": "2026-12-28T21:17:32+09:00",
+  "updated_at_kst": "2026-12-28T21:17:35+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 930,
@@ -14,7 +14,9 @@
     "aetherjapanresearch",
     "bio_shinhan"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-28.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "Early report failed: reports/2026-12-28.json (Concurrent commit conflict)",
@@ -72,5 +74,10 @@
     "json_bytes": 306151,
     "md_bytes": 156266
   },
-  "publication_results": {}
+  "publication_results": {
+    "reports/2026-12-28.json": {
+      "success": true,
+      "commit_sha": "017983ffb7f7266ccf57145d9655a8bb1548baca"
+    }
+  }
 }
