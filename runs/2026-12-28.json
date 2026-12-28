@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-28",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-28T21:14:29+09:00",
-  "updated_at_kst": "2026-12-28T21:17:49+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-28T21:18:07+09:00",
+  "ended_at_kst": "2026-12-28T21:18:07+09:00",
   "attempt": 1,
   "verified_posts": 930,
   "checked_channels": 59,
@@ -25,7 +25,8 @@
     "Early report failed: reports/2026-12-28.json (Concurrent commit conflict)",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
     "easobi: #17612: view counter missing/invalid",
-    "bio_shinhan: public read failed: ValueError: not an approved public channel preview"
+    "bio_shinhan: public read failed: ValueError: not an approved public channel preview",
+    "329 posts have unreviewed images/attachments"
   ],
   "history": [],
   "collection_request_id": "20261228T211439p0900-daily28",
@@ -106,6 +107,9 @@
       "reports/2026-12-28.md": "4f1ee8e5a725784d52364749dc234a0c52ec008d",
       "latest.md": "4f1ee8e5a725784d52364749dc234a0c52ec008d",
       "latest.json": "99720515b3e4ff79d225c527a70d918890f52074"
-    }
-  }
+    },
+    "ci_status": "success",
+    "ci_run_id": 52293259856
+  },
+  "completion_note": "59 fixed channels processed; 56 fully verified, 930 posts verified and matched to snapshot. Easobi post 17612 view count unavailable; aetherjapanresearch, bio_shinhan and SEARFin public lists unavailable. SEARFin revisions unverified, not confirmed absent. Early report write hit concurrent commit conflict. Final four files published and reread."
 }
