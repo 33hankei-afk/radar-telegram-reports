@@ -3,12 +3,12 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-28T21:14:29+09:00",
-  "updated_at_kst": "2026-12-28T21:15:40+09:00",
+  "updated_at_kst": "2026-12-28T21:15:56+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 563,
-  "checked_channels": 24,
-  "verified_full_channels": 23,
+  "verified_posts": 665,
+  "checked_channels": 34,
+  "verified_full_channels": 33,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
