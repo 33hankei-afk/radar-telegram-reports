@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-29T21:39:34+09:00",
-  "updated_at_kst": "2026-12-29T21:41:01+09:00",
+  "updated_at_kst": "2026-12-29T21:41:38+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 383,
@@ -75,6 +75,10 @@
   },
   "collection_retry": {
     "id": "20261229T214059p0900-retry29",
-    "commit": "69ef29462cf20d77b9f4c72cbc219fda6b4c7901"
+    "commit": "69ef29462cf20d77b9f4c72cbc219fda6b4c7901",
+    "checked_channels": 4,
+    "verified_posts": 203,
+    "verified_full_channels": 4,
+    "status": "running"
   }
 }
