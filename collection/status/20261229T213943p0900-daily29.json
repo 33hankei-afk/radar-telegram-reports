@@ -3,20 +3,21 @@
   "request_id": "20261229T213943p0900-daily29",
   "date_kst": "2026-12-29",
   "execution_date_kst": "2026-12-29",
-  "status": "running",
+  "status": "failed",
   "stage": "collecting",
   "started_at_kst": "2026-12-29T21:39:59.756141+09:00",
-  "updated_at_kst": "2026-12-29T21:40:08.158281+09:00",
-  "ended_at_kst": null,
-  "checked_channels": 4,
-  "verified_full_channels": 4,
-  "verified_posts": 203,
+  "updated_at_kst": "2026-12-29T21:40:22.486852+09:00",
+  "ended_at_kst": "2026-12-29T21:40:22.486874+09:00",
+  "checked_channels": 14,
+  "verified_full_channels": 14,
+  "verified_posts": 383,
   "searfin_status": "failed",
   "failed_channels": [
     "searfin"
   ],
   "errors": [
-    "searfin: public read failed: ValueError: not an approved public channel preview"
+    "searfin: public read failed: ValueError: not an approved public channel preview",
+    "collector/checkpoint failed: HTTPError"
   ],
   "evidence_path": "collection/snapshots/20261229T213943p0900-daily29.json",
   "report_published": false
