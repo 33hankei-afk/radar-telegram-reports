@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "started",
   "started_at_kst": "2026-12-29T21:39:34+09:00",
-  "updated_at_kst": "2026-12-29T21:39:34+09:00",
+  "updated_at_kst": "2026-12-29T21:39:44+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 0,
@@ -12,5 +12,7 @@
   "failed_channels": [],
   "published_paths": [],
   "errors": [],
-  "history": []
+  "history": [],
+  "collection_request_id": "20261229T213943p0900-daily29",
+  "collection_request_commit": "3dff68fc6b8809c62bc732808700c2ef84608368"
 }
