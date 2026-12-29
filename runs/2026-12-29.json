@@ -1,10 +1,10 @@
 {
   "date_kst": "2026-12-29",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-29T21:39:34+09:00",
-  "updated_at_kst": "2026-12-29T21:44:20+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2026-12-29T21:44:39+09:00",
+  "ended_at_kst": "2026-12-29T21:44:39+09:00",
   "attempt": 1,
   "verified_posts": 848,
   "checked_channels": 59,
@@ -24,7 +24,8 @@
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "collector/checkpoint failed: HTTPError",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "bio_shinhan: public read failed: ValueError: not an approved public channel preview"
+    "bio_shinhan: public read failed: ValueError: not an approved public channel preview",
+    "290 posts have unreviewed images/attachments"
   ],
   "history": [],
   "collection_request_id": "20261229T214059p0900-retry29",
@@ -169,6 +170,9 @@
       "reports/2026-12-29.md": "8cd6e20d78d83bfd190ecd2ea099c7a971ecf98f",
       "latest.md": "8cd6e20d78d83bfd190ecd2ea099c7a971ecf98f",
       "latest.json": "6f4f531d19426a75317f66ca81eae049238a85d1"
-    }
-  }
+    },
+    "ci_status": "success",
+    "ci_run_id": 52523275653
+  },
+  "completion_note": "Initial collection interrupted by checkpoint HTTP error; verified retry processed 59 fixed channels, fully verified 57, and 848 posts matched the snapshot. SEARFin and two fixed channels unavailable; absence not established. Early partial and final four files were published and reread."
 }
