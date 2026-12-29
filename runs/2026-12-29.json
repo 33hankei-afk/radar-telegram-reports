@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-29",
   "status": "running",
-  "stage": "publishing",
+  "stage": "collecting",
   "started_at_kst": "2026-12-29T21:39:34+09:00",
-  "updated_at_kst": "2026-12-29T21:40:19+09:00",
+  "updated_at_kst": "2026-12-29T21:40:29+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 203,
@@ -12,7 +12,12 @@
   "failed_channels": [
     "searfin"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-29.json",
+    "reports/2026-12-29.md",
+    "latest.md",
+    "latest.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview"
   ],
@@ -24,6 +29,23 @@
   "collection_workflow_run_id": 52522514173,
   "early_report": {
     "checked_channels": 4,
-    "results": {}
+    "results": {
+      "reports/2026-12-29.json": {
+        "success": true,
+        "commit_sha": "91acdade7e5b05e03341e65f5eda7e3538337a5a"
+      },
+      "reports/2026-12-29.md": {
+        "success": true,
+        "commit_sha": "a26eea7806219140d50dd5e38d6b0257ead3ead8"
+      },
+      "latest.md": {
+        "success": true,
+        "commit_sha": "a1a9fa5714eae414a1b525f18163d4f6df187407"
+      },
+      "latest.json": {
+        "success": true,
+        "commit_sha": "516c4908d5e2402d7f128e18a6b3825fa43f5b6a"
+      }
+    }
   }
 }
