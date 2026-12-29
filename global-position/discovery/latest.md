@@ -1,8 +1,8 @@
-# 글로벌 포지션 일보 · 2026-12-28
+# 글로벌 포지션 일보 · 2026-12-29
 
-취합 구간: 2026-12-27T11:46:08.407375+09:00 ~ 2026-12-28T11:46:08.407375+09:00
+취합 구간: 2026-12-28T13:36:56.511427+09:00 ~ 2026-12-29T13:36:56.511427+09:00
 
-발행: 2026-12-28T11:46:08.407375+09:00 · rss_discovery
+발행: 2026-12-29T13:36:56.511427+09:00 · rss_discovery
 
 자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.
 
@@ -74,9 +74,11 @@
 
 |---|---|---|---|---|---|---|
 
-|D97e617cc1191bcee|2026-12-27T12:29:15+09:00|미확인|pimco|candidate / headline_only / unverified|AI Financing Surpasses $1 Trillion; PIMCO Warns AI Risk Has Escalated to Macroeconomic Risk - BigGo Finance · 공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.|[https://news.google.com/rss/articles/CBMidkFVX3lxTE9HUFpfenEzN2E4M3ZMRXYtdng1bmlGbXZoTk9zSVFxS1Q3R1lQVVZ1U0tDb2w2M1BoTWV5Ylp6a3FPWFdzN0ZBMV8yY3ZDcGQ5Qm82dUZPYXNMSm5MQnRWczJuY3pFaGZEVXNrT1pTQl9MdWprRlE?oc=5](https://news.google.com/rss/articles/CBMidkFVX3lxTE9HUFpfenEzN2E4M3ZMRXYtdng1bmlGbXZoTk9zSVFxS1Q3R1lQVVZ1U0tDb2w2M1BoTWV5Ylp6a3FPWFdzN0ZBMV8yY3ZDcGQ5Qm82dUZPYXNMSm5MQnRWczJuY3pFaGZEVXNrT1pTQl9MdWprRlE?oc=5)|
+|D82d8236173ab36c4|2026-12-29T09:10:01+09:00|미확인|pimco|candidate / headline_only / unverified|Form 4 Pimco Dynamic Income Strategy Fund: Saba Capital Management, L.P. (10% Owner) For: 23 December - Investing.com India · 공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.|[https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUxqS25oYnF4dVFXamgzQ2FibHMyRDFMSFEyanA1eTluVlJTZF82dEtOTVk1YXhzVmJGMUJYTVVmclFGLVpSRERidHdqZnZGaUtjeGdGZjdMeTRlenRVcmk4bHRwdWdZeVlqUzhFSUxuLVA0SUdKNk1ta0hVd2NlWUlyS1VGbnpxOVB6M1Y0MzlmeWVwYjJlck5IR0h1eWdCWHBCNjNtMkVoazAxRWVZRnctWGQtRDYzc1F6eHVFeWJlQnZRUWFhUnZ1QlVBdEF0VkJxQXdCcVpydlkyeEh5MjdWMk50RUNnQlE?oc=5](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUxqS25oYnF4dVFXamgzQ2FibHMyRDFMSFEyanA1eTluVlJTZF82dEtOTVk1YXhzVmJGMUJYTVVmclFGLVpSRERidHdqZnZGaUtjeGdGZjdMeTRlenRVcmk4bHRwdWdZeVlqUzhFSUxuLVA0SUdKNk1ta0hVd2NlWUlyS1VGbnpxOVB6M1Y0MzlmeWVwYjJlck5IR0h1eWdCWHBCNjNtMkVoazAxRWVZRnctWGQtRDYzc1F6eHVFeWJlQnZRUWFhUnZ1QlVBdEF0VkJxQXdCcVpydlkyeEh5MjdWMk50RUNnQlE?oc=5)|
 
-|D1a0e8ec6be37da20|2026-12-27T14:50:46+09:00|미확인|pimco|candidate / headline_only / unverified|Free float of PIMCO Flexible Real Estate Income Fund - Class A-3 – NASDAQ:REFRX - TradingView · 공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.|[https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmFFV1F0cjZHU1p4aXJadE9RWTZkd3VYYUFSRDl5bnVON3FnN2I3dDhYZWU3S2VVdTBJVFBMZDdac2FOdklBa1hCY1g4WkpPTkw5VWE2Y1J6YTBRaFJ1U243TkQzUmczZE9ScElRSFBYbnpQTkYyYklrek9DTGlFZDJJVF9DNjZqUTNZWGRZN3RPeC1kc19GVG1QRk5EeWFnRXgwWWNtZ2pnd0E?oc=5](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmFFV1F0cjZHU1p4aXJadE9RWTZkd3VYYUFSRDl5bnVON3FnN2I3dDhYZWU3S2VVdTBJVFBMZDdac2FOdklBa1hCY1g4WkpPTkw5VWE2Y1J6YTBRaFJ1U243TkQzUmczZE9ScElRSFBYbnpQTkYyYklrek9DTGlFZDJJVF9DNjZqUTNZWGRZN3RPeC1kc19GVG1QRk5EeWFnRXgwWWNtZ2pnd0E?oc=5)|
+|D04ce4c1d3b434bb3|2026-12-28T19:37:52+09:00|미확인|pimco|candidate / headline_only / unverified|PIMCO Dynamic Income Strategy Fund's Dividend Analysis - GuruFocus · 공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.|[https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2UyT2x2MDhYWThoMHRoZUg1WmdBM0U1azQzcElWTHBBanctZ1lmdGx0aTh4NEJ6RkgxOHhvdDhqYnBmXzVtQVBPSzd1R0J5WUZDNVlXeHEyWGgwYjlPbmtyX21QQVIzV2NtNnZ6TGJZUDVEWW5aeGl2ejhiVGRnd1R5VXR3SDd4bXg3M0hPQVRtSTI2MEow?oc=5](https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2UyT2x2MDhYWThoMHRoZUg1WmdBM0U1azQzcElWTHBBanctZ1lmdGx0aTh4NEJ6RkgxOHhvdDhqYnBmXzVtQVBPSzd1R0J5WUZDNVlXeHEyWGgwYjlPbmtyX21QQVIzV2NtNnZ6TGJZUDVEWW5aeGl2ejhiVGRnd1R5VXR3SDd4bXg3M0hPQVRtSTI2MEow?oc=5)|
+
+|D95d745ad1159b025|2026-12-29T09:22:30+09:00|미확인|pimco|candidate / headline_only / unverified|Saba Capital sells $4,074 of PIMCO Dynamic Income Strategy Fund - Investing.com India · 공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.|[https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3ZBMzFWcDM4bC10ZnFBcllRcFNmU0E0X3BVWXpGUTdFcnJUTmVXdXZwQmF2V3I3SHloQTVra2lDUkhTRmg3YUxrLUZPSk55bm03bGt3OW90U1ZPMU9QSUZlczhZZF95TV9kSDl4RHhKNUM1ZXNqV2QwYVhxeENCQmZCX1Azb0t1SVBwYVo4WVdxcHNwY2pueVZvOU42bmZOZFJWT1lxbldQaFhXVXVxNTJ3NTdTVWNXYjVjdzJTRQ?oc=5](https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3ZBMzFWcDM4bC10ZnFBcllRcFNmU0E0X3BVWXpGUTdFcnJUTmVXdXZwQmF2V3I3SHloQTVra2lDUkhTRmg3YUxrLUZPSk55bm03bGt3OW90U1ZPMU9QSUZlczhZZF95TV9kSDl4RHhKNUM1ZXNqV2QwYVhxeENCQmZCX1Azb0t1SVBwYVo4WVdxcHNwY2pueVZvOU42bmZOZFJWT1lxbldQaFhXVXVxNTJ3NTdTVWNXYjVjdzJTRQ?oc=5)|
 
 
 ## 수집 범위
@@ -91,7 +93,7 @@
 
 - CTA·옵션·자금흐름 / checked / RSS 후보만 확인 · 원문/GPT 분석과 구분
 
-- 국채·조달·캐리 / failed / HTTPError
+- 국채·조달·캐리 / checked / RSS 후보만 확인 · 원문/GPT 분석과 구분
 
 - Reddit r/stocks / failed / HTTPError
 
