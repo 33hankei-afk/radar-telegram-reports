@@ -3,14 +3,16 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-29T21:39:34+09:00",
-  "updated_at_kst": "2026-12-29T21:42:58+09:00",
+  "updated_at_kst": "2026-12-29T21:43:08+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 383,
-  "checked_channels": 14,
-  "verified_full_channels": 14,
+  "verified_posts": 848,
+  "checked_channels": 59,
+  "verified_full_channels": 57,
   "failed_channels": [
-    "searfin"
+    "searfin",
+    "aetherjapanresearch",
+    "bio_shinhan"
   ],
   "published_paths": [
     "reports/2026-12-29.json",
@@ -25,11 +27,11 @@
     "bio_shinhan: public read failed: ValueError: not an approved public channel preview"
   ],
   "history": [],
-  "collection_request_id": "20261229T213943p0900-daily29",
-  "collection_request_commit": "3dff68fc6b8809c62bc732808700c2ef84608368",
-  "collection_source_status": "failed",
+  "collection_request_id": "20261229T214059p0900-retry29",
+  "collection_request_commit": "69ef29462cf20d77b9f4c72cbc219fda6b4c7901",
+  "collection_source_status": "partial",
   "searfin_status": "failed",
-  "collection_workflow_run_id": 52522514173,
+  "collection_workflow_run_id": 52522731971,
   "early_report": {
     "checked_channels": 4,
     "results": {
