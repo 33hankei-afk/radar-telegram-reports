@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-29T21:39:34+09:00",
-  "updated_at_kst": "2026-12-29T21:40:36+09:00",
+  "updated_at_kst": "2026-12-29T21:41:01+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 383,
@@ -48,5 +48,33 @@
         "commit_sha": "516c4908d5e2402d7f128e18a6b3825fa43f5b6a"
       }
     }
+  },
+  "initial_collection": {
+    "schema": "telegram_collection_status_v1",
+    "request_id": "20261229T213943p0900-daily29",
+    "date_kst": "2026-12-29",
+    "execution_date_kst": "2026-12-29",
+    "status": "failed",
+    "stage": "collecting",
+    "started_at_kst": "2026-12-29T21:39:59.756141+09:00",
+    "updated_at_kst": "2026-12-29T21:40:22.486852+09:00",
+    "ended_at_kst": "2026-12-29T21:40:22.486874+09:00",
+    "checked_channels": 14,
+    "verified_full_channels": 14,
+    "verified_posts": 383,
+    "searfin_status": "failed",
+    "failed_channels": [
+      "searfin"
+    ],
+    "errors": [
+      "searfin: public read failed: ValueError: not an approved public channel preview",
+      "collector/checkpoint failed: HTTPError"
+    ],
+    "evidence_path": "collection/snapshots/20261229T213943p0900-daily29.json",
+    "report_published": false
+  },
+  "collection_retry": {
+    "id": "20261229T214059p0900-retry29",
+    "commit": "69ef29462cf20d77b9f4c72cbc219fda6b4c7901"
   }
 }
