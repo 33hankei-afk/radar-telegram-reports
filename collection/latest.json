@@ -3,23 +3,25 @@
   "request_id": "20261230T212227p0900-daily30",
   "date_kst": "2026-12-30",
   "execution_date_kst": "2026-12-30",
-  "status": "running",
-  "stage": "collecting",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2026-12-30T21:23:01.575513+09:00",
-  "updated_at_kst": "2026-12-30T21:24:20.495686+09:00",
-  "ended_at_kst": null,
-  "checked_channels": 54,
-  "verified_full_channels": 52,
-  "verified_posts": 792,
+  "updated_at_kst": "2026-12-30T21:24:32.847772+09:00",
+  "ended_at_kst": "2026-12-30T21:24:32.847798+09:00",
+  "checked_channels": 59,
+  "verified_full_channels": 56,
+  "verified_posts": 873,
   "searfin_status": "failed",
   "failed_channels": [
     "searfin",
-    "aetherjapanresearch"
+    "aetherjapanresearch",
+    "bio_shinhan"
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "hanachina: #74842: view counter missing/invalid",
-    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
+    "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+    "bio_shinhan: public read failed: ValueError: not an approved public channel preview"
   ],
   "evidence_path": "collection/snapshots/20261230T212227p0900-daily30.json",
   "report_published": false,
