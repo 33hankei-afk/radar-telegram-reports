@@ -90,21 +90,21 @@
       "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
     },
     {
-      "items": 3,
+      "items": 4,
       "name": "PIMCO",
       "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
       "status": "checked",
       "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
     },
     {
-      "items": 0,
+      "items": 2,
       "name": "글로벌 포지션·프라임브로커",
       "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
       "status": "checked",
       "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
     },
     {
-      "items": 0,
+      "items": 1,
       "name": "CTA·옵션·자금흐름",
       "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
       "status": "checked",
@@ -140,7 +140,7 @@
     }
   ],
   "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
-  "date_kst": "2026-12-29",
+  "date_kst": "2026-12-30",
   "entries": [
     {
       "access": "headline_only",
@@ -150,16 +150,16 @@
       "claim_type": "unverified",
       "direction": "unknown",
       "event_date": null,
-      "event_key": "headline:4430e313c72d46d14a42344d",
-      "id": "D82d8236173ab36c4",
+      "event_key": "headline:2a83816a7d7a5a9e1303e3e4",
+      "id": "Dad920de2d9bf8bb5",
       "mechanisms": [],
-      "published_at_kst": "2026-12-29T09:10:01+09:00",
+      "published_at_kst": "2026-12-29T14:30:41+09:00",
       "published_date": "2026-12-29",
-      "publisher": "Investing.com India",
+      "publisher": "The Dark Side Of The Boom",
       "source_kind": "candidate",
       "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "Form 4 Pimco Dynamic Income Strategy Fund: Saba Capital Management, L.P. (10% Owner) For: 23 December - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUxqS25oYnF4dVFXamgzQ2FibHMyRDFMSFEyanA1eTluVlJTZF82dEtOTVk1YXhzVmJGMUJYTVVmclFGLVpSRERidHdqZnZGaUtjeGdGZjdMeTRlenRVcmk4bHRwdWdZeVlqUzhFSUxuLVA0SUdKNk1ta0hVd2NlWUlyS1VGbnpxOVB6M1Y0MzlmeWVwYjJlck5IR0h1eWdCWHBCNjNtMkVoazAxRWVZRnctWGQtRDYzc1F6eHVFeWJlQnZRUWFhUnZ1QlVBdEF0VkJxQXdCcVpydlkyeEh5MjdWMk50RUNnQlE?oc=5"
+      "title_ko": "PIMCO: The Price of Capital — 11 Charts That Define the Road to 2027 - The Dark Side Of The Boom",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3phS2RBaXZJdmxsSTdXRUxYUVI3NDh4cUlRNThiNHVZX1ZIMExSWEFJQVNGZFJBb0d1NDJrbkxDcUFEWV8xX3NFcHo5M2FYdVJiNkNBTlNGRUpPQTYxTnVJSUVvQXpTaVFRWEZTX01uTWZCMjRDaGtQZnQwaUNWazJQYkRvNm8?oc=5"
     },
     {
       "access": "headline_only",
@@ -169,16 +169,16 @@
       "claim_type": "unverified",
       "direction": "unknown",
       "event_date": null,
-      "event_key": "headline:31c2d5307cac9f06c92c67d2",
-      "id": "D04ce4c1d3b434bb3",
+      "event_key": "headline:14535926a609c9dc5cd07b1d",
+      "id": "Dc28441727d5e24a2",
       "mechanisms": [],
-      "published_at_kst": "2026-12-28T19:37:52+09:00",
-      "published_date": "2026-12-28",
-      "publisher": "GuruFocus",
+      "published_at_kst": "2026-12-30T07:53:58+09:00",
+      "published_date": "2026-12-30",
+      "publisher": "Investing.com India",
       "source_kind": "candidate",
       "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "PIMCO Dynamic Income Strategy Fund's Dividend Analysis - GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2UyT2x2MDhYWThoMHRoZUg1WmdBM0U1azQzcElWTHBBanctZ1lmdGx0aTh4NEJ6RkgxOHhvdDhqYnBmXzVtQVBPSzd1R0J5WUZDNVlXeHEyWGgwYjlPbmtyX21QQVIzV2NtNnZ6TGJZUDVEWW5aeGl2ejhiVGRnd1R5VXR3SDd4bXg3M0hPQVRtSTI2MEow?oc=5"
+      "title_ko": "Pimco California Municipal Income Fund insider buys $190,950 in stock By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmVhUGF3VVZ4blJOejBsdjBHQk16YXRwOXdFNkcxblhTMlBuWHZqaW5uSjRhOVZYLUJnNnZVLUh6VkJreVdqTEtCZ2JqWUhFQ3RkTkJndDhkdXJHZm5jalRvb2pRb2hySGtWZzBIVWhuWlF1Rm5kWnVPSF93akl2MDFmZkpEWmhielh2c08tUUtwZEF5U1ZZY0x1S054bWlodTNyY09vNUI0c2tyRHU2bFFRMk1sS25zNkVfbEtydGNwckZVUjkw?oc=5"
     },
     {
       "access": "headline_only",
@@ -188,22 +188,92 @@
       "claim_type": "unverified",
       "direction": "unknown",
       "event_date": null,
-      "event_key": "headline:1e01953863651f9a84c1b29f",
-      "id": "D95d745ad1159b025",
+      "event_key": "headline:9a10350e3b1aec5b76d5a50c",
+      "id": "D4e41eff5adf027e3",
       "mechanisms": [],
-      "published_at_kst": "2026-12-29T09:22:30+09:00",
-      "published_date": "2026-12-29",
+      "published_at_kst": "2026-12-30T07:53:58+09:00",
+      "published_date": "2026-12-30",
       "publisher": "Investing.com India",
       "source_kind": "candidate",
       "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "Saba Capital sells $4,074 of PIMCO Dynamic Income Strategy Fund - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3ZBMzFWcDM4bC10ZnFBcllRcFNmU0E0X3BVWXpGUTdFcnJUTmVXdXZwQmF2V3I3SHloQTVra2lDUkhTRmg3YUxrLUZPSk55bm03bGt3OW90U1ZPMU9QSUZlczhZZF95TV9kSDl4RHhKNUM1ZXNqV2QwYVhxeENCQmZCX1Azb0t1SVBwYVo4WVdxcHNwY2pueVZvOU42bmZOZFJWT1lxbldQaFhXVXVxNTJ3NTdTVWNXYjVjdzJTRQ?oc=5"
+      "title_ko": "PIMCO municipal income fund II manager buys $318,800 in stock By Investing.com - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0psdTluNk5KQmJxQklZQWkzcnU4ZkVGQzhiSWJLOXhBTHZXYzNBTkVRNEJMbzJpYTg2aE5rUnllZ3VQQ01nTHBNcVVhdGRoYTgtWjR5QTJvWXo2VFhhemhWdU1xdTMxWFNqVXBBa0hYTmZIdV8xVS1KVktkc0ZweWZXSHV6MXpfT0dLWE5UMEl6eEYxaHdjQnBpdmZZZnZWSGxwWl80MG9XM0p1RWpfNVlfcGpmdXRsWlB3aw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:2f0b39d159f97c4b2229fffe",
+      "id": "D9fe7953130e2c0b5",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-30T07:53:58+09:00",
+      "published_date": "2026-12-30",
+      "publisher": "Investing.com India",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Form 4 PIMCO Municipal Income Fund II: David S. Hammer For: 23 December - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ3lXRllTYXhsS0s2b2NoS3ZtdVBzOWtuVnc5Rk01cWxfNFFrQVY1U0QySk1ZS1hoVzhqcHJrNVFKWERyTTRlcTB3Q1lfRy1YbmptWVFxdlgzMnhOOXVST2dxUTRWTDZkUUQ4c3p4SFJ2ZGtSYk9QTWtLdnlzT0ViMkc2MDNPd0Z5QmI2UWJEa0tGYl9PXzMtX25aNUtTTXVzalJwQWZJbEVVYVFaVXFNUktxYmQ0LVExLTBBZG5GT3FjVFdrQUEtYg?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:56261835af9e8df110967471",
+      "id": "Df2e3f60a72e984fe",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-30T11:12:45+09:00",
+      "published_date": "2026-12-30",
+      "publisher": "The Hedge Fund Journal",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Adrian Lee & Partners’ Global Macro UCITS - The Hedge Fund Journal",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0JwQl9vQjZqYnkxQndJc1JOSk1XQUhmWmlLNFRvUEZzU01XWjBvODFhQWs0bWNVZ1VVeDlPYzBWaU1kaXVmdm9vMExWa0NTbDFMMUhDdnRKMUtNNHN6eER3WTVGRnZxdm9UQ1dxX2JMOFRTQl84SEV1bm9BdUp6UnNVRU1hRlU?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:dc100103543e47e32bf0b2aa",
+      "id": "D5aaa4546e49c91cb",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-30T08:26:15+09:00",
+      "published_date": "2026-12-30",
+      "publisher": "Billionaires.Africa",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "British hedge fund billionaire Chris Rokos's pay falls 72% to £132 million - Billionaires.Africa",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSU5sR2UwRHNhZDk3dDI1eFZ6bVItM0lfWHpGU0lnZlVhbTVWa3JucUlmWW1qZ2RsVWpjUHUtSXVkMjI4S0kwZkNhZmxaMnBzTlJRREs2ZGNCdVhZYlFNLUhzRjdzLUdHYXdGUlJaYkZfelJpZ0RiWXlVUUpwSXNOb3NsUzJKYTZYU1dOV0stYXlCMWpicll3eTd0WE1nNHVwMFUzTjRqazgxX0RFRE1NNmVORVpjZw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:2819ff082124c56919104306",
+      "id": "Dd53d04b72675b12a",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-30T06:13:00+09:00",
+      "published_date": "2026-12-30",
+      "publisher": "Nasdaq",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Short Covering Boosts NY Sugar Prices - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uM1lRVzhQYU8xb1ctbHJTMGE0UDBiOXlRcThRQ0xRVVRqRkd1ZjNGVzZacXgyZTZQR09jRmdLRHJvYmFGX2hMSXpEeW9uN0ZmOWRsSnMzSkZKcHhaRV8wdWd2ek1CSFI5dFhYTDFYLTZVSU11cFZacw?oc=5"
     }
   ],
-  "generated_at_kst": "2026-12-29T13:36:56.511427+09:00",
+  "generated_at_kst": "2026-12-30T12:27:13.463270+09:00",
   "producer": "rss_discovery",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-29T13:36:56.511427+09:00",
-  "window_start_kst": "2026-12-28T13:36:56.511427+09:00",
-  "content_sha256": "050bf50584feb5916eadff43f917265d3b6fc61206589fb96feb6c0812e4b433"
+  "window_end_kst": "2026-12-30T12:27:13.463270+09:00",
+  "window_start_kst": "2026-12-29T12:27:13.463270+09:00",
+  "content_sha256": "aef12fbdf086cfb6d1d60a123ea7481dff7a5125d106eaf8491490122f21ff49"
 }
