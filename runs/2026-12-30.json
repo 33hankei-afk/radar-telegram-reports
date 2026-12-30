@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-30",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-30T21:22:16+09:00",
-  "updated_at_kst": "2026-12-30T21:23:23+09:00",
+  "updated_at_kst": "2026-12-30T21:23:25+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 230,
@@ -21,5 +21,9 @@
   "collection_request_commit": "02fee287217ea3d58ca1a6f6086d844fbca4c177",
   "collection_source_status": "running",
   "searfin_status": "failed",
-  "collection_workflow_run_id": 52749054729
+  "collection_workflow_run_id": 52749054729,
+  "early_report": {
+    "checked_channels": 4,
+    "results": {}
+  }
 }
