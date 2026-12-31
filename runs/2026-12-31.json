@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-31",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-31T21:24:00+09:00",
-  "updated_at_kst": "2026-12-31T21:27:31+09:00",
+  "updated_at_kst": "2026-12-31T21:27:33+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 369,
@@ -61,5 +61,16 @@
       "success": false,
       "error": "Error: GitHub API error 409: {\"message\":\"is at a1e155f1a46e1672a34be1829843ecc1d96c1dd7 but expected 2aaa8c59ea7eef21ec5b3b5421a83b4ded5e8b1d\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}"
     }
-  }
+  },
+  "publication_results": {},
+  "collection_artifact": {
+    "id": 18329072805,
+    "digest": "sha256:430bdee558e9d07bb6bf45f60e66d6f51440f29c9f0522a0969e007a523d25c0",
+    "posts": 369,
+    "snapshot_matched": 369,
+    "cutoff": "2026-12-31T21:25:43.135517+09:00",
+    "observed": "2026-12-31T21:26:34.891927+09:00"
+  },
+  "partial_channels": [],
+  "unprocessed_channels": []
 }
