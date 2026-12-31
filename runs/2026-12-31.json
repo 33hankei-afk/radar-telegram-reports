@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "verifying",
   "started_at_kst": "2026-12-31T21:24:00+09:00",
-  "updated_at_kst": "2026-12-31T21:27:51+09:00",
+  "updated_at_kst": "2026-12-31T21:27:53+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 369,
@@ -94,5 +94,16 @@
     "observed": "2026-12-31T21:26:34.891927+09:00"
   },
   "partial_channels": [],
-  "unprocessed_channels": []
+  "unprocessed_channels": [],
+  "verification": {
+    "remote_files_match": true,
+    "date_and_links_valid": true,
+    "theme_partition_valid": true,
+    "blob_shas": {
+      "reports/2026-12-31.json": "0ad029dee04fb8d0b33094173b3f5399ae0da64a",
+      "reports/2026-12-31.md": "45fb231586fd3fc99e117d8890768a69b68b2043",
+      "latest.md": "45fb231586fd3fc99e117d8890768a69b68b2043",
+      "latest.json": "0ad029dee04fb8d0b33094173b3f5399ae0da64a"
+    }
+  }
 }
