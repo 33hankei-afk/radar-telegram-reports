@@ -1,9 +1,9 @@
 {
   "date_kst": "2026-12-31",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2026-12-31T21:24:00+09:00",
-  "updated_at_kst": "2026-12-31T21:25:17+09:00",
+  "updated_at_kst": "2026-12-31T21:25:45+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 266,
@@ -50,5 +50,6 @@
     ],
     "evidence_path": "collection/snapshots/20261231T212410p0900-daily31.json",
     "report_published": false
-  }
+  },
+  "early_publication_results": {}
 }
