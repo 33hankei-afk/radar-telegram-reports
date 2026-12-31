@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2026-12-31T21:24:00+09:00",
-  "updated_at_kst": "2026-12-31T21:27:33+09:00",
+  "updated_at_kst": "2026-12-31T21:27:39+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 369,
@@ -13,7 +13,9 @@
     "searfin",
     "aetherjapanresearch"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2026-12-31.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
@@ -62,7 +64,12 @@
       "error": "Error: GitHub API error 409: {\"message\":\"is at a1e155f1a46e1672a34be1829843ecc1d96c1dd7 but expected 2aaa8c59ea7eef21ec5b3b5421a83b4ded5e8b1d\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}"
     }
   },
-  "publication_results": {},
+  "publication_results": {
+    "reports/2026-12-31.json": {
+      "success": true,
+      "commit_sha": "7ff6b7cfe86595883f70fcc36b8d36a1f68d3500"
+    }
+  },
   "collection_artifact": {
     "id": 18329072805,
     "digest": "sha256:430bdee558e9d07bb6bf45f60e66d6f51440f29c9f0522a0969e007a523d25c0",
