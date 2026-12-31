@@ -90,21 +90,21 @@
       "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
     },
     {
-      "items": 4,
+      "items": 0,
       "name": "PIMCO",
       "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
       "status": "checked",
       "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
     },
     {
-      "items": 2,
+      "items": 1,
       "name": "글로벌 포지션·프라임브로커",
       "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
       "status": "checked",
       "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
     },
     {
-      "items": 1,
+      "items": 4,
       "name": "CTA·옵션·자금흐름",
       "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
       "status": "checked",
@@ -140,83 +140,24 @@
     }
   ],
   "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
-  "date_kst": "2026-12-30",
+  "date_kst": "2026-12-31",
   "entries": [
     {
       "access": "headline_only",
-      "actors": [
-        "pimco"
-      ],
+      "actors": [],
       "claim_type": "unverified",
       "direction": "unknown",
       "event_date": null,
-      "event_key": "headline:2a83816a7d7a5a9e1303e3e4",
-      "id": "Dad920de2d9bf8bb5",
+      "event_key": "headline:36b06c479d011490b7b553b5",
+      "id": "Debe5afe29899bef6",
       "mechanisms": [],
-      "published_at_kst": "2026-12-29T14:30:41+09:00",
-      "published_date": "2026-12-29",
-      "publisher": "The Dark Side Of The Boom",
+      "published_at_kst": "2026-12-31T02:05:31+09:00",
+      "published_date": "2026-12-31",
+      "publisher": "The Globe and Mail",
       "source_kind": "candidate",
       "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "PIMCO: The Price of Capital — 11 Charts That Define the Road to 2027 - The Dark Side Of The Boom",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3phS2RBaXZJdmxsSTdXRUxYUVI3NDh4cUlRNThiNHVZX1ZIMExSWEFJQVNGZFJBb0d1NDJrbkxDcUFEWV8xX3NFcHo5M2FYdVJiNkNBTlNGRUpPQTYxTnVJSUVvQXpTaVFRWEZTX01uTWZCMjRDaGtQZnQwaUNWazJQYkRvNm8?oc=5"
-    },
-    {
-      "access": "headline_only",
-      "actors": [
-        "pimco"
-      ],
-      "claim_type": "unverified",
-      "direction": "unknown",
-      "event_date": null,
-      "event_key": "headline:14535926a609c9dc5cd07b1d",
-      "id": "Dc28441727d5e24a2",
-      "mechanisms": [],
-      "published_at_kst": "2026-12-30T07:53:58+09:00",
-      "published_date": "2026-12-30",
-      "publisher": "Investing.com India",
-      "source_kind": "candidate",
-      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "Pimco California Municipal Income Fund insider buys $190,950 in stock By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmVhUGF3VVZ4blJOejBsdjBHQk16YXRwOXdFNkcxblhTMlBuWHZqaW5uSjRhOVZYLUJnNnZVLUh6VkJreVdqTEtCZ2JqWUhFQ3RkTkJndDhkdXJHZm5jalRvb2pRb2hySGtWZzBIVWhuWlF1Rm5kWnVPSF93akl2MDFmZkpEWmhielh2c08tUUtwZEF5U1ZZY0x1S054bWlodTNyY09vNUI0c2tyRHU2bFFRMk1sS25zNkVfbEtydGNwckZVUjkw?oc=5"
-    },
-    {
-      "access": "headline_only",
-      "actors": [
-        "pimco"
-      ],
-      "claim_type": "unverified",
-      "direction": "unknown",
-      "event_date": null,
-      "event_key": "headline:9a10350e3b1aec5b76d5a50c",
-      "id": "D4e41eff5adf027e3",
-      "mechanisms": [],
-      "published_at_kst": "2026-12-30T07:53:58+09:00",
-      "published_date": "2026-12-30",
-      "publisher": "Investing.com India",
-      "source_kind": "candidate",
-      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "PIMCO municipal income fund II manager buys $318,800 in stock By Investing.com - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0psdTluNk5KQmJxQklZQWkzcnU4ZkVGQzhiSWJLOXhBTHZXYzNBTkVRNEJMbzJpYTg2aE5rUnllZ3VQQ01nTHBNcVVhdGRoYTgtWjR5QTJvWXo2VFhhemhWdU1xdTMxWFNqVXBBa0hYTmZIdV8xVS1KVktkc0ZweWZXSHV6MXpfT0dLWE5UMEl6eEYxaHdjQnBpdmZZZnZWSGxwWl80MG9XM0p1RWpfNVlfcGpmdXRsWlB3aw?oc=5"
-    },
-    {
-      "access": "headline_only",
-      "actors": [
-        "pimco"
-      ],
-      "claim_type": "unverified",
-      "direction": "unknown",
-      "event_date": null,
-      "event_key": "headline:2f0b39d159f97c4b2229fffe",
-      "id": "D9fe7953130e2c0b5",
-      "mechanisms": [],
-      "published_at_kst": "2026-12-30T07:53:58+09:00",
-      "published_date": "2026-12-30",
-      "publisher": "Investing.com India",
-      "source_kind": "candidate",
-      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "Form 4 PIMCO Municipal Income Fund II: David S. Hammer For: 23 December - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ3lXRllTYXhsS0s2b2NoS3ZtdVBzOWtuVnc5Rk01cWxfNFFrQVY1U0QySk1ZS1hoVzhqcHJrNVFKWERyTTRlcTB3Q1lfRy1YbmptWVFxdlgzMnhOOXVST2dxUTRWTDZkUUQ4c3p4SFJ2ZGtSYk9QTWtLdnlzT0ViMkc2MDNPd0Z5QmI2UWJEa0tGYl9PXzMtX25aNUtTTXVzalJwQWZJbEVVYVFaVXFNUktxYmQ0LVExLTBBZG5GT3FjVFdrQUEtYg?oc=5"
+      "title_ko": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNZ0s3a2VzOENtMTBOQ3FMNjhueVk0b3IwTmEzMVFjbnRIbEpXbE9kZkYzbzRaVmw2ODdFX3VXWi1YYjcta1MyTFhnWTZ4ekxoLUFQbHBnRG1qVURvR1V6dFFrdXBUeC1sRlZ5ZW5oRDhXR3FGTTFSQjY3R1dLSEVmeDM4UUxrOHJaNUtwZmlsby1McjZpQkxTSnE3YjV1ZTdBSGpELUxXS0taNkxyTXM1bHJBRWQxZEsyTjYyRU54U2xkdGdQN2JMU2pkaWtKVEtqdng3SnFvUFg0eWUxcl95N0ZNMG1zNUF2WWF6UUluN0xtb0JLTkoxc1Q1VEJnM3c4ZXl0OHRtVU52YXRhZ0dpQWhOQ2RoV1ZkbjhvV3pYRWloc2dfcFRfenpfZU5oLVFhbndoY05BWmZfVjBUbHlvX1ZyWlF0bnZTSXhmVllwd29fbEFzVDJOTHpNbU9EZ3F3SEZBWlRsNzc4QW1tRkFR?oc=5"
     },
     {
       "access": "headline_only",
@@ -224,33 +165,16 @@
       "claim_type": "unverified",
       "direction": "unknown",
       "event_date": null,
-      "event_key": "headline:56261835af9e8df110967471",
-      "id": "Df2e3f60a72e984fe",
+      "event_key": "headline:c7d75c26185914ed7ddce6d6",
+      "id": "D4ff0efc9d857a7c7",
       "mechanisms": [],
-      "published_at_kst": "2026-12-30T11:12:45+09:00",
-      "published_date": "2026-12-30",
-      "publisher": "The Hedge Fund Journal",
+      "published_at_kst": "2026-12-31T07:10:00+09:00",
+      "published_date": "2026-12-31",
+      "publisher": "Nasdaq",
       "source_kind": "candidate",
       "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "Adrian Lee & Partners’ Global Macro UCITS - The Hedge Fund Journal",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0JwQl9vQjZqYnkxQndJc1JOSk1XQUhmWmlLNFRvUEZzU01XWjBvODFhQWs0bWNVZ1VVeDlPYzBWaU1kaXVmdm9vMExWa0NTbDFMMUhDdnRKMUtNNHN6eER3WTVGRnZxdm9UQ1dxX2JMOFRTQl84SEV1bm9BdUp6UnNVRU1hRlU?oc=5"
-    },
-    {
-      "access": "headline_only",
-      "actors": [],
-      "claim_type": "unverified",
-      "direction": "unknown",
-      "event_date": null,
-      "event_key": "headline:dc100103543e47e32bf0b2aa",
-      "id": "D5aaa4546e49c91cb",
-      "mechanisms": [],
-      "published_at_kst": "2026-12-30T08:26:15+09:00",
-      "published_date": "2026-12-30",
-      "publisher": "Billionaires.Africa",
-      "source_kind": "candidate",
-      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
-      "title_ko": "British hedge fund billionaire Chris Rokos's pay falls 72% to £132 million - Billionaires.Africa",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSU5sR2UwRHNhZDk3dDI1eFZ6bVItM0lfWHpGU0lnZlVhbTVWa3JucUlmWW1qZ2RsVWpjUHUtSXVkMjI4S0kwZkNhZmxaMnBzTlJRREs2ZGNCdVhZYlFNLUhzRjdzLUdHYXdGUlJaYkZfelJpZ0RiWXlVUUpwSXNOb3NsUzJKYTZYU1dOV0stYXlCMWpicll3eTd0WE1nNHVwMFUzTjRqazgxX0RFRE1NNmVORVpjZw?oc=5"
+      "title_ko": "CTA Crowded With Sellers - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rMWh1alZYd2xQbmJFTHY1LW00RmhYQ25zTS0ySVJqSzVVemd1aUlkTFk5MkcxTE1LUmxJcE13UUxGREpLVUxJYjIxWFBDMFNFbDFwNFc2Tjd1QmttUURrNw?oc=5"
     },
     {
       "access": "headline_only",
@@ -261,19 +185,53 @@
       "event_key": "headline:2819ff082124c56919104306",
       "id": "Dd53d04b72675b12a",
       "mechanisms": [],
-      "published_at_kst": "2026-12-30T06:13:00+09:00",
-      "published_date": "2026-12-30",
+      "published_at_kst": "2026-12-31T01:37:00+09:00",
+      "published_date": "2026-12-31",
       "publisher": "Nasdaq",
       "source_kind": "candidate",
       "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
       "title_ko": "Short Covering Boosts NY Sugar Prices - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uM1lRVzhQYU8xb1ctbHJTMGE0UDBiOXlRcThRQ0xRVVRqRkd1ZjNGVzZacXgyZTZQR09jRmdLRHJvYmFGX2hMSXpEeW9uN0ZmOWRsSnMzSkZKcHhaRV8wdWd2ek1CSFI5dFhYTDFYLTZVSU11cFZacw?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:2bdacde5524d1807d8233a58",
+      "id": "D898eb2d954ea6c82",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-30T15:17:00+09:00",
+      "published_date": "2026-12-30",
+      "publisher": "kalkine.co.uk",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "CT Automotive Group Plc (LSE:CTA): Are New Vehicle Programmes and Factory Automation Changing Its Direction? - kalkine.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUHVudGR3ZzJFblIwMGtqYTBlVlZnSG9RQktydUl1T21pNHhEYkl0QU1MRW83S1pXT0FkWWFLXzJ3Z1FVVkV3TXdqQnlWMXgtSDlQWjFUSWpSdUZKbVQtRzhqeUJnX3VieEZpdW5XZ3FvbEJSTXlQNEhrTldQQ2JyX09vZzQtTVFScnVZNGxuZVdUUlRhVFlzdWlVMzFLYXFaV05IOXVxWHhMVHh2Yzk3elV1bEV5a3RONWcweGM2MG13WDdlVWZYS2IyLTE4bW1OSzFpTDZB?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:85f0a6b4772f4220c1baf036",
+      "id": "D735678f1fdcaa15c",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-30T12:57:00+09:00",
+      "published_date": "2026-12-30",
+      "publisher": "kalkine.co.uk",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Hedge Funds Navigate a Volatile Cross-Asset Backdrop as Dispersion Creates Opportunities - kalkine.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGE0eGxLSFVKcnpKUnZrRU93OE40QmtnZzQ1c0gyOERfbTRuQ1F1b0NxYW93Sy1PdjBUV0FIc2dqVXlacEdfQlJMQndOaXRHZkk1MF9EelM0TEVDOW5Lb2hUbzRKcGNfTVNpOWJJUXJSem5iZXgzV0cxby1xM2FRTFpwTV96QzF5NF84TEZlQkxFWnN4REwzeGpCS05iSVN1Z2hJbjQ4M2dTUjBWY1lTdUVZVkxZalVzdm9QOGdZdkR2bjBkUTVn?oc=5"
     }
   ],
-  "generated_at_kst": "2026-12-30T12:27:13.463270+09:00",
+  "generated_at_kst": "2026-12-31T12:38:10.193148+09:00",
   "producer": "rss_discovery",
   "schema": "global_position_v1",
-  "window_end_kst": "2026-12-30T12:27:13.463270+09:00",
-  "window_start_kst": "2026-12-29T12:27:13.463270+09:00",
-  "content_sha256": "aef12fbdf086cfb6d1d60a123ea7481dff7a5125d106eaf8491490122f21ff49"
+  "window_end_kst": "2026-12-31T12:38:10.193148+09:00",
+  "window_start_kst": "2026-12-30T12:38:10.193148+09:00",
+  "content_sha256": "a79e7ff059ca02c6659fa8877d6fd1062c48c5700aa80ddfb537bb4ac2ea6ff2"
 }
