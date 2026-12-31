@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2026-12-31T21:24:00+09:00",
-  "updated_at_kst": "2026-12-31T21:25:45+09:00",
+  "updated_at_kst": "2026-12-31T21:25:52+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 266,
@@ -17,7 +17,8 @@
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
-    "collector/checkpoint failed: ValueError"
+    "collector/checkpoint failed: ValueError",
+    "Early publication failed for reports/2026-12-31.json: Error: GitHub API error 409: {\"message\":\"is at a1e155f1a46e1672a34be1829843ecc1d96c1dd7 but expected 2aaa8c59ea7eef21ec5b3b5421a83b4ded5e8b1d\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}"
   ],
   "history": [],
   "collection_request_id": "20261231T212516p0900-retry31",
@@ -51,5 +52,10 @@
     "evidence_path": "collection/snapshots/20261231T212410p0900-daily31.json",
     "report_published": false
   },
-  "early_publication_results": {}
+  "early_publication_results": {
+    "reports/2026-12-31.json": {
+      "success": false,
+      "error": "Error: GitHub API error 409: {\"message\":\"is at a1e155f1a46e1672a34be1829843ecc1d96c1dd7 but expected 2aaa8c59ea7eef21ec5b3b5421a83b4ded5e8b1d\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}"
+    }
+  }
 }
