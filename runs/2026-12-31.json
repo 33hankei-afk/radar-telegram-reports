@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2026-12-31T21:24:00+09:00",
-  "updated_at_kst": "2026-12-31T21:26:40+09:00",
+  "updated_at_kst": "2026-12-31T21:27:31+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 369,
@@ -19,7 +19,10 @@
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
     "collector/checkpoint failed: ValueError",
     "Early publication failed for reports/2026-12-31.json: Error: GitHub API error 409: {\"message\":\"is at a1e155f1a46e1672a34be1829843ecc1d96c1dd7 but expected 2aaa8c59ea7eef21ec5b3b5421a83b4ded5e8b1d\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}",
-    "Early publication not fully verified"
+    "Early publication not fully verified",
+    "Initial collection checkpoint failed; restricted retry used",
+    "Progress state updates encountered GitHub 409 conflicts; final collection counters rechecked",
+    "Early publication attempt encountered GitHub 409; no completed early publication confirmed"
   ],
   "history": [],
   "collection_request_id": "20261231T212516p0900-retry31",
