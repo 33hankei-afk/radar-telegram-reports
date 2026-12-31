@@ -1,6 +1,6 @@
 {
   "schema": "telegram_collection_request_v1",
-  "request_id": "20261231T212410p0900-daily31",
+  "request_id": "20261231T212516p0900-retry31",
   "date_kst": "2026-12-31",
-  "requested_at_kst": "2026-12-31T21:24:10+09:00"
+  "requested_at_kst": "2026-12-31T21:25:16+09:00"
 }
