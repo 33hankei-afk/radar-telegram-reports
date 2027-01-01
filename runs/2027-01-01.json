@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:48:33+09:00",
+  "updated_at_kst": "2027-01-01T21:48:38+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 253,
@@ -13,7 +13,9 @@
     "searfin",
     "aetherjapanresearch"
   ],
-  "published_paths": [],
+  "published_paths": [
+    "reports/2027-01-01.json"
+  ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
     "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview"
@@ -24,5 +26,10 @@
   "searfin_status": "failed",
   "collection_workflow_run_id": 53140562568,
   "collection_source_status": "running",
-  "early_publication": {}
+  "early_publication": {
+    "reports/2027-01-01.json": {
+      "success": true,
+      "commit_sha": "7da2eded413f33ed81211672079ec9406727f5df"
+    }
+  }
 }
