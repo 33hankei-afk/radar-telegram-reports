@@ -1,10 +1,10 @@
 {
   "date_kst": "2027-01-01",
-  "status": "running",
-  "stage": "verifying",
+  "status": "partial",
+  "stage": "finished",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:50:03+09:00",
-  "ended_at_kst": null,
+  "updated_at_kst": "2027-01-01T21:50:19+09:00",
+  "ended_at_kst": "2027-01-01T21:50:19+09:00",
   "attempt": 1,
   "verified_posts": 310,
   "checked_channels": 59,
@@ -82,6 +82,8 @@
   "verification": {
     "remote_files_match": true,
     "date_and_links_valid": true,
-    "theme_partition_valid": true
+    "theme_partition_valid": true,
+    "ci_status": "success",
+    "ci_run_id": 53140851907
   }
 }
