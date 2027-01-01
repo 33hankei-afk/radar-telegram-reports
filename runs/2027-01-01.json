@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:48:41+09:00",
+  "updated_at_kst": "2027-01-01T21:48:43+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 310,
@@ -14,7 +14,8 @@
     "aetherjapanresearch"
   ],
   "published_paths": [
-    "reports/2027-01-01.json"
+    "reports/2027-01-01.json",
+    "reports/2027-01-01.md"
   ],
   "errors": [
     "searfin: public read failed: ValueError: not an approved public channel preview",
@@ -30,6 +31,10 @@
     "reports/2027-01-01.json": {
       "success": true,
       "commit_sha": "7da2eded413f33ed81211672079ec9406727f5df"
+    },
+    "reports/2027-01-01.md": {
+      "success": true,
+      "commit_sha": "ae95d483f3cfce875ce63264ac277336a424fd59"
     }
   }
 }
