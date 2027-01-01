@@ -1,0 +1,241 @@
+{
+  "assessments": {
+    "ai_positioning": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "korea_path": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "liquidity": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    },
+    "pressure": {
+      "confidence": "낮음",
+      "counter_ids": [],
+      "evidence_ids": [],
+      "label": "판단 자료 부족",
+      "limitations": [
+        "전체 헤지펀드의 실제 포지션을 추정한 수치가 아닙니다."
+      ],
+      "summary": "원문 검증 자료를 기다립니다."
+    }
+  },
+  "complete": true,
+  "core_targets": [
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "AI·M7 과밀 / 옵션 / 포지션 비대칭",
+      "id": "tuteja",
+      "institution": "Goldman Sachs",
+      "name": "Shawn Tuteja",
+      "role": "ETF·맞춤형 바스켓 변동성 트레이딩",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "펀드 자금흐름 / 현금·과열 / 자산배분",
+      "id": "hartnett",
+      "institution": "BofA Global Research",
+      "name": "Michael Hartnett",
+      "role": "최고 투자전략가 · Flow Show",
+      "summary_ko": "원문 검증 일보 대기"
+    },
+    {
+      "change": "미확인",
+      "evidence_ids": [],
+      "focus": "금리·채권 / 조달·유동성 / 위험자산 배분",
+      "id": "pimco",
+      "institution": "PIMCO",
+      "name": "PIMCO",
+      "role": "기관 · Ivascyn / Balls / Wilding 등",
+      "summary_ko": "원문 검증 일보 대기"
+    }
+  ],
+  "coverage": [
+    {
+      "items": 0,
+      "name": "Shawn Tuteja",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Shawn+Tuteja%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Michael Hartnett",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%22Michael+Hartnett%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "PIMCO",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=PIMCO+%28Ivascyn+OR+Balls+OR+Wilding+OR+outlook+OR+flows%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 1,
+      "name": "글로벌 포지션·프라임브로커",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22hedge+fund%22+OR+%22prime+broker%22%29+%28positioning+OR+deleveraging+OR+%22net+exposure%22+OR+%22gross+exposure%22%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 2,
+      "name": "CTA·옵션·자금흐름",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28CTA+OR+%22volatility+control%22+OR+%22dealer+gamma%22+OR+%22short+covering%22+OR+%22fund+flows%22%29+%28stocks+OR+equity+OR+equities%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "국채·조달·캐리",
+      "note": "RSS 후보만 확인 · 원문/GPT 분석과 구분",
+      "status": "checked",
+      "url": "https://news.google.com/rss/search?q=%28%22treasury+basis%22+OR+%22basis+trade%22+OR+repo+OR+%22margin+call%22+OR+%22yen+carry%22%29+%28%22hedge+fund%22+OR+leverage+OR+trade%29+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/stocks",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/stocks/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/investing",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/investing/new/.rss"
+    },
+    {
+      "items": 0,
+      "name": "Reddit r/wallstreetbets",
+      "note": "HTTPError",
+      "status": "failed",
+      "url": "https://www.reddit.com/r/wallstreetbets/new/.rss"
+    }
+  ],
+  "coverage_note": "자동 공개 RSS 후보 수집입니다. 제목만으로 실제 헤지펀드 포지션이나 매수·매도 압력을 판단하지 않습니다.",
+  "date_kst": "2027-01-01",
+  "entries": [
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:a382194dd66340b687162192",
+      "id": "D3d0ade7793cce5b8",
+      "mechanisms": [],
+      "published_at_kst": "2027-01-01T07:56:31+09:00",
+      "published_date": "2027-01-01",
+      "publisher": "Investing.com India",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Form 4 PIMCO Municipal Income Fund II: BANK OF AMERICA CORP /DE/ (10% Owner) For: 29 December - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeDVFb2JWQ3FkdjY2dW5uNzhXZ2xqaXd3dTJZaVJwSGJPRU1FN043M0RfbTFwc2VaV3I5M2ZtWGhxc1F5ZDhfOTVWUFFBLTNyajQ1QXhrcHVfanNDMmNIdFEtMTV2RVA2VXo5MmZOVFREekJ5Nkw2alAzN0VTWi01WUNjU012WnBFcUZpZ1FESElPMGM1OU1iQ09HT2xFaHFGZmdEWnR5WnFPazFwaVRsVUphNnYtWWRNQS1INVJ1WV9ZZ1BORzMzX1NTQ09JQVY3eVY3UEpWazJMMUg5ZTdPTA?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [
+        "pimco"
+      ],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:bd18c916a1482d37ae6e9bd0",
+      "id": "D15e72548a6a31064",
+      "mechanisms": [],
+      "published_at_kst": "2027-01-01T07:52:36+09:00",
+      "published_date": "2027-01-01",
+      "publisher": "Investing.com India",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bank of America buys $12 in PIMCO municipal income fund II - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPakdWZmlZTXV1NzlMUnZZeUZHMm5rYUVVak40SFp5TGN0NkdjQzh5OE5xSk9lYUs3WEdfdjhzb2VnX0NOWE5XNVBMOFUtaFZoWVhINUREdUlGOUttRmg3LTVLNW1wM2pvNVJpNW1QdUE1LTByZWxLNW9teDZFMlZUWVUxNGtTQnZGc3RKZ0pYQ2t4akg4eTFKZmJjV25STGVMZ3Zwam4ySl9VQ0R6cFpfdDBrOFF1bjlURkE?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:0996a1c34d924e0ceec6c70f",
+      "id": "D6a3d6bd14e29d14f",
+      "mechanisms": [],
+      "published_at_kst": "2026-12-31T22:09:09+09:00",
+      "published_date": "2026-12-31",
+      "publisher": "TOKENPOST",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "AI Stock Sell-Off Cuts Hedge Fund Returns to 4.7% Through November - TOKENPOST",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MOEJ2QnphRWZwVXB0djBFaUYxTHRPX1dxenV5YW5NRkhSQm9FbmlJb3dFdWx3MjV4OUZ6NWVKRjFNM0hfYVk4emNpRENyTkpZLVAzaTY1NG9JQQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:fe58f5856cc944b4aec4fe1b",
+      "id": "Df7272e38edb91d05",
+      "mechanisms": [],
+      "published_at_kst": "2027-01-01T01:18:45+09:00",
+      "published_date": "2027-01-01",
+      "publisher": "Business Insider",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Simplify Managed Futures Strategy ETF (CTA) ETF Price and Holdings - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ05TOTNyN2RyYzVDc3lORTMxNFRRVHRES0JPOFhGUkFwUEJTbWpmV2YzNzVwclN6bURxMHZ0c2RFU2FvV0lWQmNqXzF3MF9EblpMVWdlOGhuaHpRN2F6c01naDZ2OGRsYzF6Zi1WZnA4UXpGRlREQmJpc2RHekk2dXc2VzRpOEVUNGlRN3dGb0hhS2xVbDN4dWRwTQ?oc=5"
+    },
+    {
+      "access": "headline_only",
+      "actors": [],
+      "claim_type": "unverified",
+      "direction": "unknown",
+      "event_date": null,
+      "event_key": "headline:26156c9079add2dd1b804408",
+      "id": "D104fd8a64c5cb829",
+      "mechanisms": [],
+      "published_at_kst": "2027-01-01T12:35:00+09:00",
+      "published_date": "2027-01-01",
+      "publisher": "finance.biggo.com",
+      "source_kind": "candidate",
+      "summary_ko": "공개 RSS에서 제목·게시시각을 확인한 후보입니다. 원문 검증 전에는 발언 내용이나 실제 포지션으로 확정하지 않습니다.",
+      "title_ko": "Bitcoin Posts First-Ever Back-to-Back Annual Decline, Ending 2026 Down 43.6%; Short Covering Eyed at Start of New Year - finance.biggo.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oV3RGeUUxMWN5TDR4WV9qZGYwRjQ3UlhMUURWNUNkUTF0cXJXSlZfX2diaFBQU1NhWWk1MkFoSUswMEhKTGdKZUExck9pVF9nbFJ1WkozdmpaaTNyZUlSclZteFBxdjQzV3FzWFoyZDFfTWJJOEE?oc=5"
+    }
+  ],
+  "generated_at_kst": "2027-01-01T12:43:58.745422+09:00",
+  "producer": "rss_discovery",
+  "schema": "global_position_v1",
+  "window_end_kst": "2027-01-01T12:43:58.745422+09:00",
+  "window_start_kst": "2026-12-31T12:43:58.745422+09:00",
+  "content_sha256": "df909b6a7543b99295f84bdd265500119aafe26d50ec4de7ade70b23f2dddc01"
+}
