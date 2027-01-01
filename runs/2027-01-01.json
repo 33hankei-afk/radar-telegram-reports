@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "verifying",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:50:01+09:00",
+  "updated_at_kst": "2027-01-01T21:50:03+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 310,
@@ -78,5 +78,10 @@
     "cutoff": "2027-01-01T21:47:24.068811+09:00"
   },
   "partial_channels": [],
-  "unprocessed_channels": []
+  "unprocessed_channels": [],
+  "verification": {
+    "remote_files_match": true,
+    "date_and_links_valid": true,
+    "theme_partition_valid": true
+  }
 }
