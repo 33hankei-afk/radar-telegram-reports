@@ -1,9 +1,9 @@
 {
   "date_kst": "2027-01-01",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:48:55+09:00",
+  "updated_at_kst": "2027-01-01T21:49:47+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 310,
@@ -51,5 +51,15 @@
     "remote_files_match": true,
     "date_and_links_valid": true,
     "theme_partition_valid": true
-  }
+  },
+  "publication_results": {},
+  "collection_artifact": {
+    "id": 18401409090,
+    "digest": "sha256:9c1d6deaf92f19b1cdb21dcd3af9012c7e12a72d1c85c5445dfd86ede495bc7a",
+    "posts": 310,
+    "snapshot_matched": 310,
+    "cutoff": "2027-01-01T21:47:24.068811+09:00"
+  },
+  "partial_channels": [],
+  "unprocessed_channels": []
 }
