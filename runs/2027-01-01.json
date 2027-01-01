@@ -1,9 +1,9 @@
 {
   "date_kst": "2027-01-01",
   "status": "running",
-  "stage": "started",
+  "stage": "collecting",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:47:05+09:00",
+  "updated_at_kst": "2027-01-01T21:47:14+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 0,
@@ -12,5 +12,7 @@
   "failed_channels": [],
   "published_paths": [],
   "errors": [],
-  "history": []
+  "history": [],
+  "collection_request_id": "20270101T214713p0900-daily01",
+  "collection_request_commit": "2990b17624b438e978aa072b5a191b949f69ae46"
 }
