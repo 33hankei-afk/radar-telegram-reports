@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:49:47+09:00",
+  "updated_at_kst": "2027-01-01T21:49:50+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 310,
@@ -52,7 +52,12 @@
     "date_and_links_valid": true,
     "theme_partition_valid": true
   },
-  "publication_results": {},
+  "publication_results": {
+    "reports/2027-01-01.json": {
+      "success": true,
+      "commit_sha": "f324d735ada14074bc0630b394c9b8e503d557d2"
+    }
+  },
   "collection_artifact": {
     "id": 18401409090,
     "digest": "sha256:9c1d6deaf92f19b1cdb21dcd3af9012c7e12a72d1c85c5445dfd86ede495bc7a",
