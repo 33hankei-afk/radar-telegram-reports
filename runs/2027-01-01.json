@@ -1,9 +1,9 @@
 {
   "date_kst": "2027-01-01",
   "status": "running",
-  "stage": "publishing",
+  "stage": "verifying",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:48:50+09:00",
+  "updated_at_kst": "2027-01-01T21:48:53+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 310,
