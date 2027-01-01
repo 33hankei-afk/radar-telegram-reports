@@ -3,12 +3,12 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2027-01-01T21:47:05+09:00",
-  "updated_at_kst": "2027-01-01T21:48:38+09:00",
+  "updated_at_kst": "2027-01-01T21:48:41+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 253,
-  "checked_channels": 44,
-  "verified_full_channels": 43,
+  "verified_posts": 310,
+  "checked_channels": 59,
+  "verified_full_channels": 58,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
@@ -25,7 +25,7 @@
   "collection_request_commit": "2990b17624b438e978aa072b5a191b949f69ae46",
   "searfin_status": "failed",
   "collection_workflow_run_id": 53140562568,
-  "collection_source_status": "running",
+  "collection_source_status": "partial",
   "early_publication": {
     "reports/2027-01-01.json": {
       "success": true,
