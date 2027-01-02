@@ -1,9 +1,9 @@
 {
   "date_kst": "2027-01-02",
   "status": "running",
-  "stage": "verifying",
+  "stage": "collecting",
   "started_at_kst": "2027-01-02T21:23:38+09:00",
-  "updated_at_kst": "2027-01-02T21:25:03+09:00",
+  "updated_at_kst": "2027-01-02T21:25:05+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 371,
@@ -46,5 +46,10 @@
       "success": true,
       "commit_sha": "72528283195a557983b4639bb51fb5fd2fbc24fe"
     }
+  },
+  "early_verification": {
+    "remote_files_match": true,
+    "date_and_links_valid": true,
+    "theme_partition_valid": true
   }
 }
