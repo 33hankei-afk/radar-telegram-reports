@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "verifying",
   "started_at_kst": "2027-01-02T21:23:38+09:00",
-  "updated_at_kst": "2027-01-02T21:26:45+09:00",
+  "updated_at_kst": "2027-01-02T21:26:47+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 380,
@@ -139,5 +139,10 @@
     "rafikiresearch",
     "maddingStock",
     "globaletfi"
-  ]
+  ],
+  "verification": {
+    "remote_files_match": true,
+    "date_and_links_valid": true,
+    "theme_partition_valid": true
+  }
 }
