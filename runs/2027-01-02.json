@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2027-01-02T21:23:38+09:00",
-  "updated_at_kst": "2027-01-02T21:26:34+09:00",
+  "updated_at_kst": "2027-01-02T21:26:37+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 380,
@@ -111,6 +111,10 @@
     "reports/2027-01-02.json": {
       "success": true,
       "commit_sha": "593063080613e13350e3b6649340990d2984bfe7"
+    },
+    "reports/2027-01-02.md": {
+      "success": true,
+      "commit_sha": "47487c3ff92e9020d5f08b41ec371f3f54a6e118"
     }
   },
   "collection_artifact": {
