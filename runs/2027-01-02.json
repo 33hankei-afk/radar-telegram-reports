@@ -3,12 +3,12 @@
   "status": "running",
   "stage": "publishing",
   "started_at_kst": "2027-01-02T21:23:38+09:00",
-  "updated_at_kst": "2027-01-02T21:24:54+09:00",
+  "updated_at_kst": "2027-01-02T21:24:57+09:00",
   "ended_at_kst": null,
   "attempt": 1,
-  "verified_posts": 262,
-  "checked_channels": 24,
-  "verified_full_channels": 23,
+  "verified_posts": 371,
+  "checked_channels": 44,
+  "verified_full_channels": 43,
   "failed_channels": [
     "searfin",
     "aetherjapanresearch"
