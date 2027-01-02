@@ -3,7 +3,7 @@
   "status": "running",
   "stage": "collecting",
   "started_at_kst": "2027-01-02T21:23:38+09:00",
-  "updated_at_kst": "2027-01-02T21:25:06+09:00",
+  "updated_at_kst": "2027-01-02T21:25:16+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 380,
@@ -25,8 +25,8 @@
     "collector/checkpoint failed: HTTPError"
   ],
   "history": [],
-  "collection_request_id": "20270102T212345p0900-daily02",
-  "collection_request_commit": "98139b112ba66f5b21faf347a0c1bb7754309809",
+  "collection_request_id": "20270102T212515p0900-retry02",
+  "collection_request_commit": "cb4d402b9d9187cccfbdffd3cbc12acf0462b4dc",
   "searfin_status": "failed",
   "collection_workflow_run_id": 53296904178,
   "collection_source_status": "failed",
@@ -52,5 +52,31 @@
     "remote_files_match": true,
     "date_and_links_valid": true,
     "theme_partition_valid": true
+  },
+  "initial_collection": {
+    "schema": "telegram_collection_status_v1",
+    "request_id": "20270102T212345p0900-daily02",
+    "date_kst": "2027-01-02",
+    "execution_date_kst": "2027-01-02",
+    "status": "failed",
+    "stage": "collecting",
+    "started_at_kst": "2027-01-02T21:23:55.930381+09:00",
+    "updated_at_kst": "2027-01-02T21:25:03.933186+09:00",
+    "ended_at_kst": "2027-01-02T21:25:03.933206+09:00",
+    "checked_channels": 54,
+    "verified_full_channels": 53,
+    "verified_posts": 380,
+    "searfin_status": "failed",
+    "failed_channels": [
+      "searfin",
+      "aetherjapanresearch"
+    ],
+    "errors": [
+      "searfin: public read failed: ValueError: not an approved public channel preview",
+      "aetherjapanresearch: public read failed: ValueError: not an approved public channel preview",
+      "collector/checkpoint failed: HTTPError"
+    ],
+    "evidence_path": "collection/snapshots/20270102T212345p0900-daily02.json",
+    "report_published": false
   }
 }
