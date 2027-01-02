@@ -1,9 +1,9 @@
 {
   "date_kst": "2027-01-02",
   "status": "running",
-  "stage": "collecting",
+  "stage": "publishing",
   "started_at_kst": "2027-01-02T21:23:38+09:00",
-  "updated_at_kst": "2027-01-02T21:26:28+09:00",
+  "updated_at_kst": "2027-01-02T21:26:31+09:00",
   "ended_at_kst": null,
   "attempt": 1,
   "verified_posts": 380,
@@ -106,5 +106,21 @@
     ],
     "evidence_path": "collection/snapshots/20270102T212515p0900-retry02.json",
     "report_published": false
-  }
+  },
+  "publication_results": {},
+  "collection_artifact": {
+    "id": 18465381402,
+    "digest": "sha256:6fcfc82b89c48e8845235a05848bfd3908ff76e6354d341b38440022a0ac53d9",
+    "posts": 380,
+    "snapshot_matched": 380,
+    "cutoff": "2027-01-02T21:23:55.930381+09:00"
+  },
+  "partial_channels": [],
+  "unprocessed_channels": [
+    "bio_shinhan",
+    "goupstock",
+    "rafikiresearch",
+    "maddingStock",
+    "globaletfi"
+  ]
 }
